@@ -12,16 +12,20 @@
     : ((typeof getLesson === 'function' && typeof vRead === 'function') ? 'snack' : '');
   if (!MODE || typeof setApp !== 'function') return;
 
-  function LN() { try { return L(); } catch (e) { return 'zh'; } }
+  function LN() { try { return window.LX ? LX() : L(); } catch (e) { return 'zh'; } }
   function EN() { return LN() === 'en'; }
   function ALT() { return EN() ? 'zh' : 'en'; }
   function ALT_LANG() { return EN() ? 'zh-Hant' : 'en'; }
   var STR = {
     zh: { btn: '中英並讀', on: '開', off: '關', loading: '英文內容載入中…', fail: '英文內容載入失敗，請檢查網路' },
     zs: { btn: '中英并读', on: '开', off: '关', loading: '英文内容载入中…', fail: '英文内容载入失败，请检查网络' },
+    ko: { btn: '중국어 병행', on: '켜기', off: '끄기', loading: '중국어 본문을 불러오는 중…', fail: '중국어 본문을 불러오지 못했습니다. 연결을 확인하세요' },
+    ja: { btn: '中国語を併記', on: 'オン', off: 'オフ', loading: '中国語の本文を読み込み中…', fail: '中国語の本文を読み込めませんでした。接続を確認してください' },
+    id: { btn: 'Paralel Mandarin', on: 'Aktif', off: 'Mati', loading: 'Memuat teks Mandarin…', fail: 'Teks Mandarin gagal dimuat — periksa koneksi' },
+    ceb: { btn: 'Susama sa Mandarin', on: 'Bukas', off: 'Sirado', loading: 'Gikarga ang teksto sa Mandarin…', fail: 'Napakyas pag-load sa teksto sa Mandarin — susiha ang koneksyon' },
     en: { btn: 'Chinese parallel', on: 'On', off: 'Off', loading: 'Loading the Chinese text…', fail: 'Couldn’t load the Chinese text — check your connection' }
   };
-  function TT(k) { return (STR[LN()] || STR.zh)[k]; }
+  function TT(k) { var l0 = ''; try { l0 = L(); } catch (e) {} return (STR[l0] || STR[LN()] || STR.zh)[k]; }
   function isOn() { try { return localStorage.getItem('cpar321') === '1'; } catch (e) { return false; } }
   function setOn(v) { try { localStorage.setItem('cpar321', v ? '1' : ''); } catch (e) { } }
   function each(a, f) { for (var i = 0; i < a.length; i++) f(a[i], i); }
