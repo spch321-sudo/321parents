@@ -1,0 +1,387 @@
+736	Pinaagi sa panig-ingnan (pagpuyo niini), pinaagi sa pulong (pagpatin-aw niini), pinaagi sa kinabuhi (paghatag sa imong kinabuhi tungod sa gugma).
+737	Pagmabdos (espirituhanong pag-ampon)
+738	Pagdawat diha sa pag-ampo sa mga tawo nga gibutang sa Dios sa akong kinabuhi isip gisalig kanako, ug pag-ampo ug pag-atiman kanila hangtod nga motuo sila.
+739	Espirituhanong adlawng natawhan
+740	Ang adlaw nga ang usa ka tawo mohatag sa iyang kinabuhi kang Cristo ug matawo sa Dios.
+741	Tawo sa kalinaw
+742	Lucas 10:6: usa ka tawo nga giandam sa Dios nga andam modawat sa maayong balita.
+743	Ang walo ka lakang
+744	Ang proseso sa pagbag-o sa hunahuna: kasayuran, pagpadayag, pagsalig, pagpraktis, pagrepaso, pagtul-id, pagbalik-balik, pagpadaghan.
+745	Takna uban sa Dios sa buntag
+746	Basaha ug pag-ampo; pakan-a una sa Pulong sa Dios
+747	Pag-ampo alang sa akong listahan sa pag-ampon
+748	Tulo ka hangyo: bukas nga kasingkasing, bukas nga mga ganghaan, hatagi ako ug gugma
+749	Usa ka walay-kaugalingon nga buhat (920)
+750	Isalikway ang kaugalingon, pag-alagad ug pag-hatag ug bunga sa usa ka relasyon
+751	Pag-abot sa usa ka espirituhanong anak
+752	Usa ka pagbati, usa ka bersikulo o panahon nga magkauban
+753	Magpasalamat sa tanang butang
+754	Isipa ang grasya karong adlawa ug ihatag ang himaya kang Jesus
+755	Gugma
+756	Kalipay
+757	Kalinaw
+758	Pasensya
+759	Kaluoy
+760	Pagkamaayo
+761	Pagkamatinud-anon
+762	Kalumo
+763	Pagpugong sa kaugalingon
+764	Manwal sa Lider sa Gamay nga Grupo
+765	Ang Tahas sa Lider
+766	Ang lider sa gamay nga grupo dili magsusulti o magtutudlo kondili usa ka espirituhanong ginikanan. Ang imong buluhaton dili ang pag-abot sa tanang materyal, kondili ang pag-uban sa matag miyembro sa walo ka lakang sa pagbag-o sa hunahuna: kasayuran, pagpadayag, pagsalig, pagpraktis, pagrepaso, pagtul-id, pagbalik-balik ug pagpadaghan.
+767	Ang labing maayong gamay nga grupo mao kadtong ang lider diyutay ra ang gisulti ug ang Espiritu Santo ang labing nagtrabaho. Kon labi kang nag-andam, labi kang makabuhi sa pagpagawas sa imong kuptanan sa sulod sa lawak; kon labi kang walay-kaugalingon, labi nga dali makahimamat ang imong mga miyembro kang Jesus.
+768	Hinumdomi: una ang kinabuhi, dayon ang mga relasyon, dayon ang ministeryo. Mas importante kay sa pagtapos sa materyal nga ang tanan makita, madunggan ug maampoan. Ayaw kasakit ang mga tawo alang sa buluhaton, o gub-on ang mga relasyon alang sa pag-uswag.
+769	Plano sa Kurso sa Lima ka Semana
+770	Semana
+771	Hilisgutan
+772	Tumong sa semana
+773	Praktis sa balay
+774	Semana 1
+775	Pasiuna + Pagmabdos
+776	Ang tanan magsulat sa ilang kaugalingong listahan sa pag-ampon
+777	Pag-ampo sa tulo ka adlaw-adlaw nga hangyo sulod sa pito ka adlaw
+778	Semana 2
+779	Pagpanganak
+780	Ang tanan makapaambit sa Upat ka Lakang sa Maayong Balita
+781	Ipaambit ang tibuok maayong balita kausa sa usa ka kauban
+782	Semana 3
+783	Pagpakaon
+784	Tun-i ang lima ka pangutana sa pag-mentor ug ang walo-ka-semana nga plano
+785	Sugdi ang pagbasa uban sa usa ka bag-ong magtutuo
+786	Semana 4
+787	Pagbansay
+788	Masabtan ang pagbansay pinaagi sa panig-ingnan, pulong ug kinabuhi
+789	Pag-coach sa usa ka ministeryo gamit ang lima-ka-lakang nga pamaagi
+790	Semana 5
+791	Pagpadaghan
+792	Dawata ang panan-awon sa espirituhanong pagkaginikanan
+793	Pag-ampo alang sa imong espirituhanong mga apo; himoa ang kasabotan sa pagpadala
+794	Kon igo ang oras, pahaboa kini ngadto sa napulo ka semana: duha ka sesyon matag kapitulo, ang una alang sa sulod ug diskusyon, ang ikaduha alang sa pagpaambit sa praktis, pagrepaso ug pagtul-id.
+795	Daloy sa Siyamnapung Minutos nga Sesyon
+796	Oras
+797	Bahin
+798	Mga nota sa pagpangulo
+799	10 min
+800	Pagsimba ug pag-ampo
+801	Usa o duha ka awit; hangyoa ang Espiritu nga mogiya ug pasagdi nga si Jesus mao ang Hari
+802	15 min
+803	Pagrepaso sa praktis
+804	Usa ka minuto matag usa: unsay akong gibuhat, unsay nahitabo, unsay akong nahibaloan
+805	10 min
+806	Pagpamalandong sa Kasulatan
+807	Basaha sa makusog ang mga bersikulo sa kinauyokan; duha ka minuto nga hilom; ang matag usa moingon sa mga pulong nga nakahikap kaniya
+808	20 min
+809	Pagtudlo
+810	Ipagawas ang kasingkasing sa kapitulo gikan sa mga punto sa pagtulon-an; dili kinahanglan nga masakop ang matag pulong
+811	20 min
+812	Buluhaton sa grupo ug diskusyon
+813	Himoa una ang buluhaton sa grupo, dayon pili-a ang duha o tulo ka pangutana sa diskusyon
+814	10 min
+815	Pahayag ug pagpadala
+816	Pagpahayag nga magkauban; ipatin-aw ang praktis niining semanaha; pag-ampo alang sa usag usa sa magparis
+817	5 min
+818	Flexible nga oras
+819	Personal nga pag-atiman; hinumdomi kinsay kinahanglan nga masundan
+820	Walo ka Prinsipyo sa Pagpangulo
+821	Pag-ampo una sa pag-andam: pag-ampo alang sa matag miyembro sa ngalan sa dili pa ang matag sesyon.
+822	Pangutana pa, sulti og diyutay: pasagdi nga ang mga pangutana makapagawas sa pagpadayag; ayaw pagdali sa paghatag og tubag.
+823	Paminaw hangtod sa katapusan: ayaw pagpugong, pagtul-id o paglihok samtang may nagsulti.
+824	Balik sa Kasulatan: kon adunay dili pagsinabtanay, balik sa teksto, dili sa personal nga opinyon.
+825	Tipigi ang mga sekreto: unsay gipaambit sa grupo magpabilin sa grupo.
+826	Ang tanan moapil: pagawsa ang mga hilom ug hinayhinay nga pugngi ang mga daghan og sulti.
+827	Sugdi sa saktong oras, tapuson sa saktong oras: tahura ang oras sa tanan.
+828	Ihatag ang himaya sa Ginoo: kon ang mga miyembro mausab, ihatag ang himaya kang Jesus, dili sa imong kaugalingon.
+829	Pag-andam Matag Semana
+830	Basaha ang tibuok kapitulo ug tapusa ang praktis sa miaging semana.
+831	Pamalandonga ang mga bersikulo sa kinauyokan ug hangyoa ang Espiritu og usa ka pulong nga ipaambit.
+832	Pagpili daan og duha o tulo ka pangutana sa diskusyon ug banabana ang oras.
+833	Andama ang papel, pluma o mga materyales alang sa buluhaton sa grupo.
+834	Andama ang usa ka tinuod nga sugilanon nimo, isip panig-ingnan.
+835	Pag-ampo alang sa matag miyembro ug hinumdomi kinsay nagkinahanglan og pag-atiman.
+836	Pagsusi sa Kaugalingon sa Lider
+837	Nag-ampo ako alang sa matag miyembro sa ngalan sa dili pa ang sesyon.
+838	Gihuman nako ang praktis niining kapitulo.
+839	Ang matag miyembro nakabaton og higayon sa pagsulti.
+840	Mas diyutay ang akong gisulti kay sa mga miyembro.
+841	Gibalik nako ang diskusyon sa Kasulatan ug sa 321 nga mga Prinsipyo.
+842	Nagsugod ug natapos ako sa saktong oras.
+843	Human sa sesyon gisundan nako ang mga nagkinahanglan niini.
+844	Gihatag nako ang tanang himaya kang Jesus.
+845	Tabangi ang matag miyembro nga makita nga gitawag sila nga mahimong espirituhanong ginikanan ug sa pagsulat og listahan sa pag-ampon sa tulo ngadto sa lima ka tawo.
+846	Ang pagmabdos mao ang espirituhanong pag-ampon, sama sa pagmabdos: kon wala pa nimo makita ang resulta mao gayud ang panahon nga labing hinungdanon ang pagkamatinud-anon.
+847	Ang pag-ampon naglakip sa "mga tawo nga gibutang sa Dios sa akong palibot," dili lang "mga tawo nga gusto nako."
+848	Mahimong higala una kay sa magsusulti; kon mobati ang mga tawo nga gihigugma sila, andam na sila nga mamati sa gugma sa Dios.
+849	Listahan sa lima ka lingin
+850	Hatagi ang matag usa og usa ka papel. Dibuhoha ang lima ka lingin nga managsama ang sentro (pamilya, mga kauban sa trabaho ug sa eskwelahan, mga silingan, mga higala, mga nagsilbi kanimo) ug isulat ang kaluhaan ka ngalan. Human sa tulo ka minuto nga hilom nga pag-ampo, lingini ang tulo ngadto sa lima. Ipaambit sa magparis ug mag-ampo alang sa listahan sa usag usa.
+851	Posible nga adunay moingon, "Wala koy nailhan nga dili magtutuo." Hinayhinay nga giyahi sila nga magsugod sa lingin sa "mga nagsilbi kanimo."
+852	Ayaw tugoti nga ang pagpaambit mahimong pagbadlong sa mga sakop sa pamilya; ang pokus mao ang "unsaon nako sila paghigugma," dili ang "unsay sayop kanila."
+853	Tabangi ang matag miyembro nga maayong maipaambit ang Upat ka Lakang sa Maayong Balita sulod sa napulo ka minuto ug mogiya sa usa ka tawo sa pag-ampo sa pagpasalig.
+854	Sa kinauyokan, ang maayong balita mahitungod kon kinsa ang Hari: ang pagbalhin gikan sa "ako ang hari" ngadto sa "Si Jesus ang mahimong Hari."
+855	Ang pagpasalig kay usa ka pagpanganak, dili usa ka graduasyon; ang pagsunod sulod sa 48 ka oras maoy mohukom kon mabuhi ba ang bag-ong kinabuhi.
+856	Ang bunyag usa ka pagpalista, dili usa ka graduasyon.
+857	Praktis sa maayong balita
+858	Sa magparis, ang usa magdula nga nangita sa kamatuoran samtang ang usa magpaambit sa Upat ka Lakang sa Maayong Balita sulod sa walo ka minuto; dayon magbayloay. Sa katapusan, magpaambit isip grupo: Unsang lakanga ang pinakalisod? Unsay labing posible nga ipangutana sa usa ka nangita?
+859	Hangyoa ang mga nagdula nga nangita nga dili tinuyoang magpalisod; patindoga una ang pagsalig sa kaugalingon.
+860	Ipahinumdom sa mga miyembro nga okay ang mga sayop; ang Espiritu naggamit sa mga tawo nga andam moabli sa ilang baba.
+861	Tabangi ang matag miyembro nga makatuon sa lima ka pangutana sa pag-mentor ug sa walo-ka-semana nga plano, ug mosaad sa pag-uban sa usa ka bag-ong magtutuo.
+862	Ang nanganak kinahanglan magpakaon; ang pagpakaon mao ang pagpaambit sa kinabuhi, dili lang mga klase.
+863	Ang mga espirituhanong ginikanan kinahanglan mapakaon una aron ang ilang ihatag mahimong putli nga espirituhanong gatas.
+864	Ang tumong mao nga higugmaon ug mosalig sila kang Jesus, dili nga dili sila mabuhi kon wala ako.
+865	Praktis sa pangutana sa pag-mentor
+866	Sa tulo-tulo: ang usa mangutana sa lima ka pangutana sa pag-mentor, ang usa motubag ug ang usa mopaniid ug mohatag og feedback. Unom ka minuto matag lingin; magliko og tulo ka beses. Ang mga nagpaniid mopamatud-an: nakapamati ba ang nangutana hangtod sa katapusan?
+867	Kon ang usa ka miyembro bag-ong magtutuo mismo, ipares siya sa usa ka hamtong nga igsoon.
+868	Ipahinumdom sa tanan nga ang mga panagpulong sa pag-mentor sekreto.
+869	Tabangi ang matag miyembro nga makasabot sa pagbansay pinaagi sa panig-ingnan, pulong ug kinabuhi, ug magsugod sa pag-coach sa usa ka tawo gamit ang lima-ka-lakang nga pamaagi.
+870	Ang mga pulong magpasabot sa mga tawo, ang panig-ingnan magpatuo sa mga tawo, ang paghatag sa kaugalingon magpausab sa mga tawo.
+871	Dili ko kinahanglan nga hingpit aron mobansay sa uban; bisan ang akong pagsugid ug paghinulsol maoy usa ka panig-ingnan.
+872	Lima-ka-lakang nga pag-coach: Ako ang mobuhat, ikaw ang motan-aw; ako ang mobuhat, ikaw ang motabang; ikaw ang mobuhat, ako ang motabang; ikaw ang mobuhat, ako ang motan-aw; ikaw ang mobuhat, ang uban ang motan-aw.
+873	Matrix sa pagsusi sa kaugalingon sa pagbansay
+874	Hatagi ang tanan og napulo ka minuto sa pagpuno sa matrix (uban sa Dios, sa kaugalingon, sa uban, sa mga buluhaton × pinaagi sa panig-ingnan, pulong, kinabuhi). Lingini ang labing kusgan ug labing huyang nga mga kahon, dayon ipaambit sa magparis ug mag-ampo alang sa usag usa.
+875	Kini nga kapitulo makapukaw og pagbasol sa kaugalingon; ipabilin ang pokus sa grasya sa Dios ug sa sunod nga lakang, dili sa miagi nga mga kapakyasan.
+876	Isip lider, ipaambit una ang imong kaugalingong labing huyang nga kahon isip panig-ingnan sa pagpaubos.
+877	Tabangi ang matag miyembro nga modawat sa panan-awon nga "tan-awa ang mga apo, dili lang ang mga anak" ug himoa ang kasabotan sa pagpadala sa espirituhanong ginikanan atubangan sa Dios.
+878	Ang 2 Timoteo 2:2 naglangkob sa upat ka kaliwatan: si Pablo, si Timoteo, mga kasaligang tawo, ang uban.
+879	Ang mga anak lamang maoy pagdugang; ang mga anak nga may mga anak maoy pagpadaghan.
+880	Ang pagpagawas mao ang paagi sa pagpadaghan; ang mga anak nga molabaw sa ilang mga ginikanan maoy labing dako nga kalipay sa usa ka ginikanan.
+881	Akong espirituhanong kahoy sa pamilya
+882	Ang matag usa magdibuho sa ilang espirituhanong kahoy sa pamilya: ang ilang espirituhanong mga ginikanan sa ibabaw, ang ilang espirituhanong mga anak ug mga apo sa ubos (lakip ang mga tawo nga ilang gi-ampon). Human sa pagpaambit, basaha sa makusog nga magkauban ang kasabotan sa pagpadala ug panalanginan ang usag usa pinaagi sa pagpandong og kamot.
+883	Alang sa mga miyembro nga wala pay sulod ang ilang kahoy: ang ilang listahan sa pag-ampon mao ang unang kaliwatan sa ilang kahoy sa pamilya.
+884	Hunahunaa ang usa ka love feast sa katapusang semana aron mopasidungog nga sama sa usa ka pamilya.
+885	Walo-ka-Semana nga Kurso alang sa Bag-ong Magtutuo
+886	Pag-uban sa usa ka bag-ong magtutuo og tinagsa ug pagbutang og lig-on nga pundasyon sulod sa walo ka semana
+887	Ang bag-ong magtutuo sama sa bag-ong natawo nga bata. Ang labing gikinahanglan niya dili ang daghang kasayuran kondili ang usa ka espirituhanong ginikanan nga andam mag-uban kaniya sulod sa usa ka panahon. Kini nga kurso naghimo sa "Pagpakaon" ngadto sa walo ka piho nga panagtagbo: kausa sa usa ka semana, sa personal o online, nagbasa mo og Kasulatan, nagpaambit, nagpraktis ug nag-ampo nga magkauban.
+888	Ang pokus dili kon unsa ka maayo ang atong pagtudlo kondili ang pagtabang kanila nga makaila kang Jesus sa personal: si Jesus mao ang ilang panig-ingnan, ang Kasulatan mao ang ilang sukdanan, ug ang Espiritu Santo mao ang ilang giya. Nag-uban lang kita sa ilang kiliran, nagdala kanila kang Jesus aron si Jesus maghari diha kanila.
+889	Sa katapusan sa walo ka semana sila sigurado na sa kaluwasan, nag-ampo, nagbasa sa Bibliya, nakasinati sa Espiritu, nakadaog sa tintasyon, nahisakop sa pamilya sa Dios, nagkinabuhi sa usa ka walay-kaugalingon nga bag-ong kinabuhi, ug nagsugod sa pagpaambit sa ilang sugilanon sa ilang kaugalingong listahan sa pag-ampon. Ang espirituhanong mga anak motubo ug mahimong espirituhanong mga ginikanan.
+890	Matag panagtagbo (mga 60 minutos)
+891	Pangumustahay
+892	10 min
+893	Paminawa ang ilang semana; sugdi sa lima ka pangutana sa pag-mentor.
+894	Pagbasa nga magkauban
+895	15 min
+896	Magpuli-puli sa pagbasa sa tudling niining semanaha ug isulti sa ilang kaugalingong pulong kon unsay gipasabot niini.
+897	Mensahe niining semanaha
+898	15 min
+899	Ipaambit sa mubo ang tulo ka punto, uban ang mga panig-ingnan sa adlaw-adlaw nga kinabuhi.
+900	Pagpaambit ug paggamit
+901	10 min
+902	Gamita ang mga pangutana sa diskusyon ug pagkasabot sa praktis niining semanaha.
+903	Pag-ampo uban sa pagtuo
+904	10 min
+905	Dapita sila sa pag-ampo sa ilang kaugalingong pulong, dayon panalangini sila.
+906	Lima ka prinsipyo alang sa mentor
+907	Una ang kinabuhi, dayon ang mga relasyon, dayon ang ministeryo: pagpaduol sa Dios adlaw-adlaw sa dili pa ka mogiya sa uban.
+908	Mas importante ang relasyon kay sa kadali: pahinay kon kinahanglan, bisan pa ang pagbalik sa usa ka leksyon.
+909	Ipabilin ang pokus kang Jesus: tabangi sila nga mosalig kang Jesus, dili kanimo.
+910	Pamati labaw, sulti diyutay: pangutana ug pasagdi nga ang Kasulatan ug ang Espiritu mosulti.
+911	Magpadala og usa ka mensahe sa usa ka semana taliwala sa mga panagtagbo, usa ka bersikulo o pangumusta, aron mahibalo sila nga adunay nahinumdom kanila.
+912	Human sa kurso
+913	Kon matapos na ang walo ka semana, dapita sila nga magpabunyag (kon wala pa), moapil kanunay sa usa ka gamay nga grupo, ug magsugod sa pag-ampo alang sa ilang kaugalingong listahan sa pag-ampon. Sa pahina sa Pamilya mahimo nimo silang ibalhin ngadto sa yugto sa Pagbansay ug magpadayon sa pag-uban kanila pinaagi sa panig-ingnan, pulong ug kinabuhi hangtod mahimo silang espirituhanong mga ginikanan.
+914	Tumong
+915	Pagbungkag sa kalisang
+916	Kasulatan niining semanaha
+917	Bersikulo nga sungkoron
+918	Mensahe niining semanaha
+919	Pagpaambit ug diskusyon
+920	Praktis niining semanaha
+921	Pag-ampo uban sa Pagtuo
+922	Dapita ang bag-ong magtutuo sa pag-ampo niini sa Ginoo uban sa pagtuo, sa iyang kaugalingong pulong:
+923	Alang sa mentor
+924	Sunod nga semana
+925	Semana {0}
+926	Nahuman ang semana
+927	Markahi nga nahuman ang semana
+928	{0} sa 8 ka semana ang nahuman
+929	Sugdi ang semana 1
+930	Ipadayon ang semana {0}
+931	Ang walo ka semana
+932	Kinatibuk-ang tan-aw sa kurso
+933	Pangutana kang Xiaozhi kon unsaon pagpangulo niini nga leksyon
+934	Nag-uban ako sa usa ka bag-ong magtutuo sa semana {0}, "{1}," sa Walo-ka-Semana nga Kurso alang sa Bag-ong Magtutuo. Palihog hatagi ako og piho nga mga sugyot sa pagpangulo niini nga leksyon: unsaon pagsugod, unsaon pagpatin-aw sa mga punto uban ang adlaw-adlaw nga mga panig-ingnan, mga pangutana nga mahimong ilang ipangutana ug unsaon pagtubag, ug dayon giyahi ako sa pag-ampo uban sa pagtuo.
+935	Himoa og kard ang bersikulo nga sungkoron
+936	Nahuman ang tanang walo ka semana! Dalayegon ang Ginoo, ang usa ka espirituhanong anak nagbarug na sa lig-on nga pundasyon.
+937	Nahuman ang semana {0}. Kusgan unta siya sa Ginoo!
+938	Kasiguruhan sa Kaluwasan
+939	Tabangi sila nga mahibalo sa tinuod nga ang si bisan kinsa nga mituo kang Jesus adunay kinabuhing dayon karon, nagsalig sa saad sa Dios imbes sa mga pagbati.
+940	Nahinumdom ka ba nga nakadawat og gasa nga imong gusto kaayo sa pagkabata? Unsay imong gibati sa dihang nakuha nimo kini?
+941	Ang kinabuhing dayon usa ka gasa
+942	Giingon sa 1 Juan nga gihatag sa Dios kanato ang kinabuhing dayon, ug kini nga kinabuhi anaa sa iyang Anak. Ang kinabuhing dayon dili usa ka sertipiko nga atong makuha pinaagi sa paningkamot kondili usa ka gasa nga gihatag sa Dios nga libre. Pag-abot ug dawata kini, ug imo na kini.
+943	Siya nga adunay Anak adunay kinabuhi
+944	Ang yawe dili kon unsay imong gibati karon kondili kon nadawat ba nimo si Jesus. Ang Juan 1:12 nag-ingon nga sa tanan nga midawat kaniya, nga mituo sa iyang ngalan, gihatagan niya ug katungod nga mahimong mga anak sa Dios.
+945	Ang kasiguruhan naggikan sa pulong sa Dios
+946	Ang mga pagbati mausab sama sa panahon; ang saad sa Dios nagbarug sama sa usa ka bukid. Kon moabot ang pagduhaduha, ablihi ang imong Bibliya niining mga bersikulo ug ingna, "Gisulti na kini sa Dios, ug nagtuo ako."
+947	Kanus-a ug unsaon nimo pagdesisyon sa pagdawat kang Jesus?
+948	Kon adunay mangutana kanimo, "Sigurado ka ba nga naluwas ka?" unsay imong isulti?
+949	Kanus-a ka labing daling magduhaduha sa imong pagtuo?
+950	Giunsa nga ang pagkahibalo nga anaa na kanimo ang kinabuhing dayon makausab sa imong pag-atubang sa ugma?
+951	Basaha sa makusog ang 1 Juan 5:12 matag buntag
+952	Isulat ang bersikulo nga sungkoron sa usa ka kard o sa wallpaper sa imong telepono
+953	Matag gabii, magpasalamat sa Dios alang sa kinabuhing dayon sa usa ka sentensya
+954	Isulat ang petsa nga nagtuo ka: ang imong espirituhanong adlawng natawhan
+955	Isulti sa usa ka higala nga Kristohanon, "Anak na ako sa Dios karon."
+956	Minahal nga Amahan, salamat nga imong gipadala si Jesus aron mamatay ug mabanhaw alang kanako. Gidawat ko si Jesus isip akong Manluluwas ug Ginoo sa akong kinabuhi, ug nagtuo ako sa imong pulong: ang adunay Anak adunay kinabuhi. Gikan karon dili ako mosalig sa akong mga pagbati kondili sa imong saad nga anak mo ako ug anaa kanako ang kinabuhing dayon. Espiritu Santo, ipahinumdom kini kanako matag adlaw. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+957	Paminawa una ang sugilanon sa ilang desisyon ug dayegon ang lakang nga ilang gihimo.
+958	Kon wala pa sila makapasalig, ipaambit pag-usab nga klaro ang Upat ka Lakang sa Maayong Balita. Ayaw pagdali.
+959	Magpadala og mensahe niining semanaha: "Anak ka sa Dios. Tinuod kini."
+960	Pagkat-on sa pag-ampo: pakigsulti sa Amahan sama sa usa ka bata.
+961	Pagkat-on sa Pag-ampo
+962	Tabangi sila nga masabtan ang pag-ampo isip usa ka bata nga nakigsulti sa Amahan, ug magsugod sa pag-ampo adlaw-adlaw gamit ang Pag-ampo sa Ginoo.
+963	Unsa man ang kasagaran ninyong gipakigsultihan sa inyong pamilya o suod nga mga higala?
+964	Ang pag-ampo maoy usa ka bata nga nakigsulti sa Amahan
+965	Gitudloan kita ni Jesus nga magsugod sa "Amahan namo nga anaa sa langit." Ang pag-ampo dili nagkinahanglan og matahom nga mga pulong. Kini sinsero ug natural sama sa bata nga nakigsulti sa iyang amahan.
+966	Ang Pag-ampo sa Ginoo naghatag og porma sa pag-ampo
+967	Una dayegon ang Dios (balaanon ang imong ngalan), dayon hangyoa nga matuman ang iyang kabubut-on, ug dayon pag-ampo alang sa adlaw-adlaw nga mga panginahanglan, kapasayloan ug panalipod. Sa niini nga han-ay, ang atong pokus magpabilin sa Dios, dili sa atong kaugalingon.
+968	Makaampo ka mahitungod sa tanang butang
+969	Si Pablo nag-ingon nga ayaw kabalaka bahin sa bisan unsa, kondili sa tanang butang, pinaagi sa pag-ampo ug mga paghangyo, uban ang pagpasalamat, ipahibalo ang inyong mga hangyo sa Dios. Dako man o gamay, isulti sa Dios, ug ang iyang kalinaw nga molabaw sa tanan nga panabot magabantay sa imong kasingkasing.
+970	Nag-ampo ka na ba kaniadto? Unsaon nimo pag-ampo niadto?
+971	Unsang linya sa Pag-ampo sa Ginoo ang labing makahikap kanimo? Ngano?
+972	Unsa ang labing makapabalaka kanimo karon?
+973	Kanus-a ug asa nimo gusto nga mag-ampo matag adlaw?
+974	Mag-ampo og lima ka minuto matag buntag nga nagsunod sa Pag-ampo sa Ginoo
+975	Magsugod og kuwaderno sa pag-ampo ug isulat ang mga hangyo
+976	Isulat ang usa ka kabalaka ug itugyan kini sa Dios
+977	Sa wala pa matulog, ngalanan ang tulo ka butang nga imong gipasalamatan
+978	Magtakda og oras sa pag-ampo nga magkauban uban sa imong mentor
+979	Amahan, salamat nga makatawag ako kanimo og "Abba, Amahan." Gusto kong moanhi ug makigsulti kanimo matag adlaw. Gitugyan ko kanimo ang matag kabalaka sa akong kasingkasing; ipabantay ang imong kalinaw sa akong kasingkasing ug hunahuna. Tudloi ako sa pag-ampo suno sa imong kabubut-on, aron ang imong ngalan pasidunggan ug ang imong gingharian moabot sa akong kinabuhi. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+980	Ipakita ang usa ka yano nga pag-ampo aron makita nila nga ang pag-ampo mahimong ordinaryo.
+981	Ampoa ang Pag-ampo sa Ginoo linya sa linya uban kanila.
+982	Ayaw tul-ira ang ilang mga pulong; awhaga sila nga mosulti.
+983	Adlaw-adlaw nga pagbasa sa Bibliya: pagkuha og kusog gikan sa Kasulatan matag adlaw.
+984	Pagbasa sa Bibliya Adlaw-adlaw
+985	Tabangi sila nga magtukod og batasan sa adlaw-adlaw nga pagbasa sa Bibliya, nga nasayod nga ang Kasulatan mao ang pulong sa Dios ug ang sukdanan sa kinabuhi.
+986	Nawala ka na ba sa usa ka dili pamilyar nga dapit? Unsay labing gikinahanglan nimo?
+987	Ang Kasulatan dinasig sa Dios
+988	"Ang tanan nga Kasulatan dinasig sa Dios": ang Dios mismo naghatag sa iyang pulong pinaagi sa mga tawong magsusulat. Busa ang pagbasa sa Bibliya mao ang pamati sa Dios nga nagsulti kanako.
+989	Ang Kasulatan mao ang sukdanan sa kinabuhi
+990	Ang Kasulatan mapuslanon sa pagtudlo, pagbadlong, pagtul-id ug pagbansay sa pagkamatarong. Sama kini sa salamin nga nagpakita kanako sa akong kaugalingon ug sa pangsukod nga nagpakita sa husto ug sayop.
+991	Usa ka suga sa akong mga tiil
+992	"Ang imong pulong maoy suga sa akong mga tiil ug ang kahayag sa akong agianan." Ang suga nagpadan-ag sa sunod nga lakang, dili sa tibuok dalan sa kinabuhi. Basaha ang diyutay matag adlaw ug adunay kahayag ka alang karong adlawa.
+993	Unsa ang imong impresyon sa Bibliya kaniadto?
+994	Unsang oras sa adlaw ang labing angay nimo sa pagbasa?
+995	Kon makakita ka og butang nga dili nimo masabtan, unsay imong mahimo?
+996	Adunay bersikulo ba nga nakatabang kanimo bag-o lang?
+997	Basaha ang usa ka kapitulo sa Juan matag adlaw (21 ka kapitulo)
+998	Isulat ang pulong nga labing nakahikap kanimo sa matag kapitulo
+999	Pamalandonga sa tulo ka pangutana: Unsay akong nakita? Unsay kahulogan niini? Unsay akong buhaton?
+1000	Basaha ang bersikulo nga sungkoron sa usa ka sakop sa pamilya o higala
+1001	Linya-i ang usa ka sentensya niining app ug isulat ang imong pamalandong
+1002	Ginoo, salamat sa paghatag kanako sa imong pulong. Ablihi ang akong mga mata aron makakita og kahibulongang mga butang niini. Gusto kong basahon ang imong pulong matag adlaw ug pasagdan kini nga mahimong suga sa akong mga tiil ug kahayag sa akong agianan. Espiritu Santo, tabangi ako nga dili lang mobasa kondili mobuhat sa unsay giingon niini. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+1003	Susiha uban kanila ang sulod sa Bibliya ug tabangi sila nga makit-an ang Juan.
+1004	Basaha nga magkauban ang Juan 1 ug ipakita ang tulo ka pangutana sa pamalandong.
+1005	Pangutana matag semana kon hangtod asa na ang ilang nabasa ug ipaambit ang imong gikat-unan.
+1006	Ang presensya sa Espiritu Santo: nagpuyo ang Dios diha kanato.
+1007	Ang Presensya sa Espiritu Santo
+1008	Tabangi sila nga makaila sa Espiritu Santo isip ang Maghuhupay nga nagpuyo diha sa mga magtutuo, ug makakat-on sa pagsunod sa iyang giya ug sa pagpamunga sa iyang bunga.
+1009	Aduna bay tawo sa imong kinabuhi nga kanunay nga nag-uban kanimo ug nagtabang kanimo?
+1010	Ang Espiritu usa pa ka Maghuhupay
+1011	Nagsaad si Jesus nga mag-ampo siya sa Amahan ug hatagan kita og laing Maghuhupay aron makig-uban kanato hangtod sa kahangtoran: usa nga anaa sa imong kiliran nga motabang, mohupay ug mogiya kanimo.
+1012	Ang Espiritu nagpuyo diha kanimo
+1013	"Siya nagpuyo uban kaninyo ug maanaa kaninyo." Dili ka nag-inusara sa pag-atubang sa kinabuhi; ang Dios mismo nagpuyo sa imong kasingkasing. Mosalig sa Espiritu uban sa imong kasingkasing, dili lang sa imong kaugalingon uban sa imong ulo.
+1014	Ang bunga sa Espiritu
+1015	Gugma, kalipay, kalinaw, pasensya, kaluoy, pagkamaayo, pagkamatinud-anon, kalumo ug pagpugong sa kaugalingon. Kini dili makuha pinaagi sa paningkamot; kini motubo sa kinaiyahan samtang ang Espiritu maghari sa sulod.
+1016	Nabati ba nimo nga ang Dios nagtabang o nagduso kanimo?
+1017	Hain niining siyam ka bunga ang labing gikinahanglan nimo?
+1018	Kanus-a ka labing daling mosalig sa imong kaugalingon ug makalimot sa Espiritu?
+1019	Unsang bunga ang gusto nimong ipatubo sa balay o sa trabaho niining semanaha?
+1020	Pag-ampo matag buntag: "Espiritu Santo, pun-a ako ug giyahi ako."
+1021	Pili-a ang usa ka bunga matag adlaw ug pangitaa ang higayon sa pagpuyo niini
+1022	Matag gabii, repasoha kon asa nimo gisunod ang Espiritu ug asa wala
+1023	Hinumdomi ang Galacia 5:22-23
+1024	Ipaambit ang usa ka kasinatian sa tabang sa Espiritu uban sa imong mentor
+1025	Espiritu Santo, salamat sa pagpuyo diha kanako isip akong Maghuhupay. Gihatag ko kanimo ang akong kasingkasing matag adlaw ug dili na lang ako mosalig sa akong kaugalingon. Pun-a ako ug giyahi ako, ug patubuon diha kanako ang gugma, kalipay, kalinaw, pasensya, kaluoy, pagkamaayo, pagkamatinud-anon, kalumo ug pagpugong sa kaugalingon, aron makita sa uban si Jesus diha kanako. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+1026	Pagsulti nga yano mahitungod sa Espiritu, nga dili sila hadlokon o sobra nga mausisaon.
+1027	Ipaambit ang tinuod nga panig-ingnan sa pagduso sa Espiritu kanimo.
+1028	Tabangi sila nga mopili og usa ka bunga nga pagtutukan niining semanaha.
+1029	Pagdaog sa tintasyon: ang Dios naghatag og paagi sa pag-ikyas.
+1030	Pagdaog sa Tintasyon
+1031	Tabangi sila nga mahibalo nga ang pagtintal dili sala, ang Dios kanunay naghatag og paagi sa pag-ikyas, ug kon mahulog sila makasugid sila ug makabarug pag-usab.
+1032	Unsang tintasyon ang labing lisod nimong biyaan sa adlaw-adlaw nga kinabuhi karon? (Dili kinahanglan ipaambit ang mga detalye.)
+1033	Ang tanan nag-atubang og tintasyon
+1034	Walay tintasyon nga midangat kaninyo nga wala mahitabo sa tanang katawhan. Ang pagtintal dili nagpasabot nga huyang ang imong pagtuo; si Jesus mismo gitintal. Ang importante mao kon unsaon nato pagtubag.
+1035	Ang Dios naghatag og paagi sa pag-ikyas
+1036	Ang Dios matinud-anon; dili siya motugot nga tintalon ka labaw pa sa imong makaya, ug uban sa tintasyon siya maghatag ug pamaagi sa pag-ikyas. Ang paagi sa pag-ikyas kasagaran mao ang pagbiya sa dapit, pagtawag og espirituhanong kauban, o pagsugod sa pag-ampo.
+1037	Kon mahulog ka, magsugid
+1038	Kon isugid nato ang atong mga sala, siya matinud-anon ug matarong nga mopasaylo kanato. Ayaw pagtago. Balik sa Dios ug balik sa imong espirituhanong pamilya. Ang mapainubsanon nga pagsugid mosangpot sa kadaugan pag-usab.
+1039	Sa dihang nag-atubang ka og tintasyon kaniadto, unsaon nimo kini kasagarang pagdumala?
+1040	Sa unsang mga takna o kahimtang ka labing dali mahulog?
+1041	Unsang "paagi sa pag-ikyas" ang imong maandam alang sa imong kaugalingon?
+1042	Kinsa ang mahimong imong kauban sa pag-ampo niini nga bahin?
+1043	Isulat ang usa ka tintasyon nga kanunay nimong giatubang ug hangyoa ang imong espirituhanong ginikanan nga mag-ampo
+1044	Pag-andam og piho nga paagi sa pag-ikyas alang niana nga tintasyon
+1045	Hinumdomi ang 1 Corinto 10:13 niining semanaha
+1046	Kon moabot ang tintasyon, isulti dayon: "Jesus, tabangi ako."
+1047	Kon mahulog ka, isugid sa Dios sa samang adlaw ug isulti sa imong mentor
+1048	Amahan, salamat nga ikaw matinud-anon ug nahibalo ka sa akong kahuyang. Kon moabot ang tintasyon, ipahinumdom kanako nga kuhaon ang paagi sa pag-ikyas nga imong gihatag. Giila ko nga nag-inusara ako mahulog, apan uban kanimo makabarug ako. Kon mahulog ako, mobalik ako kanimo ug mosugid dayon, tungod kay mopasaylo ka. Ipabilin ako nga mapainubsanon ug nagsalig kanimo, nagdaog adlaw-adlaw. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+1049	Ipaambit una ang imong kaugalingong sugilanon sa pagdaog sa tintasyon aron maghimo og kasegurohan.
+1050	Ayaw pugsa sila sa mga detalye; tahura unsay andam nilang ipaambit.
+1051	Magkasabot sa paagi sa paghangyo og tabang, sama sa yano nga mensahe nga code.
+1052	Ang pamilya sa Dios: nagkinahanglan kita sa usag usa.
+1053	Ang Pamilya sa Dios
+1054	Tabangi sila nga masabtan nga ang pagtuo mopasulod kanila sa pamilya sa Dios, diin kinahanglan nila ang kanunay nga pagtigom, pag-apil sa gamay nga grupo, ug paghigugmaay.
+1055	Unsa sa imong hunahuna ang labing importante sa usa ka maayong pamilya?
+1056	Ang pagtuo mopasulod kanimo sa pamilya sa Dios
+1057	Ang Dios mao ang atong Amahan, ug ang mga magtutuo mga igsoon. Ang iglesia dili usa ka bilding kondili ang pamilya sa Dios.
+1058	Ayaw hunonga ang pagtigom
+1059	Ang Hebreohanon nag-ingon nga dili nato hunongon ang panagtigom, sama sa gibuhat sa pipila, kondili awhagaay. Ang usa ka baga mohugaw dayon; ang mga baga nga magkauban magpadayon sa pagsiga.
+1060	Awhaga ang usag usa
+1061	Ang unang iglesia nagpahinungod sa pagtulon-an sa mga apostoles, sa panag-uban, sa pagbali sa tinapay ug sa pag-ampo. Sa usa ka gamay nga grupo magbasa, magpaambit ug mag-ampo kita nga magkauban ug magdala sa usag usa.
+1062	Unsa ang imong unang impresyon sa iglesia?
+1063	Unsa ang imong labing dako nga babag sa kanunay nga pagtigom?
+1064	Unsay imong gipaabot nga madawat sa usa ka gamay nga grupo? Unsay imong mahatag?
+1065	Hain nga igsoon ang gusto nimong makaila niining semanaha?
+1066	Moapil sa usa ka serbisyo sa Domingo
+1067	Moapil sa usa ka gamay nga grupo, sa personal o online
+1068	Makaila og tulo ka igsoon ug isulat ang ilang mga ngalan
+1069	Pag-ampo alang sa usa ka tawo sa imong gamay nga grupo
+1070	Magpadala og mensahe sa pagdasig sa usa ka igsoon
+1071	Amahan, salamat sa paghimo kanako nga bahin sa imong pamilya. Magpadayon ako sa pagtigom uban sa imong katawhan. Tabangi ako nga mobukas sa akong gamay nga grupo ug makakat-on sa paghigugma ug pagsuporta sa uban. Atong awhagaay ang usag usa ngadto sa gugma ug maayong mga buhat. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+1072	Uban kanila sa usa ka serbisyo o gamay nga grupo niining semanaha.
+1073	Ipaila sila sa duha o tulo ka angay nga mga igsoon.
+1074	Bantayi kon sila gibiyaan ba sa grupo.
+1075	Usa ka walay-kaugalingon nga bag-ong kinabuhi: dili na ako, kondili si Cristo.
+1076	Usa ka Walay-Kaugalingon nga Bag-ong Kinabuhi
+1077	Tabangi sila nga masabtan nga sila usa ka bag-ong binuhat, ug makakat-on sa pagsalikway sa kaugalingon aron si Jesus mabuhi ug maghari diha kanila.
+1078	Kon makasugod ka pag-usab sa usa ka butang, unsa kini?
+1079	Ikaw usa ka bag-ong binuhat
+1080	Si bisan kinsa nga anaa kang Cristo, usa na siya ka bag-ong binuhat; ang daan miagi na, ang bag-o miabot na. Kini dili pagpalambo sa kaugalingon; ang Dios naghatag kanimo og hingpit nga bag-ong kinabuhi.
+1081	Dili na ako, kondili si Cristo
+1082	Si Pablo nag-ingon, "Dili na ako ang nabuhi, apan si Cristo nagpuyo kanako." Ang daan nga kaugalingon nagbutang sa iyang kaugalingon sa sentro ug gustong maghari; ang bag-ong kaugalingon nagtugot nga si Jesus mao ang Hari ug mopuyo sa sulod.
+1083	Ang pagpaubos mopildi sa garbo
+1084	Ang tawo nga nagtutok sa iyang kaugalingon dali nga mahimong mapagarbohon, nagtandi ug nasuko; ang walay-kaugalingon nga tawo mobalik sa iyang husto nga dapit ug tugotan ang Dios nga mahimong Dios. Usba ang imong hunahuna ug mausab ang imong kinabuhi; usba ang imong kinabuhi ug mausab ang imong adlaw-adlaw nga pagpuyo. Ang kausaban nagsugod kanako, ug sa balay.
+1085	Unsang mga kausaban ang imong nakita sa imong kaugalingon sukad sa pagtuo?
+1086	Sa unsang mga bahin ka labing gustong ikaw ang maghari?
+1087	Unsa ang hitsura sa "pagtugot nga si Jesus mao ang Hari" sa imong balay?
+1088	Unsang walay-kaugalingon nga buhat sa pag-alagad ang imong mahimo alang sa imong pamilya niining semanaha?
+1089	Hinumdomi ang Galacia 2:20
+1090	Himoa ang usa ka buhat sa pag-alagad sa balay nga walay gipaabot nga balos
+1091	Kon may sayop nga mahitabo, mohunong ug mag-ampo: "Jesus, ikaw ang Hari."
+1092	Mangayo og pasaylo o magpasalamat sa tawo nga imong gipagarbohan
+1093	Isulat ang tulo ka kausaban gikan sa wala pa ug human sa imong pagtuo
+1094	Ginoong Jesus, salamat sa paghimo kanako nga bag-ong binuhat. Gihatag ko kanimo ang trono sa akong kinabuhi ug dili na ako ang maghari. Dili na ako ang nabuhi, kondili ikaw ang nagpuyo kanako. Kuhaa ang akong garbo ug himoa ako nga mapainubsanon ug walay-kaugalingon, aron sa balay ug sa trabaho makita sa mga tawo ikaw. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+1095	Ipaambit ang imong kaugalingong pakigbisog sa pagkat-on og pagkawalay-kaugalingon; ayaw pagsangyaw.
+1096	Tabangi sila nga makakaplag og usa ka piho ug mahimo nga buhat sa pag-alagad.
+1097	Dayega ang mga kausaban nga gipakita na nila, bisan pa ka gamay.
+1098	Pagpaambit sa imong sugilanon: pagpasa sa maayong balita.
+1099	Pagpaambit sa Imong Sugilanon
+1100	Tabangi sila nga magsulat og tulo-ka-minuto nga pagpamatuod, ilista ang ilang kaugalingong listahan sa pag-ampon, ug magsugod nga mahimong espirituhanong ginikanan sa uban.
+1101	Aduna bay maayong balita bag-o lang nga dili nimo mahulat nga isulti sa usa ka tawo?
+1102	Ang Espiritu naghatag og gahom sa pagsaksi
+1103	Miingon si Jesus nga makadawat kita og gahom sa dihang ang Espiritu Santo mokunsad kanato, ug mahimo kitang iyang mga saksi. Ang pagsaksi dili nagdepende sa maayong pagsulti kondili sa gahom sa Espiritu.
+1104	Ang pagpamatuod nagsulti kon unsay gibuhat sa Dios alang kanimo
+1105	Dili kinahanglan ang pakigsangka. Ipaambit lang nga matinud-anon: kinsa ka kaniadto, giunsa nimo paghimamat si Jesus, ug giunsa ka niya pag-usab. Mao kana ang imong tulo-ka-minuto nga pagpamatuod.
+1106	Tubaga uban ang kalumo ug pagtahod
+1107	Si Pedro nag-ingon nga kanunay andam sa paghatag og tubag, uban ang kalumo ug pagtahod. Sugdi sa mga tawo sa imong palibot: pamilya, mga kauban sa trabaho, mga higala. Sila ang mga tawo nga gibutang sa Dios sa imong 920.
+1108	Giunsa ang imong kinabuhi sa wala pa ka mituo?
+1109	Sa unsang bahin ka labing gibag-o ni Jesus?
+1110	Kinsa ang tulo ngadto sa lima ka tawo sa imong palibot nga labing gusto nimong makaila kang Jesus?
+1111	Giunsa nimo pagsugod ang pag-ampo alang kanila ug pag-atiman kanila?
+1112	Isulat ang imong pagpamatuod gamit ang Tulo-ka-Minuto nga Magsusulat og Pagpamatuod
+1113	Isulti ang imong pagpamatuod sa imong mentor kausa
+1114	Ilista ang tulo ngadto sa lima ka ngalan ug idugang sa pahina sa Pamilya
+1115	Pag-ampo alang sa imong listahan sa pag-ampon sa ngalan matag adlaw
+1116	Pangitaa ang higayon sa pagpaambit sa imong pagpamatuod sa usa kanila
+1117	Amahan, salamat sa pagluwas kanako ug sa pagbag-o kanako. Espiritu Santo, umanhi kanako ug hatagi ako og gahom nga mahimong imong saksi. Gibutang ko ang akong listahan sa pag-ampon sa imong mga kamot: ablihi ang ilang mga kasingkasing, abli og ganghaan alang sa mensahe, ug hatagi ako og gugma alang kanila. Himoa usab ako nga espirituhanong ginikanan sa uban, nga ipasa kini gikan sa kaliwatan ngadto sa kaliwatan. Sa ngalan sa Ginoong Jesus ako nag-ampo, Amen.
+1118	Ipatug-an sila sa ilang pagpamatuod kausa ug hatagi sila og piho nga pagdasig.
+1119	Tabangi sila nga magsulat sa ilang listahan sa pag-ampon ug ampoan kini nga magkauban.
+1120	Maghimo og gamay nga panalangin sa pagkahuman ug dapita sila sa sunod nga yugto.
+1121	Pagkahuman: bunyag, kanunay nga gamay nga grupo, ug pagsugod sa pagkahimong espirituhanong ginikanan.
+1122	Door43

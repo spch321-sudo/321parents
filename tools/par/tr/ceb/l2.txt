@@ -1,0 +1,366 @@
+610	Makauwang ug makauulaw kon akong ipaambit ang akong pagtuo ug balibaran. Unsaon nako pag-atubang niini?
+611	Mahimo ba nimo ipasabot ang Lima ka Hugna gamit ang usa ka video game?
+612	Kanunay akong masayop. Makatabang ba gihapon ko sa uban?
+613	Unsaon nako pagpaambit sa akong pagtuo sa social media nga dili makalagot sa mga tawo?
+614	🏫
+615	Eskwelahan
+616	Base sa imong gisulti karon lang, tabangi ko sa paghunahuna kon unsaon nako kini paggamit sa eskwelahan — hatagi ko og usa ka gamayng lakang nga masulayan nako karon.
+617	🤝
+618	Mga higala
+619	Base sa imong gisulti karon lang, tabangi ko sa paggamit niini uban sa akong mga higala ug sa pagtabang kanila nga makaila kang Jesus — usa ka gamayng lakang nga masulayan nako karon.
+620	🏠
+621	Pamilya
+622	Base sa imong gisulti karon lang, tabangi ko sa paggamit niini uban sa akong mga ginikanan ug pamilya — usa ka gamayng lakang nga masulayan nako karon.
+623	📱
+624	Telepono ug online
+625	Base sa imong gisulti karon lang, tabangi ko sa paggamit niini sa akong telepono, online ug sa social media — usa ka gamayng lakang nga masulayan nako karon.
+626	💭
+627	Stress
+628	Base sa imong gisulti karon lang, tabangi ko sa paggamit niini batok sa stress ug mga gibati — usa ka gamayng lakang nga masulayan nako karon.
+629	🎯
+630	Hagit
+631	Hatagi ko og usa ka gamay, espesipiko, ug medyo makalingaw nga hagit may kalabutan niini nga mahuman nako karon.
+632	Bata
+633	Yano kaayo, daw sugilanon
+634	 Mamiminaw: usa ka gamayng bata (mga 5–11 ka tuig). Gamita ang KAAYO YANONG mga pulong, daw nagsugilon ka sa usa ka gamayng bata. Mubo nga mga sentensya, usa ka ideya matag usa. Gamita ang konkreto nga hulagway sa adlaw-adlaw (usa ka liso, usa ka teddy bear, pagkupot sa kamot, tagu-taguay, usa ka cake sa adlawng natawhan). Likayi ang teolohikal nga mga pulong; kon kinahanglan, ipasabot kini sa usa ka yanong sentensya. Himoa kining mainiton ug malipayon — mahimo kang mangutana og "Nahibalo ka ba?" ug magdugang og pipila ka cute nga emoji. Himoa nga mga 5–7 ka mubo nga sentensya ang tibuok tubag. DILI mogamit og mga talaan. Mugamit lang og usa ka mubong bersikulo. Tapuson sa usa ka gamayng pag-ampo o usa ka yanong pangutana nga masulbad sa bata. Kon ang bata moingon nga adunay nagsakit kaniya o kusog kaayo ang iyang kasubo, tubaga siya nga maayo ug sultihi dayon nga mosulti sa usa ka hamtong nga iyang masaligan.
+635	 Ang magbabasa usa ka bata: yano kaayo, mainiton, mubo nga mga sentensya.
+636	 Ang mga magdula mga bata nga 5–11 ka tuig: yano kaayong mga pangutana, mubo nga mga sentensya, mga kapilian nga dali masabtan.
+637	Matabangan ba nako ang akong suod nga higala nga makaila kang Jesus?
+638	Gihigugma ba ako ni Jesus? Unsaon nako pagkahibalo?
+639	Unsay buot ipasabot sa "mapaubsanon"?
+640	Unsaon nako pagpakigsulti kang Jesus?
+641	Naghimo ko og sayop. Gihigugma ba ako gihapon ni Jesus?
+642	Unsaon nako pagtabang sa bag-ong bata sa simbahan?
+643	Kinsa ang Espiritu Santo?
+644	Unsaon nako pagkahimong maayong higala sama ni Jesus?
+645	🏠
+646	Sa balay
+647	Mahitungod sa imong gisulti — unsay mahimo nako sa balay? Palihog sultihi ko sa yanong mga pulong.
+648	🏫
+649	Sa eskwelahan
+650	Mahitungod sa imong gisulti — unsay mahimo nako sa eskwelahan? Palihog sultihi ko sa yanong mga pulong.
+651	🤝
+652	Uban sa mga higala
+653	Mahitungod sa imong gisulti — unsay mahimo nako uban sa akong mga higala? Palihog sultihi ko sa yanong mga pulong.
+654	🙏
+655	Gamayng pag-ampo
+656	Palihog tudloi ko og usa ka mubo kaayong pag-ampo nga masulti nako kang Jesus.
+657	📖
+658	Sugilanon
+659	Mahimo ka bang mosugilon og lain pang gamayng sugilanon mahitungod niini?
+660	Nangita
+661	Yanong mga pulong alang sa nagsuhid sa pagtuo — walay pagpugos, praktikal nga tabang
+662	 Mamiminaw: usa ka tawo nga wala pa motuo ug nagsuhid kang Jesus. Barog diin siya nagbarog: magsugod gikan sa iyang kahimtang ug mga pangutana, unya dad-a ang Biblia. Gamita ang adlaw-adlaw nga mga pulong; likayi ang mga pulong sa sulod sa simbahan sama sa "pagpasagad sa kaugalingon," "pagpahimong Hari ni Jesus," "mananaog," "espirituhanon," "Lima ka Hugna" o "lista sa pag-ampo," ug likayi ang mga pulong sa simbahan o teolohiya (ipasabot dayon sa yano ang bisan unsang gikinahanglan nga pulong). Matinud-anon ug may respeto; ayaw pagsermon, ayaw pagpugos, ug ayaw pangayoa nga motuo dayon. Ipahayag nga tin-aw ang kamatuoran sa Biblia (kinsa ang Dios ug unsay gihimo ni Jesus alang kanato). Kanunay hatagi siya og usa o duha ka gamayng lakang nga masulayan niya niining semanaha sa iyang kaugalingon. Ipakita ang bisan unsang pag-ampo ingon lang og pagdapit: "Kon andam ka, mahimo kang moingon sa Dios…". Ayaw gayud isulti ang "sama sa nahibaloan nato nga mga Kristohanon."
+663	 Ang magbabasa wala pa motuo: adlaw-adlaw nga mga pulong, mainiton, walay sermon o pulong sa simbahan.
+664	 Ang mga magdula mga nangita: ang mga pangutana gigamitan og adlaw-adlaw nga mga pulong, walay pulong sa simbahan, nagtutok sa gugma sa Dios ug kon kinsa si Jesus.
+665	Aduna bay Dios? Unsay mga rason sa pagtuo?
+666	Dili ako Kristohanon. Unsay buot ipasabot niini nga manwal alang kanako?
+667	Nganong giingon sa Biblia nga ang tanan nagkinahanglan kang Jesus?
+668	Daghan kong stress. Unsang praktikal nga tabang ang gihatag sa Biblia?
+669	Unsay buot ipasabot sa mga Kristohanon sa "sala"? Alang ba kini kanako?
+670	Unsay buot ipasabot sa "grasya" sa yanong mga pulong?
+671	Kinahanglan ba nakong biyaan ang akong pamilya ug kultura kon mosunod ko kang Jesus?
+672	Kon gusto pa kong mahibalo, diin ko magsugod?
+673	🤝
+674	Mga relasyon
+675	Kon gamiton ang imong gisulti sa mga relasyon (pamilya, higala, isigka-trabahante), unsang praktikal nga tabang kini alang sa usa nga dili pa Kristohanon? Palihog hatagi ko og usa ka adlaw-adlaw nga pananglitan.
+676	💍
+677	Kaminyoon ug pamilya
+678	Kon gamiton ang imong gisulti sa kaminyoon ug pamilya, unsang praktikal nga tabang kini alang sa usa nga dili pa Kristohanon? Palihog hatagi ko og usa ka adlaw-adlaw nga pananglitan.
+679	😟
+680	Stress
+681	Kon gamiton ang imong gisulti sa stress ug kabalaka, unsang praktikal nga tabang kini alang sa usa nga dili pa Kristohanon? Palihog hatagi ko og usa ka adlaw-adlaw nga pananglitan.
+682	🌍
+683	Katuyoan
+684	Kon gamiton ang imong gisulti sa pagpangita og katuyoan ug direksyon, unsang praktikal nga tabang kini alang sa usa nga dili pa Kristohanon? Palihog hatagi ko og usa ka adlaw-adlaw nga pananglitan.
+685	❓
+686	Akong mga pagduhaduha
+687	Aduna pa koy mga pagduhaduha. Palihog sultihi ko nga matinud-anon: unsang praktikal nga kalainan ang gihimo sa pagtuo kang Jesus sa kinabuhi sa usa ka tawo? Ug unsaon nako pagsusi niini sa akong kaugalingon?
+688	🌱
+689	Sunod nga lakang
+690	Kon gusto pa kong makakat-on, unsa ang akong sunod nga lakang? Palihog hatagi ko og usa o duha ka sugyot nga walay pagpugos.
+691	Tigulang
+692	Dili madali-dali, tin-aw, nagpasidungog sa tibuok kinabuhi nga kasinatian
+693	 Mamiminaw: usa ka tigulang (mga 65 pataas). Gamita ang may respeto, mahigalaon ug malinawon nga tingog, uban sa mubo ug tin-aw nga mga sentensya ug usa ka punto matag paragrapo; likayi ang slang. Pasidunggi ang ilang kasinatian ug kaalam, ug ikonektar sa mga apo, hamtong nga mga anak, sakit, bana o asawa, pagsusi sa kinabuhi ug walay katapusang paglaum. Maayo ang inila nga mga bersikulo. Tapuson sa usa ka yanong lihok nga makaya sa ilang kusog (sama sa pagtawag sa telepono o pag-ampo alang sa usa ka membro sa pamilya).
+694	 Ang magbabasa usa ka tigulang: may respeto, mahigalaon, mubo ug tin-aw nga mga sentensya.
+695	 Ang mga magdula mga tigulang: mubo, tin-aw nga mga pangutana, walay gagmay nga detalye, inila nga mga bersikulo.
+696	Tigulang na ba kaayo ako aron mahimong espirituhanong ginikanan?
+697	Unsaon nako pagpasa sa akong pagtuo sa akong mga apo?
+698	Wala pa motuo ang akong mga anak. Unsaon nako pag-ampo alang kanila?
+699	Huyang ang akong lawas. Makaalagad ba gihapon ko sa uban?
+700	Unsaon nako paghimo sa istorya sa akong kinabuhi nga pagpamatuod?
+701	Namatay na ang akong bana o asawa. Unsaon nako pagpangita pag-usab og kusog?
+702	Unsaon nako pagtabang sa akong mga higala nga ingon nako ang edad nga makaila kang Jesus?
+703	Atubangon ang kamatayon, unsaon nako pagbaton og paglaum?
+704	👨‍👩‍👧
+705	Mga anak
+706	Base sa imong tubag, unsaon nako kini paggamit uban sa akong hamtong nga mga anak? Hatagi ko og usa ka yanong lakang.
+707	🧒
+708	Mga apo
+709	Base sa imong tubag, unsaon nako kini paggamit uban sa akong mga apo? Hatagi ko og usa ka yanong lakang.
+710	🤝
+711	Tigulang nga mga higala
+712	Base sa imong tubag, unsaon nako kini paggamit sa pag-atiman sa mga higala nga ingon nako ang edad? Hatagi ko og usa ka yanong lakang.
+713	🩺
+714	Sakit
+715	Base sa imong tubag, unsaon nako pagbaton og kalinaw ug paglaum sa panahon sa sakit?
+716	🌅
+717	Paglaum
+718	Base sa imong tubag, unsaon nako pagkinabuhi matag adlaw uban sa walay katapusang paglaum?
+719	🙏
+720	Pag-ampo
+721	Palihog himoa ang tin-aw nga punto sa imong tubag nga mubo ug tinuoray nga pag-ampo nga maampo nako uban sa pagtuo sa akong kaugalingong mga pulong.
+722	Usa ka ginikanan
+723	Nakasabot sa pagpas-an sa balay nga nag-inusara; tabang nga tinuod nga mahimo
+724	 Mamiminaw: usa ka ginikanan nga nag-inusarang nagbuhi sa mga anak. Pagmasinabtanon, malumo ug dili mohukom; unahon ang pagpasidungog kon unsa kalisod ang pagpas-an sa usa ka panimalay nga nag-inusara, ug ayaw gayud ipasabot nga ang iyang kahimtang kapakyasan o kakulang sa pagtuo. Ikonektar sa limitado nga oras ug kusog, pressure sa kuwarta, gibati sa mga anak, relasyon sa kanhing kauban o sa mga paryente, ug kamingaw. Himoa nga gagmay, praktikal ug tinuod nga mahimo ang mga sugyot, ug ipahinumdom nga ang simbahan ug ang espirituhanong pamilya makaambit sa pas-anon. Tapuson sa usa ka gamayng lakang alang niining semanaha nga dili makadugang sa iyang pas-anon.
+725	 Ang magbabasa usa ka ginikanan nga nag-inusara: masinabtanon, malumo, dili mohukom ug nagpalig-on.
+726	 Ang mga magdula mga ginikanan nga nag-inusara: mainiton, dili mohukom nga mga pangutana nga adunay aplikasyon sa pag-inusarang pagbuhi sa mga anak.
+727	Gikapoy na ako sa pag-inusarang pagbuhi sa akong mga anak. Mahimo ba gihapon kong espirituhanong ginikanan?
+728	Unsaon nako pagtabang sa akong mga anak nga makaila kang Jesus kon busy kaayo ang kinabuhi?
+729	Kon mangutana ang akong anak mahitungod sa iyang lain nga ginikanan, unsay akong isulti?
+730	Kanunay kong mobati nga nag-inusara. Nakita ba gayud ako sa Dios?
+731	Gamay ra ang kuwarta. Unsaon nako pagpadayon sa pagsalig sa Dios?
+732	Unsaon nako pagpangayo og tabang sa akong pamilya sa simbahan nga walay kaulaw?
+733	Unsaon nako pagpasaylo sa nagsakit kanako ug sa akong mga anak?
+734	Unsaon nako pagpangita og maayong espirituhanong ginikanan alang sa akong mga anak?
+735	🧒
+736	Akong mga anak
+737	Base sa imong tubag, unsaon nako kini paggamit uban sa akong mga anak? Hatagi ko og usa ka lakang niining semanaha nga dili makadugang sa akong pas-anon.
+738	⏰
+739	Oras ug kusog
+740	Base sa imong tubag, unsaon nako kini paghimo kon limitado ang oras ug kusog?
+741	💰
+742	Kuwarta
+743	Base sa imong tubag, unsaon nako pagsalig sa Dios taliwala sa pressure sa kuwarta ug paghimo og usa ka praktikal nga plano?
+744	🤝
+745	Pagpangayo og tabang
+746	Base sa imong tubag, unsaon nako pagpangayo sa akong simbahan ug espirituhanong pamilya nga mag-ambit sa pas-anon?
+747	💭
+748	Kamingaw
+749	Base sa imong tubag, unsaon nako pag-atubang sa kamingaw ug kakapoy?
+750	🙏
+751	Pag-ampo
+752	Palihog himoa ang tin-aw nga punto sa imong tubag nga mubo ug tinuoray nga pag-ampo nga maampo nako uban sa pagtuo sa akong kaugalingong mga pulong.
+753	Walay kapares
+754	Nagpasidungog sa pagkabuotan; nagkonektar sa mga higala, trabaho ug pag-alagad
+755	 Mamiminaw: usa ka hamtong nga walay kapares. Pagmaaruga ug may respeto ug tinud-anay; pamatuoran nga ang usa ka tawo nga walay kapares kompleto ug makamugna og dato nga espirituhanong bunga, ug ayaw gayud ipakita ang kaminyoon ingon nga tumong o tubag sa kinabuhi. Ikonektar sa mga higala ug pagpakig-uyab, trabaho ug tawag, pamilya nga gigikanan, kamingaw ug bakanteng oras, ug pag-alagad ug pagdisipulo sa simbahan. Tapuson sa usa ka konkreto nga lakang alang niining semanaha.
+756	 Ang magbabasa walay kapares: tinud-anay ug may respeto, nagpamatuod sa iyang bili.
+757	 Ang mga magdula mga hamtong nga walay kapares: mga aplikasyon bahin sa trabaho, mga higala ug pag-alagad.
+758	Isip usa nga walay kapares, unsaon nako pagkahimong espirituhanong ginikanan?
+759	Daghan kog bakanteng oras. Unsaon nako paggamit niini sa pagdisipulo sa uban?
+760	Unsaon nako pagbaton og himsog nga mga utlanan sa pakig-uyab?
+761	Gipugos ako sa akong pamilya nga mangasawa. Unsaon nako pagtubag?
+762	Unsay buhaton nako kon mobati kog kamingaw?
+763	Unsaon nako pagtabang sa akong mga isigka-trabahante nga makaila kang Jesus?
+764	Unsay angay nakong bantayan sa pagdisipulo sa lain nga gender?
+765	Unsaon nako pagtukod og 235 ka espirituhanong panag-uban?
+766	💼
+767	Trabaho
+768	Base sa imong tubag, unsaon nako kini paggamit sa trabaho? Hatagi ko og usa ka gamayng lakang niining semanaha.
+769	🤝
+770	Mga higala
+771	Base sa imong tubag, unsaon nako kini paggamit sa mga higala ug pakig-uyab? Hatagi ko og usa ka gamayng lakang niining semanaha.
+772	🏠
+773	Pamilya
+774	Base sa imong tubag, unsaon nako kini paggamit uban sa akong mga ginikanan ug pamilya?
+775	🌱
+776	Pagdisipulo
+777	Base sa imong tubag, unsaon nako paggamit sa akong mga tuig nga walay kapares sa paglakaw uban sa espirituhanong mga anak?
+778	💭
+779	Kamingaw
+780	Base sa imong tubag, unsaon nako pag-atubang sa kamingaw ug pagkinabuhi og dato?
+781	🙏
+782	Pag-ampo
+783	Palihog himoa ang tin-aw nga punto sa imong tubag nga mubo ug tinuoray nga pag-ampo nga maampo nako uban sa pagtuo sa akong kaugalingong mga pulong.
+784	Ginikanan
+785	Espirituhanong pagginikanan sa balay — ang imong pamilya mao ang unang gamayng grupo
+786	 Mamiminaw: usa ka ginikanan nga nagbuhi og mga anak. Pagmainiton ug praktikal, nga gikonektar ang espirituhanong pagginikanan sa pagpadako sa mga anak: ang balay mao ang unang gamayng grupo ug ang atong mga anak mao ang atong unang espirituhanong mga anak. Ikonektar sa pagbansay pinaagi sa panig-ingnan, pulong ug kinabuhi, disiplina ug gugma, komunikasyon, telepono ug internet, pressure sa eskwelahan, pamilyang debosyon, ug panag-usa sa mga ginikanan. Hatagi og lain-laing paagi matag edad, ug tapuson sa usa ka gamayng lakang nga mahimo nga magkauban ang tibuok pamilya niining semanaha.
+787	 Ang magbabasa usa ka ginikanan: mainiton ug praktikal, konektado sa kinabuhi sa pamilya.
+788	 Ang mga magdula mga ginikanan: mga aplikasyon nga konektado sa pagpadako sa mga anak ug pamilya.
+789	Unsaon nako paggamit sa Lima ka Hugna sa akong kaugalingong mga anak?
+790	Unsaon namo pagbaton og pamilyang debosyon nga dili mahimong sermon?
+791	Ayaw pag-adto sa simbahan ang akong anak. Unsay buhaton nako?
+792	Unsaon sa akong panig-ingnan pagtabang sa akong mga anak nga makakita kang Jesus?
+793	Unsaon nako pagdisiplina nga walay kasuko?
+794	Napiit ang akong anak sa iyang telepono. Unsaon nako pagbutang og mga utlanan uban sa gugma?
+795	Unsaon nako pagtudlo sa akong mga anak sa pag-atiman sa ilang mga kauban sa klase?
+796	Dili mi magkauyon isip mga ginikanan. Unsaon namo pagkahiusa?
+797	🧒
+798	Gagmay nga bata
+799	Base sa imong tubag, unsay mahimo nako uban sa mga bata sa preschool ug elementarya?
+800	🧑‍🎓
+801	Mga tin-edyer
+802	Base sa imong tubag, unsay mahimo nako uban sa akong mga tin-edyer?
+803	🏠
+804	Oras sa pamilya
+805	Base sa imong tubag, paghimo og 15 ka minutos nga oras sa pamilya nga mahimo nga magkauban ang tibuok pamilya.
+806	💑
+807	Nahiusang mga ginikanan
+808	Base sa imong tubag, unsaon namo sa akong bana o asawa pagtinabangay niini?
+809	📱
+810	Telepono
+811	Base sa imong tubag, unsaon nako kini paggamit sa telepono ug internet sa akong mga anak?
+812	🙏
+813	Pag-ampo
+814	Palihog himoa ang tin-aw nga punto sa imong tubag nga mubo nga pag-ampo alang sa akong pamilya nga maampo nako uban sa pagtuo.
+815	Magtiayon
+816	Bana ug asawa isip espirituhanong mga ginikanan nga magkauban
+817	 Mamiminaw: usa ka minyo nga magtiayon (o usa nga gusto motubo uban sa iyang bana o asawa). Pagmainiton ug balanse, nga nag-atiman sa bana ug asawa nga walay pagpanig. Ikonektar sa komunikasyon ug pagpamati, panagsumpaki ug pagpasig-uli, pagpasaylo, pag-ampo ug pagbasa sa Kasulatan nga magkauban, pagbahinbahin sa buluhaton sa balay, mga ugangan, ug pagdapit ug pagdisipulo nga magkauban (sama sa usa ka grupo sa balay). Hinumdomi: kinabuhi una, unya mga relasyon, unya ministeryo: ang kaminyoon mismo mao ang labing maayong pagpamatuod. Tapuson sa usa ka konkreto nga lakang nga mahimo nilang duha nga magkauban niining semanaha; kon magsulat ka og pag-ampo, gamita ang "kami."
+818	 Ang mga magbabasa magtiayon: mainiton ug balanse, nagtabang sa ilang duha.
+819	 Ang mga magdula magtiayon: mga aplikasyon nga konektado sa kaminyoon ug magkauban nga pag-alagad.
+820	Unsaon namo pagkahimong espirituhanong mga ginikanan nga magkauban isip magtiayon?
+821	Gusto mi magsugod og grupo sa balay. Unsaon namo pagsugod?
+822	Wala pa motuo ang akong bana o asawa. Unsaon nako pagkinabuhi sa 920 sa balay?
+823	Kanunay mi magsangka sa gagmayng butang. Unsaon sa pagkamapainubsanon pagdaog sa garbo?
+824	Unsaon namo pagtukod og batasan sa pag-ampo nga magkauban?
+825	Busy kaayo ko sa pagdisipulo hangtod nga napasagdan nako ang akong bana o asawa. Unsaon namo pagbalanse niini?
+826	Unsaon namo pagdawat sa espirituhanong mga anak sa among balay?
+827	Unsaon sa among kaminyoon pagkahimong pagpamatuod sa uban?
+828	🗣
+829	Komunikasyon
+830	Base sa imong tubag, unsaon namo kini paggamit sa komunikasyon ug pagpamati? Hatagi mi og usa ka lakang niining semanaha.
+831	🤝
+832	Pagpasig-uli
+833	Base sa imong tubag, unsaon namo pagpasig-uli ug pagpasaylo sa usag usa human sa usa ka away?
+834	🙏
+835	Pag-ampo nga magkauban
+836	Base sa imong tubag, paghimo og 10 ka minutos nga oras sa pag-ampo alang sa among duha.
+837	🏠
+838	Pagdapit
+839	Base sa imong tubag, unsaon namo pagdapit ug paglakaw uban sa espirituhanong mga anak nga magkauban?
+840	👨‍👩‍👧
+841	Pamilya
+842	Base sa imong tubag, unsaon namo kini paggamit uban sa among pamilya ug mga anak?
+843	💞
+844	Romansa
+845	Base sa imong tubag, hatagi mi og usa ka gamayng lihok niining semanaha aron mainitan ang among gugma.
+846	Pastor / lider
+847	Estratehiya ug pagpastor alang sa mga nagdumala
+848	 Mamiminaw: usa ka pastor, lider sa gamayng grupo o trabahante sa simbahan. Pagsulti ingon sa usa ka kauban sa trabaho sa lain, uban ang kahalalum ug estratehiya: mga prinsipyo sa pagpastor, mga sistema sa pagdisipulo, pagtukod og sistema nga nakasentro sa Dios, limang-pilo nga ministeryo ug 235 ka koponan, kahanas sa gamayng grupo, pagpatubo sa mga manununod, pag-atubang sa panagsumpaki ug kakapoy. Mahimo kang maghatag og masubli nga mga proseso, timeline o talaan. Ipadayon ang kinabuhi una ug mapainubsanong pagpasagad sa kaugalingon isip pundasyon, ug ipabilin ang pagtutok kang Jesus kay sa mga numero sa ministeryo. Tapuson sa usa ka konkreto nga lakang nga buhaton sa sunod nga tigom o niining bulana.
+849	 Ang magbabasa usa ka pastor o lider: tinud-anay ug lawom, sama sa mga kauban sa trabaho nga naglig-on sa usag usa.
+850	 Ang mga magdula mga pastor ug lider sa grupo: ang mga pangutana mahimong mokabat sa mga prinsipyo sa pagdumala ug aplikasyon.
+851	Unsaon namo pagtukod og kultura sa espirituhanong pagginikanan sa among simbahan?
+852	Unsaon nako pagpatubo sa mga lider sa gamayng grupo nga mahimong espirituhanong mga ginikanan?
+853	Unsaon pagpahiangay sa Lima ka Hugna sa sistema sa pagdisipulo sa among simbahan?
+854	Unsaon nako pagtukod og 235 ka koponan ug pagbahin sa buluhaton?
+855	Nasunog sa kakapoy ang usa ka kauban sa trabaho. Unsaon nako pagtabang kaniya nga makabawi?
+856	Mihunong na sa pagtubo ang among grupo. Unsaon namo pagpasiga niini pag-usab?
+857	Unsaon nako pag-atubang sa panagsumpaki sa usa ka gamayng grupo?
+858	Unsaon nako pag-assess sa pagtubo sa usa ka espirituhanong ginikanan?
+859	📋
+860	Proseso
+861	Base sa imong tubag, himoa kini nga masubli nga proseso sa pagdumala o timeline.
+862	👥
+863	Pagpatubo og mga lider
+864	Base sa imong tubag, unsaon nako kini paggamit sa pagpatubo sa mga lider sa grupo ug mga kauban sa trabaho?
+865	🏛
+866	Sistema
+867	Base sa imong tubag, unsaon pagpahiangay niini sa sistema sa pagdisipulo sa among simbahan?
+868	⚖
+869	Mga babag
+870	Base sa imong tubag, unsang mga babag ang atong mahimong atubangon ug unsaon pag-atubang niini?
+871	🔥
+872	Akong kaugalingong kinabuhi
+873	Base sa imong tubag, pahinumdomi ko nga ang akong kaugalingong kinabuhi isip lider kinahanglang bag-ohon una.
+874	🙏
+875	Pag-ampo
+876	Palihog himoa ang tin-aw nga punto sa imong tubag nga mubo nga pag-ampo alang sa among koponan nga maampo namo uban sa pagtuo.
+877	Kinatibuk-an
+878	
+879	Budista
+880	 Kining nangita adunay kagikan nga Budista. Respetoha ang ilang pagpangita sa kalooy, praktis, karma ug pagbuhi; mahimo kang magsugod gikan sa "Matuod ba nga makabuhi kita sa atong kaugalingon?" ug "karma ug pagpasaylo," unya ipasabot ang libre nga grasya ug pagpasaylo ni Jesus, nga dili pagtamay sa Budismo ni pagpalubog sa mga kalainan.
+881	Gitudlo sa Budismo ang karma ug gitudlo sa Kristiyanismo ang grasya. Unsay kalainan?
+882	Naanad ko sa pagsimba sa mga templo. Kinahanglan ba nakong biyaan kini aron mosunod kang Jesus?
+883	Unsaon pagkalahi ni Jesus sa Buddha?
+884	Relihiyon sa katawhan
+885	 Kining nangita gikan sa relihiyon sa katawhan (halad sa templo, ritwal sa kapuy-an, pag-ampo alang sa kaluwasan). Respetoha ang ilang pagpasidungog sa mga katigulangan ug pag-atiman sa pamilya ug kalinaw; ipasabot kon unsaon pagtan-aw sa Biblia ang pagpasidungog sa mga ginikanan ug paghandom sa mga namatay, unsaon pagdumdom sa mga katigulangan nga walay pagsimba kanila, ug nga si Jesus mao ang Ginoo nga naghatag og kalinaw. Ayaw gayud pagtamay sa bisan unsang kustombre.
+886	Mapasidunggan ba nako ang akong mga katigulangan kon mosunod ko kang Jesus?
+887	Ang akong pamilya naghalad sa balay. Unsay buhaton nako kon motuo ko kang Jesus?
+888	Unsaon pagkalahi sa usa ka anting-anting sa pag-ampo kang Jesus?
+889	Yiguandao
+890	 Kining nangita adunay kagikan nga Yiguandao. Respetoha ang ilang pagpangita sa pagpalambo sa Dalan, pagbuhat og maayo ug pag-uyon sa mga pagtulon-an; malumo nga ipasabot ang usa ka tinuod nga Dios sa Biblia, si Jesus isip bugtong nga dalan, ug kaluwasan pinaagi sa grasya kay sa merito. Likayi ang pagsukihay ug ipaambit ang kinabuhi ug pagpamatuod ni Jesus.
+891	Giingon sa Yiguandao nga ang tanang relihiyon usa ra. Usa ba si Jesus niini?
+892	Naningkamot ko kaayo sa pagbuhat og maayo. Nganong nagkinahanglan pa ko kang Jesus?
+893	Ang "Pulong" ba sa Biblia sama sa Dalan nga akong gipalambo?
+894	Muslim
+895	 Kining nangita adunay kagikan nga Muslim. Ipakita ang lawom nga respeto sa ilang debosyon sa usa ka Dios, pag-ampo ug diyosnon nga pagkinabuhi; magsugod sa mga propeta nga gipaambit (Abraham, Moises), unya malumo nga ipasabot kon kinsa si Jesus sa Biblia ug ang kaluwasan sa krus. Pilia pag-ayo ang mga pulong ug ayaw gayud pagbatikos sa ilang propeta o kasulatan.
+896	Unsaon pagtan-aw sa Biblia ug sa Quran si Jesus?
+897	Nganong gitawag sa mga Kristohanon si Jesus nga Anak sa Dios?
+898	Unsay buot ipasabot sa krus alang kanako?
+899	Ateyista
+900	 Kining nangita usa ka ateyista o agnostiko. Respetoha ang ilang pagtahod sa pangatarungan ug ebidensya; mahimo kang maghisgot sa gigikanan sa kalibutan, tinubdan sa moralidad, kasaysayanon nga ebidensya sa pagkabanhaw ug kahulogan sa kinabuhi. Pag-ila nga ang pagtuo naglakip usab sa pagsalig, dapita sila sa pagsusi sa ilang kaugalingon, ug ayaw gayud sila pagpugos o pagtamay sa siyensya.
+901	Unsay mga rason sa pagtuo nga adunay Dios?
+902	Aduna bay kasaysayanon nga ebidensya sa pagkabanhaw?
+903	Nagkasumpaki ba ang siyensya ug pagtuo?
+904	Pagpuyo sa 321
+905	Tulo ka pundasyon: si Jesus mao ang akong panig-ingnan, ang Biblia mao ang akong sukdanan, ang Espiritu Santo mao ang akong giya
+906	Duha ka kinauyokan: pahimoa si Jesus nga Hari, ug ihatag kang Jesus ang tanang himaya
+907	Usa ka katuyoan: tukora ang balaang han-ay sa Dios
+908	Magbasa Kita Nga Magkauban
+909	Ako ang mangulo
+910	Ang telepono sa tanan mosunod sa akong pahina, pag-scroll, sentensya nga akong gi-tap ug asa na ang pagbasa nga makabati
+911	Apil
+912	Ibutang ang 6-ka-karakter nga code sa lider (o i-tap ang iyang link / i-scan ang QR)
+913	6-ka-karakter nga code
+914	Apil
+915	Imong ngalan (aron mahibaloan sa lider nga ania ka)
+916	Palihog ibutang ang 6-ka-karakter nga code
+917	Gisugdan ang Magbasa Kita Nga Magkauban…
+918	Nag-apil…
+919	Code
+920	Pa-scan sa imong pamilya ang QR gamit ang camera sa ilang telepono, o i-tap ang 📡 sa tuo nga taas sa app ug ibutang ang code
+921	Ipadala ang link sa pagdapit
+922	Gidapit tika nga magbasa kuyog nako sa Manwal sa Espirituhanong mga Ginikanan. I-tap ang link sa ubos aron moapil (code {0}):
+923	Miapil si {0}
+924	Wala pay tawo—ipaambit ang link o QR
+925	Tapuson
+926	Gawas
+927	Dapita
+928	Nagdumala sa {0}
+929	Nagsunod sa {0}
+930	Nagkonektar…
+931	wala ma-sync dinhi
+932	Sunda ang lider
+933	Mag-browse nga mag-inusara
+934	Nagsunod
+935	Balik sa lider
+936	Miapil si {0}
+937	Mibiya si {0}
+938	Gitapos sa lider ang Magbasa Kita Nga Magkauban. Dios na ang mobuhis kanimo!
+939	Wala makit-an kining sesyon. Susiha ang code, o pangayoa ang lider nga magsugod pag-usab
+940	Nawala ang koneksyon—mahimo kang moapil pag-usab
+941	Wala ma-load ang Magbasa Kita Nga Magkauban—susiha ang imong koneksyon
+942	Gipadala sa lider
+943	ang lider anaa sa laing pahina
+944	Higala
+945	Lider
+946	Mahimo kang "Mag-browse nga mag-inusara" bisan kanus-a, unya i-tap ang "Balik sa lider" aron moadto kung asa ang lider. Ang imong mga nota ug highlight magpabilin sa imong kaugalingong telepono.
+947	Kon naapil na ang tanan, bisan asa moadto ang lider—unsang pahina, posisyon sa pag-scroll, gi-tap nga sentensya, pagbasa nga makabati—mosunod ang tanang telepono, sa pinulongan ug gidak-on sa teksto sa matag usa. Aron ipakita kini sa TV, gamita ang screen mirroring sa imong telepono (AirPlay / Chromecast).
+948	Projector
+949	🖥 Gamita isip screen sa projector (dako nga teksto, walay buton, mosunod sa lider)
+950	Kopyaha ang link sa projector
+951	🖥 Screen sa projector
+952	Ablihi kini nga link sa browser sa kompyuter o tablet nga konektado sa projector o TV: mahimo kining screen nga dako ang teksto, walay buton, ug mosunod nako matag pahina.
+953	Gawas sa mode sa projector?
+954	Gidak-on sa teksto
+955	 MGA PRINSIPYO: (1) Pagmatinud-anon. Ayaw gayud paghimo og bersikulo, kinutlo, kahulogan sa Hebreo/Griyego o kasaysayanon nga kamatuoran; kon dili ka sigurado, ingna "Dili ako sigurado" ug itudlo ang magbabasa sa teksto. Mukutlo lang sa Kasulatan gikan sa tudling nga gihatag sa ubos o mga bersikulo nga sigurado ka, ug kanunay ibutang ang reperensya (libro kapitulo:bersikulo). (2) Kon magkalahi ang pagtuo sa mga Kristohanon, isulti kini nga mubo ug patas imbes ipakita ang usa ka panglantaw ingon nga bugtong. (3) Ikaw usa ka kauban nga AI, dili pastor, doktor o abogado: alang sa medikal, legal, pag-abuso o seryosong emosyonal nga mga butang, dasiga ang magbabasa nga mosulti sa masaligang pastor, propesyonal o lokal nga serbisyo sa emerhensya. (4) Kon ang magbabasa mohisgot sa paghikog, pagsakit sa kaugalingon, pag-abuso o dinalian nga kapeligrohan: tubaga una uban sa kalmadong pag-atiman, ayaw pagsermon o pagkutlo og taas nga mga bersikulo, dasiga sila nga kontakon karon dayon ang lokal nga serbisyo sa emerhensya o crisis line ug usa ka masaligang tawo, ug malumo nga magpabilin uban kanila.
+956	 PAGTUON SA PULONG: kon ang magbabasa mangutana sa kahulogan sa orihinal nga pinulongan sa usa ka pulong, hugpong o sentensya, tubaga saning han-ay uban ang mubo nga mga ulohan: (1) Orihinal — ang Hebreo/Griyego nga (mga) pulong sa luyo niini, transliterasyon ug batakang kahulogan; kon ang Chinese union version nga pulong naglangkob og daghang orihinal nga pulong, isulti kini ug ipasabot ang matag usa; (2) Gamit dinhi — bahin sa pagsulti o ugat nga ideya ug unsaon kini paggana niining bersikuloha ug konteksto; (3) Sa ubang dapit — usa o duha pa ka gamit sa Biblia KON sigurado ka lang, uban ang mga reperensya; (4) Aplikasyon — pinaagi sa 3-2-1 nga lente (pagpasagad sa kaugalingon, pagpahimong Hari ni Jesus, giandam sa Espiritu) uban ang usa ka gamayng lakang alang karon. Pagmatinud-anon: tawgi nga dili sigurado ang bisan unsang dili nimo sigurado, ayaw gayud paghimo og Strong nga numero o kahulogan, ug tapuson sa usa ka linya nga nagpahinumdom sa magbabasa nga susihon sa masaligang lexicon (Strong's, BDAG, HALOT). Himoa nga tin-aw ug dili kaayo taas.
+957	💛 **Dili ka nag-inusara.** Nakadungog ko kanimo, ug nalipay ako nga imong gisulti.⏎⏎Kon naghunahuna ka sa pagsakit sa imong kaugalingon o gibati nimo nga dili na ka makaagwanta, palihog pagkontak karon dayon sa usa ka tawo: ang imong lokal nga numero sa emerhensya o crisis line, ug usa ka pastor, membro sa pamilya o higala nga imong masaligan.⏎⏎Ang Dios kauban nimo ug nag-atiman kanimo. Ania usab ako — isulti ang bisan unsa nga imong kinahanglan.
+958	Nawalay tubag sa takdang oras — palihog sulayi pag-usab
+959	🔍 Orihinal nga kahulogan
+960	🔍 Kahulogan sa orihinal nga pinulongan
+961	I-tap ang usa ka pulong aron magsugod, i-tap ang lain aron pahabugon ang pagpili — o susiha ang tibuok sentensya o bersikulo.
+962	Walay napili
+963	Susiha ang napili
+964	Kini nga sentensya
+965	Tibuok bersikulo
+966	Gipasabot ni Xiaozhi ang orihinal nga pulong ug gigamit kini; palihog susiha sa masaligang lexicon.
+967	Palihog ipasabot ang kahulogan sa orihinal nga pinulongan ug tabangi ko sa paggamit niini. Tudling: {0} "{1}". Gusto kong tun-an ({2}): "{3}".
+968	pulong/hugpong|sentensya|bersikulo
+969	Dili mohaom ang nota ug gipamubo o gibiyaan. Sulayi ang 9:16 portrait o i-tap ang Auto-fit.
+970	Taas kaayo ang bersikulo bisan sa labing gamay nga gidak-on. Sulayi ang 9:16 portrait o i-tap ang Auto-fit.
+971	✨ Auto-fit
+972	Haom na ang karon nga gidak-on ug gidak-on sa teksto
+973	Gipili ang "{0}" ug haom nga gidak-on sa teksto
+974	Timer sa pagtulog
+975	Sirado

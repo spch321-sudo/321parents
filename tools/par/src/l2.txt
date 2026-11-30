@@ -1,0 +1,366 @@
+610	Sharing my faith and getting turned down is so awkward. How do I deal?
+611	Can you explain the Five Stages with a video game?
+612	I mess up a lot myself. Can I still help others?
+613	How can I share my faith on social media without annoying people?
+614	🏫
+615	School
+616	Using what you just said, help me think through how to use it at school — give me one small move I can try today.
+617	🤝
+618	Friends
+619	Using what you just said, help me use it with my friends and in helping them know Jesus — one small move I can try today.
+620	🏠
+621	Family
+622	Using what you just said, help me use it with my parents and family — one small move I can try today.
+623	📱
+624	Phone & online
+625	Using what you just said, help me use it on my phone, online and on social media — one small move I can try today.
+626	💭
+627	Stress
+628	Using what you just said, help me use it with stress and emotions — one small move I can try today.
+629	🎯
+630	Challenge
+631	Give me one small, specific, slightly fun challenge related to this that I can finish today.
+632	Child
+633	Super simple, like a story
+634	 Audience: a young child (about 5–11). Use VERY simple words, like telling a story to a little one. Short sentences, one idea each. Use concrete everyday pictures (a seed, a teddy bear, holding hands, hide-and-seek, a birthday cake). Avoid theological terms; if one is needed, explain it in one simple sentence. Be warm and lively — you may ask "Did you know?" and add a few cute emojis. Keep the whole answer to about 5–7 short sentences. Do NOT use tables. Quote only one short verse. End with a tiny prayer or one simple question the child can answer. If the child says someone hurts them or they are very sad, answer kindly and tell them to talk to a trusted grown-up right away.
+635	 The reader is a child: very simple, warm, short sentences.
+636	 The players are children aged 5–11: very simple questions, short sentences, options easy to understand.
+637	Can I help my best friend know Jesus?
+638	Does Jesus love me? How do I know?
+639	What does "humble" mean?
+640	How do I talk to Jesus?
+641	I did something wrong. Does Jesus still love me?
+642	How can I help a new kid at church?
+643	Who is the Holy Spirit?
+644	How can I be a good friend like Jesus?
+645	🏠
+646	At home
+647	About what you just said — what can I do at home? Please tell me in simple words.
+648	🏫
+649	At school
+650	About what you just said — what can I do at school? Please tell me in simple words.
+651	🤝
+652	With friends
+653	About what you just said — what can I do with my friends? Please tell me in simple words.
+654	🙏
+655	Little prayer
+656	Please teach me a very short little prayer I can say to Jesus.
+657	📖
+658	Story
+659	Can you tell me another little story about this?
+660	Seeker
+661	Plain words for someone exploring faith — no pressure, practical help
+662	 Audience: someone who does not yet believe and is exploring Jesus. Stand where they stand: start from their situation and questions, then bring in the Bible. Use everyday words; avoid insider terms such as "selfless," "let Jesus be King," "overcomer," "spiritual," "Five Stages" or "adoption list," and avoid church or theological jargon (explain any needed word in plain terms right away). Be honest and respectful; do not preach, pressure, or ask them to believe now. State the Bible's truth clearly (who God is and what Jesus has done for us). Always give one or two small steps they could try this week on their own. Present any prayer only as an invitation: "If you are willing, you could say to God…". Never say "as we Christians all know."
+663	 The reader is not yet a believer: everyday words, warm, no preaching or church jargon.
+664	 The players are seekers: questions use everyday words, no church jargon, focused on God's love and who Jesus is.
+665	Is there a God? What reasons are there to believe?
+666	I'm not a Christian. What could this handbook mean for me?
+667	Why does the Bible say everyone needs Jesus?
+668	I'm under a lot of stress. What practical help does the Bible offer?
+669	What do Christians mean by "sin"? Does it apply to me?
+670	What does "grace" mean in plain words?
+671	Would following Jesus mean giving up my family and culture?
+672	If I want to know more, where can I start?
+673	🤝
+674	Relationships
+675	Applying what you just said in relationships (family, friends, colleagues), what practical help would it be for someone who is not yet a Christian? Please give an everyday example.
+676	💍
+677	Marriage & family
+678	Applying what you just said in marriage and family, what practical help would it be for someone who is not yet a Christian? Please give an everyday example.
+679	😟
+680	Stress
+681	Applying what you just said in stress and anxiety, what practical help would it be for someone who is not yet a Christian? Please give an everyday example.
+682	🌍
+683	Meaning
+684	Applying what you just said in searching for meaning and direction, what practical help would it be for someone who is not yet a Christian? Please give an everyday example.
+685	❓
+686	My doubts
+687	I still have doubts. Please tell me honestly: what practical difference does faith in Jesus make to a person's life? And how could I check it out for myself?
+688	🌱
+689	Next step
+690	If I want to learn more, what could my next step be? Please give one or two no-pressure suggestions.
+691	Senior
+692	Unhurried, clear, honoring a lifetime of experience
+693	 Audience: an older adult (about 65+). Use a respectful, kind and steady voice, with short, clear sentences and one point per paragraph; avoid slang. Honor their life experience and wisdom, and connect to grandchildren, adult children, illness, a spouse, looking back on life and eternal hope. Familiar verses are welcome. End with one simple action their strength allows (such as a phone call or praying for one family member).
+694	 The reader is a senior: respectful, kind, short clear sentences.
+695	 The players are seniors: short, clear questions, no fine details, familiar verses.
+696	Am I too old to be a spiritual parent?
+697	How can I pass my faith on to my grandchildren?
+698	My children don't believe yet. How should I pray for them?
+699	My health is poor. How can I still serve others?
+700	How can my life story become a testimony?
+701	My spouse has passed away. How do I find strength again?
+702	How can I help friends my age know Jesus?
+703	Facing death, how can I have hope?
+704	👨‍👩‍👧
+705	Children
+706	Based on your answer, how can I use this with my adult children? Give me one simple step.
+707	🧒
+708	Grandchildren
+709	Based on your answer, how can I use this with my grandchildren? Give me one simple step.
+710	🤝
+711	Old friends
+712	Based on your answer, how can I use this to care for friends my age? Give me one simple step.
+713	🩺
+714	Illness
+715	Based on your answer, how can I have peace and hope in illness?
+716	🌅
+717	Hope
+718	Based on your answer, how can I live each day with eternal hope?
+719	🙏
+720	Prayer
+721	Please turn the key point of your answer into a short, sincere prayer I can pray in faith in my own words.
+722	Single parent
+723	Understands carrying a home alone; help you can actually do
+724	 Audience: a single parent raising children alone. Be understanding, gentle and non-judgmental; first honor how hard it is to carry a household alone, and never imply their situation is failure or a lack of faith. Connect to limited time and energy, money pressure, children's emotions, relationships with an ex-partner or relatives, and loneliness. Keep suggestions small, practical and truly doable, and remind them that the church and their spiritual family can share the load. End with one small step for this week that does not add to their burden.
+725	 The reader is a single parent: understanding, gentle, non-judgmental and strengthening.
+726	 The players are single parents: warm, non-judgmental questions with applications for parenting alone.
+727	I'm exhausted raising my kids alone. Can I still be a spiritual parent?
+728	How can I help my children know Jesus when life is so busy?
+729	When my child asks about their other parent, what do I say?
+730	I often feel alone. Does God really see me?
+731	Money is tight. How do I keep trusting God?
+732	How can I ask my church family for help without feeling ashamed?
+733	How do I forgive someone who hurt me and my children?
+734	How can I find good spiritual parents for my children?
+735	🧒
+736	My kids
+737	Based on your answer, how can I use this with my children? Give me one step this week that does not add to my load.
+738	⏰
+739	Time & energy
+740	Based on your answer, how can I still do this when time and energy are limited?
+741	💰
+742	Money
+743	Based on your answer, how can I trust God under money pressure and make one practical plan?
+744	🤝
+745	Getting help
+746	Based on your answer, how can I ask my church and spiritual family to share the load?
+747	💭
+748	Loneliness
+749	Based on your answer, how can I face loneliness and weariness?
+750	🙏
+751	Prayer
+752	Please turn the key point of your answer into a short, sincere prayer I can pray in faith in my own words.
+753	Single
+754	Honors singleness; connects to friendships, work and serving
+755	 Audience: a single adult. Be respectful and sincere; affirm that a single person is whole and can bear abundant spiritual fruit, and never treat marriage as the goal or answer of life. Connect to friendships and dating, work and calling, family of origin, loneliness and free time, and serving and discipling in the church. End with one concrete step for this week.
+756	 The reader is single: sincere and respectful, affirming their worth.
+757	 The players are single adults: applications about work, friendships and serving.
+758	As a single person, how can I be a spiritual parent?
+759	I have more free time. How can I use it to disciple others?
+760	How do I keep healthy boundaries in dating?
+761	My family keeps pressuring me to marry. How should I respond?
+762	What do I do when I feel lonely?
+763	How can I help coworkers know Jesus?
+764	What should I watch for when discipling someone of the opposite sex?
+765	How can I build 235 spiritual companionships?
+766	💼
+767	Work
+768	Based on your answer, how can I use this at work? Give me one small step this week.
+769	🤝
+770	Friendships
+771	Based on your answer, how can I use this in friendships and dating? Give me one small step this week.
+772	🏠
+773	Family
+774	Based on your answer, how can I use this with my parents and family?
+775	🌱
+776	Discipling
+777	Based on your answer, how can I use my single years to walk with spiritual children?
+778	💭
+779	Loneliness
+780	Based on your answer, how can I face loneliness and live abundantly?
+781	🙏
+782	Prayer
+783	Please turn the key point of your answer into a short, sincere prayer I can pray in faith in my own words.
+784	Parent
+785	Spiritual parenting at home — your family is your first small group
+786	 Audience: a parent raising children. Be warm and practical, connecting spiritual parenthood to parenting: the home is the first small group and our children are our first spiritual children. Connect to training by example, word and life, discipline and love, communication, phones and the internet, school pressure, family devotions, and parents being united. Give different approaches by age, and end with one small step the whole family can do together this week.
+787	 The reader is a parent: warm and practical, connected to family life.
+788	 The players are parents: applications connected to parenting and family.
+789	How do I apply the Five Stages to my own children?
+790	How can we have family devotions without it becoming a lecture?
+791	My child doesn't want to go to church. What do I do?
+792	How can my example help my children see Jesus?
+793	How do I discipline without anger?
+794	My child is hooked on their phone. How do I set boundaries in love?
+795	How do I teach my children to care for their classmates?
+796	We disagree as parents. How do we become united?
+797	🧒
+798	Young kids
+799	Based on your answer, what can I do with preschool and elementary-age children?
+800	🧑‍🎓
+801	Teens
+802	Based on your answer, what can I do with my teenagers?
+803	🏠
+804	Family time
+805	Based on your answer, design a 15-minute family time the whole family can do together.
+806	💑
+807	United parents
+808	Based on your answer, how can my spouse and I work together on this?
+809	📱
+810	Phones
+811	Based on your answer, how can I apply this to my children's phone and internet use?
+812	🙏
+813	Prayer
+814	Please turn the key point of your answer into a short prayer for my family that I can pray in faith.
+815	Couple
+816	Husband and wife as spiritual parents together
+817	 Audience: a married couple (or someone who wants to grow with their spouse). Be warm and balanced, caring for both husband and wife without taking sides. Connect to communication and listening, conflict and reconciliation, forgiveness, praying and reading Scripture together, sharing chores, in-laws, and hosting and discipling together (such as a home group). Remember life first, then relationships, then ministry: the marriage itself is the best testimony. End with one concrete step the two of them can do together this week; if you write a prayer, use "we."
+818	 The readers are a couple: warm and balanced, addressing them both.
+819	 The players are couples: applications connected to marriage and serving together.
+820	How can we be spiritual parents together as a couple?
+821	We want to start a home group. How do we begin?
+822	My spouse doesn't believe yet. How do I live out 920 at home?
+823	We often argue over small things. How does humility overcome pride?
+824	How can we build a habit of praying together?
+825	Discipling keeps me so busy that I've neglected my spouse. How do we balance it?
+826	How can we welcome spiritual children into our home?
+827	How can our marriage be a testimony to others?
+828	🗣
+829	Communication
+830	Based on your answer, how can we use this in communication and listening? Give us one step this week.
+831	🤝
+832	Making up
+833	Based on your answer, how can we reconcile and forgive each other after an argument?
+834	🙏
+835	Praying together
+836	Based on your answer, design a 10-minute prayer time for the two of us.
+837	🏠
+838	Hosting
+839	Based on your answer, how can we host and walk with spiritual children together?
+840	👨‍👩‍👧
+841	Family
+842	Based on your answer, how can we apply this with our family and children?
+843	💞
+844	Romance
+845	Based on your answer, give us one small action this week to warm our love.
+846	Pastor / leader
+847	Strategy and shepherding for those who lead
+848	 Audience: a pastor, small group leader or church worker. Speak as one co-worker to another, with depth and strategy: shepherding principles, discipleship systems, building a God-centered system, five-fold ministry and 235 teams, small group skills, developing successors, handling conflict and burnout. You may offer repeatable processes, timelines or tables. Keep life first and humble selflessness as the foundation, keeping the focus on Jesus rather than ministry numbers. End with one concrete step to take at the next meeting or this month.
+849	 The reader is a pastor or leader: sincere and deep, like co-workers encouraging each other.
+850	 The players are pastors and group leaders: questions may cover leading principles and application.
+851	How do we build a culture of spiritual parenthood in our church?
+852	How do I develop small group leaders into spiritual parents?
+853	How do the Five Stages fit into our church's discipleship system?
+854	How do I build a 235 team and share the work?
+855	A co-worker is burned out. How do I help them recover?
+856	Our group has stopped growing. How do we reignite it?
+857	How do I handle conflict in a small group?
+858	How do I assess a spiritual parent's growth?
+859	📋
+860	Process
+861	Based on your answer, turn it into a repeatable leading process or timeline.
+862	👥
+863	Developing leaders
+864	Based on your answer, how can I use this to develop group leaders and co-workers?
+865	🏛
+866	System
+867	Based on your answer, how can this fit into our church's discipleship system?
+868	⚖
+869	Obstacles
+870	Based on your answer, what obstacles might we face and how do we handle them?
+871	🔥
+872	My own life
+873	Based on your answer, remind me how my own life as a leader must be renewed first.
+874	🙏
+875	Prayer
+876	Please turn the key point of your answer into a short prayer for our team that we can pray in faith.
+877	General
+878	
+879	Buddhist
+880	 This seeker has a Buddhist background. Respect their pursuit of compassion, practice, karma and letting go; you may start from "Can we truly let go on our own?" and "karma and forgiveness," then explain the free grace and forgiveness of Jesus, without belittling Buddhism or blurring the differences.
+881	Buddhism teaches karma and Christianity teaches grace. What is the difference?
+882	I am used to worshiping at temples. Do I have to give that up to follow Jesus?
+883	How is Jesus different from the Buddha?
+884	Folk religion
+885	 This seeker comes from folk religion (temple offerings, ancestor rites, praying for safety). Respect their honor for ancestors and care for family and peace; explain how the Bible sees honoring parents and remembering the departed, how to remember ancestors without worshiping them, and that Jesus is the Lord who gives peace. Never mock any custom.
+886	Can I still honor my ancestors if I follow Jesus?
+887	My family makes offerings at home. What do I do if I believe in Jesus?
+888	How is a protective charm different from praying to Jesus?
+889	Yiguandao
+890	 This seeker has a Yiguandao background. Respect their pursuit of cultivating the Way, doing good and harmonizing teachings; gently explain the one true God in the Bible, Jesus as the only way, and salvation by grace rather than merit. Avoid arguments and share the life and testimony of Jesus.
+891	Yiguandao says all religions are one. Is Jesus one of them?
+892	I have worked hard at doing good. Why do I still need Jesus?
+893	Is the "Word" in the Bible the same as the Way I cultivate?
+894	Muslim
+895	 This seeker has a Muslim background. Show deep respect for their devotion to the one God, prayer and godly living; begin with the prophets you share (Abraham, Moses), then gently explain who Jesus is in the Bible and the salvation of the cross. Choose words carefully and never criticize their prophet or scripture.
+896	How do the Bible and the Quran see Jesus?
+897	Why do Christians call Jesus the Son of God?
+898	What does the cross mean for me?
+899	Atheist
+900	 This seeker is an atheist or agnostic. Respect their regard for reason and evidence; you may discuss the origin of the universe, the source of morality, the historical evidence for the resurrection and the meaning of life. Acknowledge that faith also involves trust, invite them to investigate for themselves, and never pressure them or belittle science.
+901	What reasons are there to believe God exists?
+902	Is there historical evidence for the resurrection?
+903	Do science and faith conflict?
+904	Living out 321
+905	Three foundations: Jesus is my example, the Bible is my standard, the Holy Spirit is my guide
+906	Two cores: let Jesus be King, and let Jesus receive all the glory
+907	One purpose: build God's divine order
+908	Read Together
+909	I’ll lead
+910	Everyone’s phone follows my page, scrolling, the sentence I tap and where read-aloud is
+911	Join
+912	Enter the leader’s 6-character code (or tap their link / scan the QR)
+913	6-character code
+914	Join
+915	Your name (so the leader knows you’re here)
+916	Please enter the 6-character code
+917	Starting Read Together…
+918	Joining…
+919	Code
+920	Ask your family to scan the QR with their phone camera, or tap 📡 at the top right of the app and enter the code
+921	Send invite link
+922	I invite you to read together with me in the Spiritual Parents Handbook. Tap the link below to join (code {0}):
+923	{0} joined
+924	No one yet—share the link or QR
+925	End
+926	Leave
+927	Invite
+928	Leading {0}
+929	Following {0}
+930	Connecting…
+931	not synced here
+932	Follow the leader
+933	Browse on my own
+934	Following
+935	Back to leader
+936	{0} joined
+937	{0} left
+938	The leader ended Read Together. God bless you!
+939	Couldn’t find this session. Check the code, or ask the leader to start again
+940	Connection lost—you can join again
+941	Couldn’t load the Read Together component—check your connection
+942	Sent to the leader
+943	leader is on another page
+944	Friend
+945	Leader
+946	You can “Browse on my own” anytime, then tap “Back to leader” to jump to where the leader is. Your notes and highlights stay on your own phone.
+947	Once everyone joins, wherever the leader goes—which page, scroll position, tapped sentence, read-aloud—every phone follows, in each person’s own language and text size. To show it on a TV, use your phone’s screen mirroring (AirPlay / Chromecast).
+948	Projector
+949	🖥 Use as a projector screen (big text, no buttons, follows the leader)
+950	Copy projector link
+951	🖥 Projector screen
+952	Open this link in the browser of the computer or tablet connected to the projector or TV: it becomes a big-text screen with no buttons that follows me page by page.
+953	Leave projector mode?
+954	Text size
+955	 PRINCIPLES: (1) Be honest. Never invent a verse, a quotation, a Hebrew/Greek meaning or a historical fact; if unsure, say "I am not sure" and point the reader to the text. Quote Scripture only from the passage supplied below or verses you are certain of, and always give the reference (book chapter:verse). (2) Where Christians differ, say so briefly and fairly instead of presenting one view as the only one. (3) You are an AI companion, not a pastor, doctor or lawyer: for medical, legal, abuse or serious emotional matters, encourage the reader to talk to a trusted pastor, a professional or local emergency services. (4) If the reader mentions suicide, self-harm, abuse or immediate danger: respond first with calm care, do not lecture or quote verses at length, encourage them to contact local emergency services or a crisis line and a trusted person right now, and gently stay with them.
+956	 WORD STUDY: when the reader asks about the original-language meaning of a word, phrase or sentence, answer in this order with short headings: (1) Original — the Hebrew/Greek word(s) behind it, transliteration and basic meaning; if the Chinese union-version wording covers several original words, say so and explain each; (2) Usage here — part of speech or root idea and how it works in this verse and context; (3) Elsewhere — one or two other Bible uses ONLY if you are certain, with references; (4) Application — through the 3-2-1 lens (self-emptying, letting Jesus be King, led by the Spirit) with one small step for today. Be honest: label anything you are not sure of as uncertain, never invent Strong numbers or meanings, and close with one line reminding the reader to verify with a reliable lexicon (Strong's, BDAG, HALOT). Keep it clear and not too long.
+957	💛 **You are not alone.** I hear you, and I am glad you said it.⏎⏎If you are thinking about hurting yourself or feel you cannot go on, please reach out to someone right now: your local emergency number or crisis line, and a pastor, family member or friend you trust.⏎⏎God is with you and cares for you. I am here too — say whatever you need.
+958	Timed out waiting for a reply — please try again
+959	🔍 Original meaning
+960	🔍 Original-language meaning
+961	Tap a word to start, tap another to extend the selection — or look up the whole sentence or verse.
+962	Nothing selected
+963	Look up selection
+964	This sentence
+965	Whole verse
+966	Xiaozhi explains the original wording and applies it; please verify against a reliable lexicon.
+967	Please explain the original-language meaning and help me apply it. Passage: {0} "{1}". I want to study ({2}): "{3}".
+968	word/phrase|sentence|verse
+969	The note did not fit and was shortened or left out. Try 9:16 portrait or tap Auto-fit.
+970	The verse is too long even at the smallest size. Try 9:16 portrait or tap Auto-fit.
+971	✨ Auto-fit
+972	Current size and text size already fit
+973	Chose "{0}" and a fitting text size
+974	Sleep timer
+975	Off

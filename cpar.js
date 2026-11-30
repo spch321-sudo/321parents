@@ -19,6 +19,10 @@
   var STR = {
     zh: { btn: '中英並讀', on: '開', off: '關', loading: '英文內容載入中…', fail: '英文內容載入失敗，請檢查網路' },
     zs: { btn: '中英并读', on: '开', off: '关', loading: '英文内容载入中…', fail: '英文内容载入失败，请检查网络' },
+    ko: { btn: '영어 병행 읽기', on: '켬', off: '끔', loading: '영어 본문을 불러오는 중…', fail: '영어 본문을 불러오지 못했어요. 연결을 확인해 주세요' },
+    ja: { btn: '英語の並読', on: 'オン', off: 'オフ', loading: '英語の本文を読み込み中…', fail: '英語の本文を読み込めませんでした。接続を確認してください' },
+    id: { btn: 'Baca paralel Inggris', on: 'Hidup', off: 'Mati', loading: 'Memuat teks Inggris…', fail: 'Gagal memuat teks Inggris — periksa koneksi' },
+    ceb: { btn: 'Parallel nga Ingles', on: 'Naka-on', off: 'Naka-off', loading: 'Gikarga ang Ingles nga teksto…', fail: 'Wala makarga ang Ingles nga teksto — susiha ang koneksyon' },
     en: { btn: 'Chinese parallel', on: 'On', off: 'Off', loading: 'Loading the Chinese text…', fail: 'Couldn’t load the Chinese text — check your connection' }
   };
   function TT(k) { return (STR[LN()] || STR.zh)[k]; }
@@ -45,7 +49,7 @@
   }
   function plen(t, zh) { return Math.max(1, zh ? String(t).replace(PUNCT, '').length : String(t).replace(/\s+/g, ' ').length); }
   function align(ma, al) {
-    var mz = !EN(), az = EN(), M = [], A2 = [], i, j, sm = 0, sa = 0;
+    var mz = !EN() && !/^(ko|id|ceb)$/.test(LN()), az = EN(), M = [], A2 = [], i, j, sm = 0, sa = 0;
     each(ma, function (t) { var v = plen(t, mz); M.push(v); sm += v; });
     each(al, function (t) { var v = plen(t, az); A2.push(v); sa += v; });
     var r = sa / sm, m = M.length, n = A2.length, INF = 1e9, C = [], B = [];
@@ -236,7 +240,7 @@
     clear(root); if (!html) return 0;
     var box = document.createElement('div'); box.innerHTML = html;
     var amap = {}, n = 0;
-    each(mainBlks(box), function (b) { var g = []; each(runsOf(b), function (r) { var t = ''; each(r, function (s) { t += (t && EN() === false ? ' ' : '') + s.textContent; }); g.push(t); }); if (!g.length) g.push(ownText(b)); amap[blkKey(b)] = g; });
+    each(mainBlks(box), function (b) { var g = []; each(runsOf(b), function (r) { var t = ''; each(r, function (s) { t += (t && (EN() === false && !/^(zh|zs|ja)$/.test(LN())) ? ' ' : '') + s.textContent; }); g.push(t); }); if (!g.length) g.push(ownText(b)); amap[blkKey(b)] = g; });
     each(mainBlks(root), function (b) { var g = amap[blkKey(b)]; if (g) n += pairBlk(b, g); });
     var A = outside(root), B = outside(box);
     if (A.length && B.length && A.length * B.length < 4e6) {

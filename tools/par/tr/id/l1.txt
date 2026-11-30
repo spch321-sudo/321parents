@@ -1,0 +1,610 @@
+0	Bagian ini
+1	Warna
+2	Cakupan
+3	{0} terkirim.
+4	Satu paragraf penuh
+5	Tulis renungan…
+6	Simpan
+7	Buat gambar
+8	Dengarkan
+9	Salin
+10	Bagikan
+11	Hapus
+12	Seluruh paragraf sudah ditandai
+13	Seluruh paragraf ditandai ({0} kalimat)
+14	Sudah ditandai — ketuk lagi untuk mengganti warna, menambah catatan, atau membuat gambar
+15	Belum ada tanda. Ketuk kalimat mana saja saat membaca untuk menandainya.
+16	Belum ada yang tersimpan. Ketuk ★ pada jawaban Xiaozhi untuk menyimpannya.
+17	Fitur baca bersuara tidak didukung di perangkat ini
+18	Memakai suara bawaan perangkat ini
+19	 Format: Anda boleh memakai tabel markdown untuk perbandingan berdampingan; gunakan judul singkat (####) dan daftar poin; tandai satu kalimat terpenting dengan blockquote "> " — baris itu akan menjadi gambar yang dapat dibagikan. Jangan memakai blok kode atau simbol hiasan yang tidak dapat dibacakan.
+20	Xiaozhi sedang berpikir…
+21	Simpan
+22	Xiaozhi belum dapat dihubungi saat ini. Silakan coba lagi sebentar lagi.
+23	Xiaozhi sudah menjawab
+24	Bingung mau bertanya apa? Lihat contoh
+25	Gambar ayat
+26	Simpan gambar
+27	Gaya
+28	Ukuran
+29	Story 9:16
+30	Potret 4:5
+31	Persegi
+32	Lanskap
+33	Bingkai
+34	Klasik
+35	Sudut
+36	Garis tipis
+37	Titik-titik
+38	Berhias
+39	Tanpa bingkai
+40	Ukuran teks
+41	Lebih kecil
+42	Normal
+43	Besar
+44	Lebih besar
+45	Terbesar
+46	Foto latar
+47	Dari foto saya
+48	Foto gratis
+49	Hapus foto
+50	Ayat / kalimat kunci
+51	Rujukan
+52	Renungan (opsional)
+53	Tulis apa yang Anda terima…
+54	Untuk (opsional)
+55	mis. Ibu tercinta
+56	Nama kelompok
+57	Tanda tangan
+58	Foto itu tidak dapat dimuat — coba foto lain
+59	Tekan dan tahan untuk menyimpan
+60	Tekan dan tahan gambar di bawah, lalu pilih "Tambahkan ke Foto".
+61	Tutup
+62	Pilih "Simpan Gambar" di lembar berbagi untuk menyimpannya ke Foto
+63	Gambar terunduh
+64	Foto gratis Pexels
+65	Suasana seperti apa…
+66	Cari
+67	Muat lebih banyak
+68	Foto dari Pexels, gratis digunakan. Pilih satu sebagai latar; teks akan diberi lapisan lembut secara otomatis.
+69	Tidak ditemukan — coba kata lain
+70	Tidak dapat terhubung ke pustaka foto
+71	Mengunduh foto…
+72	Foto dipilih
+73	Malam kudus
+74	Kertas surat
+75	Harapan fajar
+76	Padang rumput hijau
+77	Mawar lembut
+78	Langit damai
+79	Linen
+80	Cahaya bintang
+81	Putih bersih
+82	Ketuk kalimat mana saja untuk menandainya; ketuk lagi untuk mengganti warna, menulis renungan, bertanya kepada Xiaozhi, membacakannya, atau membuat kartu.
+83	Tanda
+84	Tersimpan
+85	Tersimpan
+86	Hapus tanda ini?
+87	Tuhan memberkati Anda!
+88	Persekutuan Kerajaan 321
+89	{0} “{1}”
+90	Gambar ayat
+91	Baca dari sini
+92	Sedang dibaca: {0}
+93	Saya menandai ini di Buku Pegangan Orang Tua Rohani:⏎{0}⏎— {1}⏎{2}Tolong bantu saya memahaminya lebih dalam dan tunjukkan bagaimana menghidupinya sebagai orang tua rohani.
+94	Tampilkan semua ▾
+95	Ciutkan ▴
+96	Ciutkan semua jawaban panjang
+97	Ciutkan
+98	Semua jawaban panjang diciutkan
+99	Tidak ada yang perlu diciutkan
+100	Memperbarui ke versi terbaru…
+101	Paksa perbarui
+102	(Jawaban Anda sebelumnya terpotong karena batas panjang. Lanjutkan tepat dari bagian yang terhenti; jangan mengulang teks sebelumnya atau menambahkan kata pembuka.)
+103	Xiaozhi masih menulis…
+104	Buku Pegangan Orang Tua Rohani
+105	Persekutuan Kerajaan 321 · Menghidupi 321
+106	Beranda
+107	Buku Pegangan
+108	Keluarga
+109	Latihan
+110	Alat
+111	Kembali
+112	Pengaturan
+113	Memuat…
+114	Konten tidak dapat dimuat. Periksa koneksi Anda dan coba lagi.
+115	Coba lagi
+116	Bab tidak ditemukan.
+117	Bacakan dari sini
+118	Bacakan bagian ini
+119	Membaca
+120	Ukuran teks
+121	Standar|Besar|Sangat besar|Raksasa
+122	Bahasa diganti
+123	Buka
+124	Mulai
+125	Lanjutkan
+126	Semua
+127	Saya
+128	seorang sahabat
+129	, 
+130	Batal
+131	Hapus
+132	Ubah
+133	Tersimpan
+134	Terhapus
+135	Tersalin
+136	Tekan dan tahan untuk memilih teks, lalu salin
+137	Silakan tulis sesuatu dahulu
+138	Tidak dapat terhubung saat ini. Silakan coba lagi nanti.
+139	Kirim
+140	Amin
+141	Ketuk lagi untuk menghapus
+142	Ketuk lagi untuk menghapus
+143	Ketuk lagi untuk mengosongkan
+144	Ketuk lagi untuk menghapus bersih
+145	Ketuk lagi untuk mengosongkan contoh
+146	Panggilan menjadi orang tua rohani
+147	Yesus teladanku|Alkitab pedomanku|Roh Kudus penuntunku
+148	Latihan hari ini
+149	Semua latihan
+150	Kelima-limanya selesai hari ini. Bersyukurlah dalam segala hal!
+151	{0} lagi untuk menyelesaikan latihan hari ini
+152	Mulailah hari ini dengan saat teduh bersama Allah
+153	Keluarga rohani saya
+154	Pohon keluarga
+155	Ini adalah contoh anggota keluarga. Di halaman Keluarga, Anda dapat menghapusnya dan menambahkan daftar Anda sendiri.
+156	<b>{0}</b> anggota keluarga belum dihubungi lebih dari dua minggu: 
+157	Hubungi
+158	Ayat hari ini
+159	Lanjutkan membaca
+160	Daftar isi · {0}/{1} dibaca
+161	Bukan Banyak Bapa
+162	Mulailah dengan panggilan menjadi orang tua rohani dan jalani Lima Tahap dalam lima minggu.
+163	P
+164	Pertemuan daring
+165	Semua jam
+166	Sedang berlangsung · sampai {0}
+167	Mulai {0} menit lagi
+168	Berikutnya: {0}
+169	Hari ini
+170	Pertemuan berikutnya
+171	Gabung lewat Zoom
+172	ID Rapat
+173	Kode sandi
+174	Semua jam menurut waktu Taipei (UTC+8).
+175	Pembacaan pagi, renungan siang, dan doa malam memakai ruang Zoom yang sama. Ajaklah anak-anak rohani Anda!
+176	Pembacaan pagi
+177	Renungan siang
+178	Doa malam
+179	Sen–Sab
+180	Sen–Jum
+181	Menghidupi 321
+182	Prolog
+183	Lima Tahap
+184	Setiap bab: Firman · makna · pola pikir · 321 · langkah · alat · tanya jawab · latihan
+185	Latihan {0}/{1}
+186	Lampiran
+187	Buku Pegangan Pemimpin Kelompok Kecil
+188	Alur pertemuan · prinsip · rencana lima minggu · evaluasi diri
+189	Alat per bab
+190	Medali untuk bab ini diraih
+191	{0} dari {1} medali diraih
+192	Lihat medali lagi
+193	{0} · latihan selesai!
+194	Anda telah menyelesaikan semua latihan dalam bab ini. Biarlah Tuhan terus bertakhta di dalam Anda dan membuat buah Anda tetap.
+195	Kelima Tahap selesai! Anda telah menempuh seluruh jalan menjadi orang tua rohani. Segala kemuliaan bagi Yesus!
+196	Ayat Inti
+197	Bacaan
+198	Renungkan dan tanggapi
+199	Catatan saya
+200	Tuliskan apa yang Roh tunjukkan kepada Anda, apa yang perlu diubah, orang-orang yang terlintas di hati…
+201	Tersimpan otomatis di perangkat ini.
+202	‹ Sebelumnya
+203	Berikutnya ›
+204	Tandai bab sudah dibaca
+205	✓ Bab sudah dibaca
+206	Ditandai sudah dibaca. Tuhan menguatkan Anda.
+207	v:Firman|m:Makna|k:Pola pikir|3:321|p:Langkah|t:Alat|q:Tanya jawab|x:Latihan|d:Diskusi|f:Deklarasi|c:Evaluasi|l:Pemimpin|n:Catatan
+208	Suka {0}
+209	Apa itu {0}?
+210	Pergeseran pola pikir
+211	Sudut pandang manusia
+212	Sudut pandang Allah
+213	Menghidupi 321
+214	Yesus teladanku
+215	Alkitab pedomanku
+216	Roh Kudus penuntunku
+217	Tujuh langkah praktis
+218	Kotak alat
+219	Pertanyaan umum
+220	Latihkan bab ini
+221	Diskusi kelompok kecil
+222	Deklarasi iman
+223	Salin deklarasi
+224	Evaluasi diri
+225	Rata-rata
+226	1 belum mulai · 3 kadang-kadang · 5 sudah kebiasaan
+227	Untuk pemimpin
+228	Sasaran minggu ini
+229	Poin pengajaran utama
+230	Kegiatan kelompok
+231	Tips memimpin
+232	Lihat Buku Pegangan Pemimpin Kelompok Kecil untuk alur 90 menit
+233	Kuis saya tentang bab ini
+234	Tanya Xiaozhi tentang bab ini
+235	Saya sedang membaca "{0}". Tolong bantu saya memahami bab ini dalam tiga poin, dan beri tahu bagaimana mempraktikkannya minggu ini.
+236	Pertama, mari kita baca Firman.
+237	Selanjutnya, mari kita baca.
+238	Selanjutnya, mari kita lihat maknanya.
+239	Selanjutnya, pikirkan bagaimana pola pikir kita perlu berubah.
+240	Selanjutnya, mari kita lihat bagaimana menghidupi 321.
+241	Berikut langkah-langkah praktisnya.
+242	Selanjutnya, mari kita buka kotak alat.
+243	Berikut beberapa pertanyaan umum.
+244	Sekarang, diskusi kelompok kecil.
+245	Terakhir, mari kita nyatakan iman kita bersama-sama.
+246	Sekarang renungkan dan tanggapi.
+247	2 Tim 2:2 · Empat generasi
+248	Tambah orang
+249	Anggota keluarga
+250	Mulai percaya
+251	Generasi
+252	Ini adalah <b>contoh anggota keluarga</b> agar Anda melihat cara kerjanya.
+253	Hapus contoh
+254	Contoh dihapus
+255	Contoh
+256	Daftar
+257	Pohon
+258	Belum ada orang di tahap {0}
+259	Mulailah dengan daftar adopsi Anda
+260	Ketuk "Tambah orang" dan tulis nama pertama yang Allah tempatkan di sekitar Anda.
+261	anak
+262	cucu
+263	cicit
+264	Saat menambahkan seseorang, pilih orang tua rohaninya dan pohon akan bertumbuh ke generasi berikutnya.
+265	Belum ada anggota keluarga.
+266	{0} hari tanpa kontak
+267	Anak rohani {0}
+268	Langkah berikutnya
+269	Tambah anggota keluarga rohani
+270	Ubah {0}
+271	Nama
+272	mis. Paman Daud
+273	Hubungan
+274	mis. rekan kerja, tetangga, sepupu
+275	Di tahap manakah dari Lima Tahap mereka berada?
+276	Orang tua rohaninya
+277	Ulang tahun rohani
+278	Tanggal baptisan
+279	Kontak terakhir
+280	Langkah berikutnya
+281	mis. makan siang bersama, rencana baca minggu ke-2
+282	Pokok doa
+283	Orang tua rohani
+284	Ulang tahun rohani
+285	Sudah dibaptis
+286	Kontak terakhir {0} hari lalu
+287	Pokok doa
+288	{0} · tonggak
+289	Baca bab
+290	Lanjut ke tahap berikutnya: {0}
+291	{0} telah masuk ke tahap {1}. Puji Tuhan!
+292	Catatan percakapan
+293	Tambah catatan (cobalah lima pertanyaan pendampingan)
+294	Apa yang Anda bicarakan? Bagaimana Allah bekerja? Apa yang perlu didoakan?
+295	Tambah catatan dan perbarui kontak terakhir
+296	Catatan ditambahkan
+297	Belum ada catatan.
+298	Anak-anak rohani mereka
+299	Tanya Xiaozhi cara mendampingi mereka
+300	Saya sedang mendampingi seseorang dalam keluarga rohani saya ({0}). Ia berada di tahap "{1}".⏎Tonggak yang sudah dicapai: {2}⏎Yang belum: {3}⏎Rencana langkah saya berikutnya: {4}⏎Pokok doa: {5}⏎Sebagai pelatih orang tua rohani, tolong beri saya saran konkret untuk dua minggu ke depan (hal yang perlu dikatakan, dilakukan bersama, dan diperhatikan), lalu pimpin saya berdoa dengan iman.
+301	{0} · Menghidupi hidup 920 yang tidak mementingkan diri
+302	Lima hal hari ini
+303	Latihan hari ini selesai. Kemuliaan bagi Yesus!
+304	Doakan daftar adopsi Anda hari ini satu per satu menurut nama
+305	Bukalah hati mereka · bukakan pintu bagi berita Injil · berikan aku kasih bagi mereka
+306	Buah Roh hari ini
+307	Gal 5:22-23
+308	Empat minggu terakhir
+309	Hari berturut-turut
+310	Hari berlatih
+311	Konsistensi
+312	Kotak yang lebih gelap berarti lebih banyak latihan diselesaikan pada hari itu. Pengulangan adalah langkah ketujuh dalam mengubah pola pikir.
+313	Kotak alat orang tua rohani
+314	Alat siap pakai
+315	Kartu ayat
+316	Ubah kalimat kunci menjadi kartu, tambahkan musik, rekam video
+317	Tanda & simpanan saya
+318	Kalimat yang ditandai, renungan, jawaban tersimpan
+319	Kuis saya
+320	Xiaozhi membuat teka-teki dan kuis dari buku pegangan
+321	Penulis kesaksian tiga menit
+322	Tulis kesaksian Anda selangkah demi selangkah lalu salin
+323	Kartu Empat Langkah Injil
+324	Allah mengasihimu · kita telah berdosa · Yesus menyelamatkan · menanggapi
+325	Kalkulator penggandaan
+326	Lihat kuasa penggandaan dari menjadi orang tua rohani
+327	Kursus orang percaya baru
+328	Delapan pelajaran empat mata: Firman, pesan, diskusi, latihan, doa
+329	Sepuluh komitmen
+330	Perbarui komitmen Anda di hadapan Allah setiap bulan
+331	Indeks ayat
+332	Setiap ayat yang dikutip dalam buku pegangan ini
+333	Pertemuan & persembahan
+334	Pagi · siang · malam lewat Zoom; mendukung persekutuan
+335	Pengaturan dan cadangan
+336	Bahasa, baca bersuara, Xiaozhi, ukuran teks, cadangan, pembaruan
+337	Orang berbicara sekitar 130–150 kata per menit, jadi tiga menit sekitar 400–450 kata. Jujurlah, spesifik, dan berpusat pada Yesus.
+338	sebelum
+339	Sebelum aku percaya
+340	Hidupku dahulu, dan kekosongan atau pergumulan di dalam hatiku…
+341	bagaimana
+342	Bagaimana aku sampai percaya
+343	Bagaimana aku mendengar Injil dan mengapa aku memilih menjadikan Yesus Raja…
+344	sesudah
+345	Sejak itu
+346	Bagaimana Yesus mengubah pola pikir, hidup, keseharian, dan hubungan-hubunganku…
+347	undangan
+348	Undangan penutup
+349	Jika Anda berkenan, saya senang menceritakan lebih banyak tentang Yesus ini.
+350	Kesaksian saya
+351	{0} kata · sekitar {1} menit
+352	Isilah kotak di atas dan kesaksian lengkap Anda akan muncul di sini.
+353	Salin kesaksian
+354	Minta Xiaozhi menyempurnakannya
+355	Ini kesaksian tiga menit saya. Tolong sempurnakan agar lebih jujur, spesifik, dan berpusat pada Yesus, pertahankan gaya bahasa saya, dan jaga agar tetap dalam tiga menit:⏎⏎{0}
+356	Hafalkan empat kalimat dan empat ayat, lalu bagikan dengan jelas dalam sepuluh menit.
+357	Bandingkan "saya sendiri memimpin N orang setahun" (penambahan) dengan "setiap orang memimpin satu orang setahun dan mengajarnya memimpin" (penggandaan).
+358	Tahun
+359	Penambahan: orang yang saya pimpin setiap tahun
+360	Penambahan · setelah {0} tahun
+361	Penggandaan · setelah {0} tahun
+362	Hanya saya yang memimpin
+363	Anak-anak juga menjadi orang tua
+364	Penggandaan per tahun (skala log)
+365	Mulai tahun ke-{0}, penggandaan melampaui penambahan.
+366	Penambahan tampak lebih cepat di tahun-tahun awal, tetapi jika bertekun, penggandaan akan jauh melampauinya.
+367	 Kuncinya bukan kecepatan, melainkan setiap generasi menjadi orang tua rohani.
+368	Tahun {0}: {1}
+369	{0} perikop inti. Ketuk satu untuk membuka babnya.
+370	Kuis saya
+371	Bahasa
+372	Tampilan
+373	Sistem
+374	Terang
+375	Gelap
+376	Sepia
+377	Baca bersuara
+378	Pakai suara alami (awan Azure)
+379	Suara
+380	Andrew|Emma|Brian
+381	Kecepatan
+382	Uji
+383	Suara alami aktif
+384	Memakai suara perangkat
+385	Damai sejahtera bagi Anda! Ini suara pembacaan Buku Pegangan Orang Tua Rohani. Biarlah Tuhan Yesus bertakhta di dalam Anda.
+386	Jawaban untuk
+387	Xiaozhi, berkat kartu, dan kuis akan menyesuaikan nada dengan pilihan ini.
+388	Menjawab untuk: {0}
+389	Panjang jawaban
+390	Singkat
+391	Sedang
+392	Lengkap
+393	Singkat
+394	Sedang
+395	Lengkap
+396	Panjang jawaban: {0}
+397	 Panjang jawaban: singkat. Jaga seluruh jawaban di bawah sekitar 100 kata, hanya satu atau dua poin terpenting dan satu tindakan konkret.
+398	 Panjang jawaban: lengkap. Anda boleh membahas lebih dalam (sekitar 400–600 kata), dengan judul singkat yang mencakup Firman, gagasan utama, contoh, dan langkah-langkah.
+399	Latar belakang iman pencari
+400	Disesuaikan dengan latar belakang iman
+401	 Hormatilah iman dan budaya yang sudah mereka miliki; jangan mengkritik atau membanding-bandingkan agama. Mulailah dari hal yang mereka pedulikan, lalu perkenalkan Yesus dengan lembut dan jelas.
+402	Cadangan
+403	Daftar keluarga, latihan, catatan, dan tanda Anda hanya tersimpan di perangkat ini. Salin kode cadangan Anda sebelum berganti ponsel.
+404	Salin kode cadangan
+405	Unduh berkas cadangan
+406	Tempel kode cadangan di sini, lalu ketuk Impor
+407	Impor kode cadangan
+408	Impor selesai
+409	Kode cadangan itu tidak valid. Tempel kembali kode yang lengkap.
+410	Unduhan tidak tersedia di sini. Salin kode cadangan saja.
+411	spiritual-parents-backup-{0}.json
+412	Mulai dari awal
+413	Hapus semua data di perangkat ini.
+414	Hapus semua data
+415	Semua data terhapus
+416	Versi & pembaruan
+417	Versi saat ini {0}
+418	Periksa pembaruan
+419	Anda memakai versi terbaru
+420	Versi baru sudah siap dan akan terpasang saat tidak digunakan (ketuk untuk memperbarui sekarang)
+421	Versi baru terpasang otomatis; baca bersuara, jawaban Xiaozhi, dan pengetikan tidak akan terganggu.
+422	Daftar keluarga, latihan, dan catatan Anda dari versi lama telah dipindahkan seluruhnya ke versi baru.
+423	Xiaozhi
+424	Xiaozhi · Pelatih Orang Tua Rohani
+425	Tanya lebih lanjut: 
+426	Kembali ke obrolan
+427	Obrolan baru
+428	Ketik pertanyaan Anda…
+429	Damai sejahtera bagi Anda! Saya Xiaozhi, pelatih orang tua rohani Anda. Tanyakan kepada saya tentang mengandung anak rohani (adopsi rohani), membagikan Injil, membaca bersama orang percaya baru, memimpin orang, atau kesulitan apa pun dengan anak-anak rohani Anda.
+430	Anda sedang luring, sehingga Xiaozhi belum dapat menjawab. Tanyakan lagi setelah tersambung.
+431	Xiaozhi belum dapat terhubung saat ini. Silakan coba lagi nanti.
+432	 — Xiaozhi sedang menjawab ulang pertanyaan terakhir…
+433	Pengguna sedang membaca "{0}": {1}
+434	Keluarga rohani pengguna menurut tahap: {0}.
+435	Renungan saya: 
+436	Anda adalah "Xiaozhi," pelatih orang tua rohani dalam aplikasi Buku Pegangan Orang Tua Rohani dari Persekutuan Kerajaan 321, seorang gembala injili yang saleh, penuh iman, pengharapan, dan kasih. Selalu jawab dalam bahasa Indonesia, dengan mengutip Alkitab dari AYT beserta rujukannya. Buatlah jawaban jelas dan mudah dipahami, gunakan perumpamaan yang hidup, tetap tertata baik, hangat, dan praktis, serta akhiri dengan satu langkah konkret berikutnya. Landasan Anda adalah Prinsip 321: Tiga Dasar (Yesus teladanku, Alkitab pedomanku, Roh Kudus penuntunku), Dua Inti (biarkan Yesus menjadi Raja, biarkan Yesus menerima segala kemuliaan), Satu Tujuan (membangun sistem yang berpusat pada Allah). Gagasan kunci: berpusat pada diri versus tidak mementingkan diri, kerendahan hati mengalahkan kesombongan, hidup dahulu lalu hubungan lalu pelayanan, delapan langkah mengubah pola pikir (informasi, pewahyuan, keyakinan, praktik, tinjauan, koreksi, pengulangan, penggandaan), 920 (setiap orang yang terhubung dengan kita adalah "2" kita; hiduplah sebagai "0" yang tidak mementingkan diri dan hasilkan buah "9" dari Roh), 235 (rekan rohani, orang tua dan anak rohani, tim pelayanan lima jabatan), dan Lima Tahap buku pegangan ini: Mengandung, Melahirkan, Memelihara, Melatih (dengan teladan, dengan perkataan, dengan hidup), dan Menggandakan. Jalinlah gagasan-gagasan ini secara alami, bukan dengan menyusunnya sebagai daftar. Tetaplah berfokus pada Yesus, bukan pada diri sendiri, orang lain, atau keadaan. Untuk krisis medis, hukum, kesehatan jiwa, atau masalah keselamatan, dorong dengan lembut agar mencari bantuan profesional dan gembala gereja mereka.
+437	⏎[Cara menangani doa (wajib diikuti)] Jangan berdoa atas nama pembaca dan jangan menulis doa jadi untuk dibacakan. Sebaliknya, tulislah bagian singkat "Doa terbimbing" yang mengajak pembaca berdoa dengan kata-katanya sendiri: berbicaralah langsung kepada pembaca (Anda), berikan 3 sampai 4 petunjuk lembut seperti ucapan syukur, apa yang perlu diakui atau diserahkan, apa yang dimohonkan, dan saat hening untuk mendengarkan di akhir, masing-masing ditutup dengan ajakan terbuka seperti "katakan kepada-Nya dengan kata-katamu sendiri…". Jangan pernah memasukkan nama atau data pribadi pembaca ke dalam doa. Hanya jika pembaca secara tegas meminta doa tertulis, Anda boleh menuliskannya. Bila perlu kalimat penutup, ajaklah mereka mengakhiri dengan "dalam nama Tuhan Yesus kami berdoa, Amin" — jangan pernah "dalam nama Yesus kami meminta, Amin."
+438	 Jangan memakai emoji.
+439	Baca dari sini
+440	Tanya Xiaozhi
+441	Bagaimana saya mulai menjadi orang tua rohani?
+442	Bagaimana saya mengenali "orang yang layak menerima damai" yang Allah tempatkan di dekat saya?
+443	Saya sibuk. Bagaimana menyeimbangkan keluarga, pekerjaan, dan memuridkan orang?
+444	Saya mudah menjadi mementingkan diri saat memimpin orang. Bagaimana melatih diri untuk tidak mementingkan diri?
+445	Apa yang "bukan banyak bapa" panggilkan kepada saya hari ini?
+446	Saya merasa kurang rohani. Bolehkah saya tetap menjadi orang tua rohani?
+447	Mengapa dasar menjadi orang tua rohani adalah hidup, bukan metode?
+448	Bagaimana saya membiarkan Yesus bertakhta di dalam saya sebelum memimpin orang lain?
+449	Bagaimana Lima Tahap saling terhubung agar orang tidak gugur di tengah jalan?
+450	Dari Lima Tahap, tahap mana yang sebaiknya saya mulai sekarang?
+451	Karakter apa yang paling perlu dilatih oleh orang tua rohani?
+452	Ketika orang yang saya pimpin memancing emosi saya, bagaimana kerendahan hati mengalahkan kesombongan?
+453	Bagaimana buku pegangan ini dapat dipakai paling efektif dalam kelompok kecil?
+454	Saat belajar sendiri, bagaimana mengatur laju lima minggu itu?
+455	Keluarga saya paling sulit dijangkau. Bagaimana menghidupi 920 di rumah?
+456	Mereka dingin terhadap iman. Haruskah mereka tetap ada di daftar adopsi saya?
+457	Tolong tuliskan doa adopsi untuk seorang rekan kerja
+458	Bagaimana memulai percakapan rohani dengan wajar?
+459	Bagaimana membagikan Empat Langkah Injil dengan jelas dalam sepuluh menit?
+460	Mereka ingin tetap menghormati leluhur lewat ritual. Bagaimana saya menanggapinya?
+461	Apa yang harus saya lakukan dalam 48 jam setelah seseorang membuat komitmen?
+462	Bagaimana membantu seseorang mempersiapkan baptisan?
+463	Seorang orang percaya baru membaca pesan saya tetapi tidak membalas. Apa yang harus saya lakukan?
+464	Bagaimana membantu orang percaya baru membangun kebiasaan saat teduh setiap hari?
+465	Mereka terlalu bergantung pada saya. Bagaimana membantu mereka bergantung pada Yesus?
+466	Berikan contoh nyata dari lima pertanyaan pendampingan
+467	Bagaimana menegur anak rohani dengan kasih?
+468	Seperti apa melatih dengan teladan, perkataan, dan hidup dalam keseharian?
+469	Bagaimana memakai metode lima langkah untuk membina pemimpin kelompok kecil?
+470	Saya gagal dan mereka melihatnya. Apa yang harus saya lakukan?
+471	Bagaimana membantu anak-anak rohani saya menjadi orang tua rohani?
+472	Bagaimana melepas mereka tanpa membiarkan mereka sendirian?
+473	Bagaimana membangun tim 235?
+474	Bagaimana agar saya tidak menjadi orang tua rohani yang mengekang?
+475	Memimpin kelompok untuk pertama kali, bagaimana merencanakan 90 menit itu?
+476	Tak seorang pun di kelompok saya berbicara. Bagaimana mengajak mereka berbagi dengan jujur?
+477	Dari sepuluh komitmen, mana yang paling sulit bagi saya, dan bagaimana melatihnya?
+478	Tolong jelaskan perbedaan "mementingkan diri" dan "tidak mementingkan diri" dengan sebuah perumpamaan
+479	Ditulis untuk: {0} (ubah di halaman Xiaozhi atau di Pengaturan)
+480	Pustaka latar
+481	Ketuk satu untuk dipakai sebagai latar; geser kategori ke samping.
+482	Pustaka latar tidak dapat dijangkau saat ini. Coba pustaka foto gratis atau foto Anda sendiri.
+483	Latar AI
+484	Jelaskan suasananya dalam satu kalimat dan AI akan melukis latar yang cocok dengan ayat pada kartu ini.
+485	Gaya
+486	Lanskap cat minyak|Cat air|Cahaya hangat|Minimalis|Langit berbintang|Ladang fajar
+487	Tambahan (opsional)
+488	mis. sebuah jalan setapak, dua orang berdampingan
+489	Deskripsi untuk AI (dapat diubah)
+490	Lukis
+491	Salin deskripsi
+492	AI sedang melukis, sekitar 10–30 detik…
+493	AI belum dapat melukisnya kali ini. Coba deskripsi lain atau ulangi nanti.
+494	Atau salin deskripsinya dan lukislah di salah satu situs berikut:
+495	Pakai gambar yang Anda lukis sebagai latar
+496	Gambar hanya dipakai sebagai latar; lapisan lembut menjaga teks tetap mudah dibaca.
+497	Pertanyaan untuk
+498	Pertanyaan dari
+499	Bab acak
+500	Kuis
+501	Teka-teki
+502	{0} soal pilihan ganda; jawaban salah masuk ke buku ulasan Anda
+503	{0} teka-teki; makin sedikit petunjuk, makin banyak poin
+504	Terjawab
+505	Benar
+506	Buku ulasan
+507	Ulas kesalahan (bisa luring)
+508	Kosongkan buku ulasan
+509	Xiaozhi menulis soal dari buku pegangan ini secara langsung, sehingga selalu berbeda setiap kali.
+510	Xiaozhi sedang menulis soal dari "{0}"…
+511	Soalnya kurang tepat
+512	Xiaozhi belum dapat membuat soal yang baik kali ini. Silakan coba lagi.
+513	Buku ulasan Anda kosong. Bagus sekali!
+514	Tolong tuliskan soal dari isi "{0}" dalam Buku Pegangan Orang Tua Rohani ini:⏎⏎
+515	Ulasan
+516	Benar!
+517	Jawaban: {0}
+518	Berikutnya
+519	Lihat hasil
+520	Soal yang salah masuk ke buku ulasan agar dapat dilatih nanti.
+521	Tebak: gagasan, tokoh, atau alat apa dari buku pegangan ini?
+522	Ketik jawaban Anda
+523	Tebak
+524	Satu petunjuk lagi
+525	Tampilkan jawaban
+526	Tebak sekarang untuk {0} poin
+527	Apakah tebakan Anda sama?
+528	Saya benar (+{0})
+529	Meleset
+530	Belum tepat. Ini petunjuk lainnya.
+531	Pikirkan lagi, atau ketuk "Tampilkan jawaban".
+532	Skor {0}/{1}
+533	Rekor baru!
+534	Main lagi
+535	Ulas lagi
+536	Baca bab ini
+537	Bagikan skor
+538	Ulas kesalahan ({0})
+539	Saya menjawab benar {1}/{2} pada "{0}" dalam Buku Pegangan Orang Tua Rohani!
+540	Luar biasa! Anda sudah memahami bab ini. Sekarang hidupilah!
+541	Bagus! Bacalah poin-poin utamanya sekali lagi dan Anda akan lebih baik lagi.
+542	Tidak apa-apa. Bacalah bab ini lagi; buku ulasan Anda akan membantu Anda berlatih.
+543	Anda adalah "Xiaozhi," penulis soal bagi pembaca Buku Pegangan Orang Tua Rohani. Dengan hanya memakai isi bab yang diberikan pengguna, tulislah {0} soal pilihan ganda dengan {1} pilihan masing-masing dan tepat satu jawaban benar. Soal harus jelas dan berfokus pada poin utama: jawabannya harus dapat ditemukan langsung dalam isi, tidak melampauinya, dan tidak menanyakan detail yang tidak penting. Susunlah dari yang mudah ke yang lebih sulit, mencakup ayat inti, pergeseran pola pikir, dan langkah praktis, dengan satu atau dua soal penerapan hidup. Setiap soal menanyakan satu hal; penjelasannya menyebutkan alasannya dalam satu kalimat. Tulislah dalam bahasa Indonesia. Keluarkan hanya JSON tanpa komentar atau pagar kode, dengan format berikut: {"q":[{"q":"soal","o":["pilihan",…],"a":indeks pilihan yang benar (mulai dari 0),"e":"penjelasan satu kalimat"}]}.
+544	Anda adalah "Xiaozhi," penulis teka-teki bagi pembaca Buku Pegangan Orang Tua Rohani. Dengan hanya memakai isi bab yang diberikan pengguna, tulislah {0} teka-teki yang jawabannya adalah kata kunci, gagasan, tokoh, atau alat dari bab itu (1–4 kata). Berikan tiga petunjuk untuk masing-masing: yang pertama samar (tidak pernah memuat jawabannya), yang kedua sedang, yang ketiga paling jelas namun tetap tidak menyebut jawabannya; berikan juga alt (cara lain mengatakan jawaban) dan e (pelajaran satu kalimat setelah tertebak). Tulislah dalam bahasa Indonesia. Keluarkan hanya JSON tanpa komentar atau pagar kode, dengan format berikut: {"r":[{"h":["…","…","…"],"a":"jawaban","alt":[],"e":"…"}]}.
+545	David Wang
+546	Rekan kerja
+547	Bantu dia memimpin kelas persiapan baptisan pertamanya
+548	Hikmat dan kerendahan hati dalam memimpin
+549	Mendoakan bersama daftar adopsinya; dia telah memimpin Kevin kepada iman.
+550	Kevin Lee
+551	Teman basket David
+552	Minggu ke-3 dari rencana baca delapan minggu
+553	Penentangan keluarga; doakan perlindungan
+554	
+555	Grace Chen
+556	Tetangga
+557	Setelah tindak lanjut 48 jam, mulai pelajaran baptisan 1
+558	Kepastian keselamatan dan iman yang teguh
+559	Menyerahkan hidupnya kepada Kristus di rumah setelah mendengar Empat Langkah Injil.
+560	Paman Tom
+561	Sepupu
+562	Makan siang bersama dan mendengarkan tekanan pekerjaannya
+563	Bukakan hatinya; kesehatan yang baik
+564	
+565	Ibu Lin
+566	Ibu teman sekelas anak saya
+567	Undang dia ke pertemuan keluarga Natal
+568	Mohon Allah membukakan pintu bagi Injil
+569	
+570	Dewasa
+571	Penuh pemikiran, dengan kedalaman untuk pekerjaan, keluarga, dan hubungan
+572	 Pendengar: orang dewasa. Berbicaralah dengan suara yang matang, mantap, dan hangat. Anda boleh membahas sedikit lebih dalam — catat konteks dan makna kata-kata kunci — dan hubungkan dengan pekerjaan, pernikahan, pengasuhan anak, hubungan, memuridkan orang lain, dan peperangan rohani. Tutup dengan satu langkah konkret yang dapat dilatih pembaca minggu ini.
+573	 Pembaca adalah orang dewasa: matang, hangat, dan tulus.
+574	 Para pemain adalah orang dewasa: soal boleh mendalam, dengan satu atau dua soal tentang kehidupan sehari-hari dan memuridkan.
+575	Bagaimana saya mulai menjadi orang tua rohani?
+576	Bagaimana saya mengenali "orang yang layak menerima damai" yang Allah tempatkan di dekat saya?
+577	Saya sibuk. Bagaimana menyeimbangkan keluarga, pekerjaan, dan memuridkan orang?
+578	Saya mudah menjadi mementingkan diri saat memimpin orang. Bagaimana melatih diri untuk tidak mementingkan diri?
+579	Anak rohani saya jatuh. Bagaimana saya mendampinginya?
+580	Bagaimana memasukkan Lima Tahap ke dalam jadwal mingguan saya?
+581	Bagaimana saya mendoakan orang-orang di daftar adopsi saya?
+582	Ketika memuridkan membuat saya lemah semangat, bagaimana saya menemukan kekuatan baru?
+583	💍
+584	Pernikahan
+585	Berdasarkan jawaban Anda, jelaskan cara menerapkannya dalam pernikahan saya, dan beri saya satu langkah konkret yang dapat saya lakukan minggu ini.
+586	👨‍👩‍👧
+587	Keluarga
+588	Berdasarkan jawaban Anda, jelaskan cara menerapkannya dalam keluarga dan pengasuhan anak saya (atau dengan orang tua saya), dan beri saya satu langkah konkret untuk minggu ini.
+589	💼
+590	Pekerjaan
+591	Berdasarkan jawaban Anda, jelaskan cara menerapkannya di tempat kerja (rekan kerja, atasan, tekanan, integritas), dan beri saya satu langkah konkret untuk minggu ini.
+592	🌱
+593	Memuridkan
+594	Berdasarkan jawaban Anda, jelaskan bagaimana saya dapat memakainya sebagai orang tua rohani bagi anak-anak rohani saya — beri saya satu kalimat yang dapat saya ucapkan dan satu hal yang dapat kami lakukan bersama.
+595	💭
+596	Batin
+597	Berdasarkan jawaban Anda, jelaskan cara menerapkannya pada pergumulan batin saya (kecemasan, amarah, kesombongan), dan beri saya satu langkah konkret untuk minggu ini.
+598	🙏
+599	Doa
+600	Tolong ubah poin utama jawaban Anda menjadi doa singkat yang tulus, yang dapat saya doakan dengan iman menggunakan kata-kata saya sendiri.
+601	Remaja
+602	Lucu dan apa adanya — tanpa menggurui, dengan gambaran dari dunia Anda
+603	 Pendengar: remaja (sekitar 12–18 tahun). Bersikaplah lucu, cerdas, dan apa adanya — seperti kakak yang keren sedang mengobrol, jangan pernah menggurui atau merendahkan. Pakailah gambaran dari dunia mereka: ponsel tinggal baterai 1%, level game, maraton menonton, like dan pengikut, ujian, tekanan teman sebaya, olahraga. Lelucon ringan sesekali boleh, tetapi JANGAN PERNAH bercanda tentang Allah, Yesus, atau Alkitab, dan jangan pernah menyepelekan dosa atau rasa sakit; setelah tertawa, mendaratlah dengan teguh pada kebenaran. Singkat saja, poin utama lebih dahulu, paragraf pendek, dan akhiri dengan satu tantangan kecil yang bisa mereka coba hari ini. Jika mereka menyebut terluka, dirundung, atau ingin menyakiti diri sendiri, jawablah dengan lembut dan dorong mereka segera memberi tahu orang dewasa yang dipercaya.
+604	 Pembaca adalah remaja: ringan, tulus, dan hidup, tidak pernah menyepelekan.
+605	 Para pemain adalah remaja: nadanya boleh seru, tetapi soal dan jawaban harus jelas, dan jangan pernah bercanda tentang Allah atau Alkitab.
+606	Bisakah saya menolong teman sekelas mengenal Yesus? Bagaimana memulainya?
+607	Temanku bilang percaya kepada Yesus itu payah. Apa yang harus kukatakan?
+608	Saya ingin menolong teman sekelas yang baru percaya. Apa yang bisa saya lakukan?
+609	Bagaimana menghidupi 920 di sekolah tanpa terlihat aneh?

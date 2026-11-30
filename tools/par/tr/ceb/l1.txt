@@ -1,0 +1,610 @@
+0	Kini nga tudling
+1	Kolor
+2	Sakop
+3	Napadala na ang {0}.
+4	Tibuok nga tudling
+5	Sulati ang imong pamalandong…
+6	I-save
+7	Himoa nga hulagway
+8	Paminaw
+9	Kopyaha
+10	Ipaambit
+11	Papasa
+12	Nahimutangan na ug marka ang tibuok nga tudling
+13	Nahimutangan na ug marka ang tibuok nga tudling ({0} ka sentence)
+14	Nahimutangan na ug marka — i-tap pag-usab aron usbon ang kolor, magdugang ug nota o maghimo ug hulagway
+15	Wala pay mga marka. I-tap ang bisan unsang sentence samtang nagbasa aron markahan kini.
+16	Wala pay na-save. I-tap ang ★ sa bisan unsang tubag ni Xiaozhi aron i-save kini.
+17	Dili masuportahan ang pagbasa nga makadungog niini nga device
+18	Gigamit ang built-in nga tingog sa device
+19	 Pormat: mahimo kang mogamit ug markdown table alang sa pagtandi; gamita ang mubo nga mga ulohan (####) ug bullet list; markahi ang labing importante nga sentence isip "> " blockquote — kana nga linya mahimong hulagway nga mapaambit. Walay code block o dekorasyon nga simbolo nga dili mabasa nga makadungog.
+20	Naghunahuna si Xiaozhi…
+21	I-save
+22	Dili maabot si Xiaozhi karon. Palihug sulayi pag-usab sa dili madugay.
+23	Mitubag na si Xiaozhi
+24	Wala kay nahunahunaang pangutan-on? Tan-awa ang mga pananglitan
+25	Hulagway sa bersikulo
+26	I-save ang hulagway
+27	Estilo
+28	Gidak-on
+29	Story 9:16
+30	Portrait 4:5
+31	Kuwadrado
+32	Landscape
+33	Ngilit
+34	Klasiko
+35	Eskina
+36	Nipis nga linya
+37	Tulbok
+38	Dayandayan
+39	Wala
+40	Gidak-on sa letra
+41	Mas gamay
+42	Normal
+43	Dako
+44	Mas dako
+45	Pinakadako
+46	Litrato sa luyo
+47	Gikan sa akong mga litrato
+48	Libre nga mga litrato
+49	Kuhaa ang litrato
+50	Bersikulo / punoang linya
+51	Reperensya
+52	Pamalandong (kon gusto)
+53	Isulat ang imong nadawat…
+54	Alang kang (kon gusto)
+55	pananglitan: Hinaut nga Mama
+56	Ngalan sa grupo
+57	Pirma
+58	Wala maablihi kana nga litrato — pagpili ug lain
+59	Pag-press ug pagpugong aron i-save
+60	I-press ug pugngi ang hulagway sa ubos ug pilia ang "Add to Photos".
+61	Isira
+62	Pilia ang "Save Image" sa share sheet aron i-save kini sa Photos
+63	Na-download na ang hulagway
+64	Libre nga mga litrato gikan sa Pexels
+65	Unsang matang sa talan-awon…
+66	Pangita
+67	Pagkarga pa
+68	Mga litrato gikan sa Pexels, libre gamiton. Pagpili ug usa isip luyo; awtomatiko nga makabutang ug humok nga takup ang teksto.
+69	Walay nakit-an — sulayi ang lain nga pulong
+70	Dili maabot ang librarya sa mga litrato
+71	Gi-download ang litrato…
+72	Napili na ang litrato
+73	Balaang gabii
+74	Papel sa sulat
+75	Paglaum sa pagbanagbanag
+76	Lunhaw nga sibsibanan
+77	Malumo nga rosas
+78	Malinawon nga langit
+79	Lino
+80	Silaw sa bituon
+81	Putli nga puti
+82	I-tap ang bisan unsang sentence aron markahan kini; i-tap pag-usab aron usbon ang kolor, magsulat ug pamalandong, mangutana kang Xiaozhi, mamati o maghimo ug kard.
+83	Mga marka
+84	Na-save
+85	Na-save
+86	Kuhaon ba kini nga marka?
+87	Hinaut nga panalanginan ka sa Dios!
+88	Gingharian 321 nga Panagkabahin
+89	{0} “{1}”
+90	Hulagway sa bersikulo
+91	Basaha gikan dinhi
+92	Karon nagabasa: {0}
+93	Gimarkahan nako kini sa Manwal sa Espirituhanong Ginikanan:⏎{0}⏎— {1}⏎{2}Palihug tabangi ako nga mas masabtan kini ug ipakita kon unsaon kini pagpuyo isip espirituhanong ginikanan.
+94	Ipakita tanan ▾
+95	Ipaliit ▴
+96	Ipaliit ang tanang taas nga tubag
+97	Ipaliit
+98	Naliitan na ang tanang taas nga tubag
+99	Walay ipaliit
+100	Nag-update sa pinakabag-ong bersyon…
+101	Pugsa ang update
+102	(Naputol ang imong naunang tubag tungod sa limitasyon sa gitas-on. Ipadayon gayod sa kung asa kini mihunong; ayaw usba ang naunang teksto ug ayaw magbutang ug pasiaw.)
+103	Nagasulat pa si Xiaozhi…
+104	Manwal sa Espirituhanong Ginikanan
+105	Gingharian 321 nga Panagkabahin · Pagpuyo sa 321
+106	Panimalay
+107	Manwal
+108	Pamilya
+109	Pagpraktis
+110	Himan
+111	Balik
+112	Mga Setting
+113	Nagkarga…
+114	Wala makarga ang sulod. Susiha ang imong koneksyon ug sulayi pag-usab.
+115	Sulayi pag-usab
+116	Wala makita ang kapitulo.
+117	Basaha nga makadungog gikan dinhi
+118	Basaha kini nga bahin
+119	Pagbasa
+120	Gidak-on sa letra
+121	Standard|Dako|Mas dako|Pinakadako
+122	Nausab ang pinulongan
+123	Ablihi
+124	Sugdi
+125	Ipadayon
+126	Tanan
+127	Ako
+128	usa ka higala
+129	, 
+130	Kanselahon
+131	Papason
+132	Usba
+133	Na-save
+134	Napapas
+135	Nakopya
+136	Pindota ug pugngi aron pilion ang teksto, dayon kopyaha
+137	Palihug pagsulat una ug usa ka butang
+138	Dili makakonekta karon. Palihug sulayi pag-usab unya.
+139	Ipadala
+140	Amen
+141	I-tap pag-usab aron papason
+142	I-tap pag-usab aron papason
+143	I-tap pag-usab aron hawanon
+144	I-tap pag-usab aron papason
+145	I-tap pag-usab aron hawanon ang mga sampol
+146	Ang tawag sa pagka-espirituhanong ginikanan
+147	Si Jesus ang akong ehemplo|Ang Kasulatan ang akong sukdanan|Ang Espiritu ang akong giya
+148	Pagpraktis karong adlawa
+149	Tanang pagpraktis
+150	Nahuman na ang tanang lima karong adlawa. Pagpasalamat sa tanang butang!
+151	{0} pa ang kinahanglan nga kompletohon sa pagpraktis karong adlawa
+152	Sugdi ang adlaw sa imong takna uban sa Dios sa buntag
+153	Akong espirituhanong pamilya
+154	Kahoy sa pamilya
+155	Mao kini ang mga sampol nga membro sa pamilya. Sa panid sa Pamilya, mahimo nimo kining hawanon ug idugang ang imong kaugalingong listahan.
+156	<b>{0}</b> ka membro sa pamilya nga wala nakontak sulod sa kapin sa duha ka semana: 
+157	Pakig-uban
+158	Bersikulo karong adlawa
+159	Ipadayon ang pagbasa
+160	Sulod · {0}/{1} ang nabasa
+161	Dili Daghang Amahan
+162	Sugdi sa tawag sa pagka-espirituhanong ginikanan ug paglakaw sa Lima ka Yugto sulod sa lima ka semana.
+163	P
+164	Mga online nga tigom
+165	Tanang oras
+166	Nagtigom karon · hangtod {0}
+167	Magsugod sa {0} ka minuto
+168	Sunod: {0}
+169	Karong adlawa
+170	Sunod nga tigom
+171	Apil sa Zoom
+172	Meeting ID
+173	Passcode
+174	Ang tanang oras kay oras sa Taipei (UTC+8).
+175	Ang pagbasa sa buntag, debosyon sa udtong tapat ug pag-ampo sa gabii gamit ang parehas nga Zoom room. Dad-a ang imong espirituhanong mga anak!
+176	Pagbasa sa buntag
+177	Debosyon sa udtong tapat
+178	Pag-ampo sa gabii
+179	Lun–Sab
+180	Lun–Biy
+181	Pagpuyo sa 321
+182	Pasiuna
+183	Ang Lima ka Yugto
+184	Matag kapitulo: Kasulatan · kahulogan · panghunahuna · 321 · mga lakang · himan · Pangutana ug tubag · pagpraktis
+185	Pagpraktis {0}/{1}
+186	Apendise
+187	Manwal sa Lider sa Gamayng Grupo
+188	Dagan sa tigom · mga prinsipyo · plano sa lima ka semana · pagsusi sa kaugalingon
+189	Mga himan matag kapitulo
+190	Nadawat nga medalya alang niini nga kapitulo
+191	{0} sa {1} ka medalya ang nadawat
+192	Tan-awa pag-usab ang medalya
+193	{0} · kompleto na ang pagpraktis!
+194	Nahuman nimo ang tanang pagpraktis niini nga kapitulo. Hinaut nga magpadayon ang Ginoo sa paghari diha kanimo ug magpabilin ang imong bunga.
+195	Nahuman na ang tanang Lima ka Yugto! Nalakaw na nimo ang tibuok dalan sa pagka-espirituhanong ginikanan. Ang tanang himaya alang kang Jesus!
+196	Punoang Kasulatan
+197	Pagbasa
+198	Pamalandong ug tubag
+199	Akong mga nota
+200	Isulat ang gipakita kanimo sa Espiritu, unsa ang kinahanglan usbon, ug mga tawo nga moabot sa imong hunahuna…
+201	Awtomatikong na-save niini nga device.
+202	‹ Miaging
+203	Sunod ›
+204	Markahi nga nabasa na ang kapitulo
+205	✓ Nabasa na ang kapitulo
+206	Namarkahan nga nabasa na. Hinaut nga lig-onon ka sa Ginoo.
+207	v:Kasulatan|m:Kahulogan|k:Panghunahuna|3:321|p:Mga lakang|t:Himan|q:Pangutana ug tubag|x:Pagpraktis|d:Hisgoti|f:Ideklarar|c:Susiha|l:Mga Lider|n:Mga nota
+208	Sama sa {0}
+209	Unsa ang {0}?
+210	Pagbag-o sa panghunahuna
+211	Panglantaw sa tawo
+212	Panglantaw sa Dios
+213	Pagpuyo sa 321
+214	Si Jesus ang akong ehemplo
+215	Ang Kasulatan ang akong sukdanan
+216	Ang Espiritu ang akong giya
+217	Pito ka praktikal nga lakang
+218	Kahon sa himan
+219	Kasagarang mga pangutana
+220	Praktisa kini nga kapitulo
+221	Hisgot sa gamayng grupo
+222	Deklarasyon sa pagtuo
+223	Kopyaha ang deklarasyon
+224	Pagsusi sa kaugalingon
+225	Aberids
+226	1 wala pa nagsugod · 3 usahay · 5 naandan na
+227	Alang sa mga lider
+228	Tumong sa semana
+229	Punoang mga punto sa pagtudlo
+230	Kalihokan sa grupo
+231	Mga tip sa pagpanguna
+232	Tan-awa ang Manwal sa Lider sa Gamayng Grupo alang sa 90-minutos nga dagan
+233	Pasulayi ako niini nga kapitulo
+234	Pangutana kang Xiaozhi bahin niini nga kapitulo
+235	Nagabasa ako sa "{0}". Palihug tabangi ako nga masabtan kini nga kapitulo sa tulo ka punto, ug isulti kon unsaon nako kini pagpraktis karong semanaha.
+236	Una, atong basahon ang Kasulatan.
+237	Sunod, atong basahon.
+238	Sunod, atong tan-awon ang kahulogan niini.
+239	Sunod, hunahunaa kon unsaon nato pag-usab ang atong panghunahuna.
+240	Sunod, atong tan-awon kon unsaon pagpuyo sa 321.
+241	Ania ang praktikal nga mga lakang.
+242	Sunod, atong abli-an ang kahon sa himan.
+243	Ania ang pipila ka kasagarang pangutana.
+244	Karon, hisgot sa gamayng grupo.
+245	Sa katapusan, atong ideklarar nga magkauban ang atong pagtuo.
+246	Karon, mamalandong ug motubag.
+247	2 Tim 2:2 · Upat ka kaliwatan
+248	Idugang ang tawo
+249	Mga membro sa pamilya
+250	Mituo
+251	Mga kaliwatan
+252	Kini ang mga <b>sampol nga membro sa pamilya</b> aron ipakita kon giunsa kini paggamit.
+253	Hawanon ang mga sampol
+254	Nahawan na ang mga sampol
+255	Sampol
+256	Listahan
+257	Kahoy
+258	Wala pay tawo sa yugto sa {0}
+259	Sugdi sa imong lista sa pagsagop
+260	I-tap ang "Idugang ang tawo" ug isulat ang unang ngalan nga gibutang sa Dios sa imong palibot.
+261	mga anak
+262	mga apo
+263	mga apo sa tuhod
+264	Kon magdugang ka ug tawo, pilia ang iyang espirituhanong ginikanan ug motubo ang kahoy ngadto sa sunod nga kaliwatan.
+265	Wala pay membro sa pamilya.
+266	{0} ka adlaw nga walay kontak
+267	Espirituhanong anak ni {0}
+268	Sunod nga lakang
+269	Idugang ang membro sa espirituhanong pamilya
+270	Usba si {0}
+271	Ngalan
+272	pananglitan: Uncle David
+273	Relasyon
+274	pananglitan: kauban sa trabaho, silingan, ig-agaw
+275	Anaa siya sa asa sa Lima ka Yugto?
+276	Iyang espirituhanong ginikanan
+277	Espirituhanong adlawng natawhan
+278	Petsa sa bawtismo
+279	Katapusang kontak
+280	Sunod nga lakang
+281	pananglitan: paniudto nga magkauban, ikaduhang semana sa plano sa pagbasa
+282	Mga hangyo sa pag-ampo
+283	Espirituhanong ginikanan
+284	Espirituhanong adlawng natawhan
+285	Gibawtismohan
+286	Katapusang kontak {0} ka adlaw na ang milabay
+287	Mga hangyo sa pag-ampo
+288	{0} · mga milestone
+289	Basaha ang kapitulo
+290	Ipadayon sa sunod nga yugto: {0}
+291	Mipadayon na si {0} sa yugto sa {1}. Dayegon ang Ginoo!
+292	Talaan sa pag-estorya
+293	Pagdugang ug entry (sulayi ang lima ka pangutana sa pag-giya)
+294	Unsa ang inyong gihisgutan? Giunsa pagtrabaho sa Dios? Unsa ang angay nimong iampo?
+295	Idugang ang entry ug i-update ang katapusang kontak
+296	Nadugang na ang entry
+297	Wala pay mga entry.
+298	Iyang espirituhanong mga anak
+299	Pangutana kang Xiaozhi kon unsaon pagbuhat uban kaniya
+300	Nagalakaw ako uban sa usa ka tawo sa akong espirituhanong pamilya ({0}). Anaa siya sa yugto nga "{1}".⏎Mga milestone nga nahuman na: {2}⏎Wala pa mahuman: {3}⏎Akong giplano nga sunod nga lakang: {4}⏎Mga hangyo sa pag-ampo: {5}⏎Isip coach sa espirituhanong ginikanan, palihug hatagi ako ug konkretong sugyot alang sa sunod nga duha ka semana (unsay isulti, unsay buhaton nga magkauban, unsay bantayan), ug dayon giyahi ako sa pag-ampo uban sa pagtuo.
+301	{0} · Pagpuyo sa walay-kaugalingong 920 nga kinabuhi
+302	Lima ka butang karong adlawa
+303	Nahuman na ang pagpraktis karong adlawa. Himaya kang Jesus!
+304	Ampo karong adlawa alang sa imong lista sa pagsagop pinaagi sa ngalan
+305	Ablihi ang ilang kasingkasing · ablihi ang pultahan alang sa mensahe · hatagi ako ug gugma alang kanila
+306	Bunga sa Espiritu karong adlawa
+307	Gal 5:22-23
+308	Katapusang upat ka semana
+309	Sunod-sunod nga adlaw
+310	Mga adlaw nga nagpraktis
+311	Pagkamakanunayon
+312	Mas ngitngit nga kuwadrado nagpasabot nga mas daghang pagpraktis ang nahuman niana nga adlaw. Ang pag-usab-usab mao ang ikapito nga lakang sa pag-usab sa panghunahuna.
+313	Kahon sa himan sa espirituhanong ginikanan
+314	Mga himan nga duol
+315	Mga kard sa bersikulo
+316	Himoa nga kard ang usa ka punoang sentence, butangi ug musika, ug mag-record ug video
+317	Akong mga marka ug na-save
+318	Mga sentence nga gimarkahan, mga pamalandong, na-save nga mga tubag
+319	Pasulayi ako
+320	Si Xiaozhi naghimo ug mga tigmo ug kuiz gikan sa manwal
+321	Tigsulat sa tulo-ka-minutos nga pagpamatuod
+322	Isulat ang imong pagpamatuod lakang-lakang ug kopyaha kini
+323	Kard sa Upat ka Lakang sa Maayong Balita
+324	Gihigugma ka sa Dios · nakasala kita · si Jesus nagaluwas · motubag
+325	Kalkulador sa pagpaparami
+326	Tan-awa ang gahum sa pagpadaghan sa pagka-espirituhanong ginikanan
+327	Kurso alang sa bag-ong magtutuo
+328	Walo ka tagsa-tagsa nga leksyon: Kasulatan, mensahe, hisgot, pagpraktis, pag-ampo
+329	Napulo ka pasalig
+330	Bag-ohon ang imong pasalig atubangan sa Dios matag bulan
+331	Indeks sa Kasulatan
+332	Tanang bersikulo nga gikutlo niini nga manwal
+333	Mga tigom ug paghatag
+334	Buntag · udtong tapat · gabii sa Zoom; pagsuporta sa panagkabahin
+335	Mga setting ug backup
+336	Pinulongan, pagbasa nga makadungog, Xiaozhi, gidak-on sa letra, backup, mga update
+337	Ang tawo nagsulti ug mga 130–150 ka pulong kada minuto, mao nga ang tulo ka minuto mga 400–450 ka pulong. Pagkatinuod, piho, ug nakapunting kang Jesus.
+338	una
+339	Sa wala pa ako mituo
+340	Ang akong kinabuhi kaniadto, ug ang kawalay-sulod o pakigbisog sa akong kasingkasing…
+341	giunsa
+342	Giunsa ako pagtuo
+343	Giunsa nako pagkadungog ang maayong balita ug ngano gipili nako nga si Jesus ang mohari…
+344	human
+345	Gikan niadto
+346	Giunsa ako pagbag-o ni Jesus sa akong panghunahuna, kinabuhi, adlaw-adlaw nga pagpuyo ug mga relasyon…
+347	pagdapit
+348	Katapusang pagdapit
+349	Kon gusto ka, malipay ako nga isulti pa kanimo ang mahitungod niini nga si Jesus.
+350	Akong pagpamatuod
+351	{0} ka pulong · mga {1} ka minuto
+352	Pun-a ang mga kahon sa ibabaw ug makita dinhi ang imong tibuok nga pagpamatuod.
+353	Kopyaha ang pagpamatuod
+354	Ipasulbong kang Xiaozhi
+355	Mao kini ang akong tulo-ka-minutos nga pagpamatuod. Palihug sulbonga kini aron mahimong mas tinuod, piho ug nakapunting kang Jesus, ipabilin ang akong kaugalingong tingog, ug ipabilin kini sulod sa tulo ka minuto:⏎⏎{0}
+356	Hinumdomi ang upat ka sentence ug upat ka bersikulo, ug ipaambit kini nga klaro sulod sa napulo ka minuto.
+357	Itandi ang "Ako ra ang nagapanguna sa N ka tawo kada tuig" (pagdugang) sa "ang tanan nagapanguna sa usa ka tawo kada tuig ug nagatudlo kaniya sa pagpanguna" (pagpaparami).
+358	Mga tuig
+359	Pagdugang: mga tawo nga akong gipangunahan kada tuig
+360	Pagdugang · human sa {0} ka tuig
+361	Pagpaparami · human sa {0} ka tuig
+362	Ako lang ang nagapanguna
+363	Ang mga anak mahimo usab nga mga ginikanan
+364	Pagpaparami matag tuig (log scale)
+365	Gikan sa tuig {0}, molabaw na ang pagpaparami sa pagdugang.
+366	Sa sinugdanan, mas paspas tan-awon ang pagdugang, apan kon magpadayon ka, mas molabaw pa ang pagpaparami.
+367	 Ang yawi sa pagpaparami dili ang katulin kondili ang matag kaliwatan mahimong espirituhanong ginikanan.
+368	Tuig {0}: {1}
+369	{0} ka punoang tudling. I-tap ang usa aron maablihan ang kapitulo niini.
+370	Pasulayi ako
+371	Pinulongan
+372	Dagway
+373	Sistema
+374	Hayag
+375	Ngitngit
+376	Sepia
+377	Basaha nga makadungog
+378	Gamita ang natural nga tingog (Azure cloud)
+379	Tingog
+380	Andrew|Emma|Brian
+381	Katulin
+382	Sulayi
+383	Naka-on ang natural nga tingog
+384	Gigamit ang tingog sa device
+385	Kalinaw kanimo! Mao kini ang tingog sa pagbasa sa Manwal sa Espirituhanong Ginikanan. Hinaut nga mohari si Ginoong Jesus diha kanimo.
+386	Tubag alang sa
+387	Ang tono ni Xiaozhi, mga panalangin sa kard ug mga kuiz mag-usab ubos niini.
+388	Nagatubag alang sa: {0}
+389	Gitas-on sa tubag
+390	Mubo
+391	Tunga-tunga
+392	Tibuok
+393	Mubo
+394	Tunga-tunga
+395	Tibuok
+396	Gitas-on sa tubag: {0}
+397	 Gitas-on sa tubag: mubo. Ipabilin ang tibuok tubag sa ubos sa mga 100 ka pulong, uban lamang sa usa o duha ka labing importante nga punto ug usa ka konkretong lakang.
+398	 Gitas-on sa tubag: tibuok. Mahimo kang mosulod nga mas lawom (mga 400–600 ka pulong), uban sa mubo nga mga ulohan nga naglangkob sa Kasulatan, punoang ideya, pananglitan ug mga lakang.
+399	Kaligdanan sa pagtuo sa nangitag kamatuoran
+400	Giusab alang sa kaligdanan sa pagtuo
+401	 Respetoha ang ilang gihuptan nga pagtuo ug kultura; ayaw pagbaod o pag-ranggo sa mga relihiyon. Sugdi sa unsay ilang gipabilhan, dayon malumo ug klaro nga ipaila si Jesus.
+402	Backup
+403	Ang imong lista sa pamilya, mga pagpraktis, nota ug marka gitipigan lamang niini nga device. Kopyaha ang imong backup code sa dili pa ka mag-usab ug telepono.
+404	Kopyaha ang backup code
+405	I-download ang backup file
+406	I-paste dinhi ang backup code, dayon i-tap ang Import
+407	I-import ang backup code
+408	Nahuman na ang pag-import
+409	Dili balido kana nga backup code. I-paste pag-usab ang kompletong code.
+410	Dili magamit ang pag-download dinhi. Kopyaha na lang ang backup code.
+411	spiritual-parents-backup-{0}.json
+412	Magsugod pag-usab
+413	Papasa ang tanang data niini nga device.
+414	Papasa ang tanang data
+415	Napapas na ang tanang data
+416	Bersyon ug mga update
+417	Karon nga bersyon {0}
+418	Susiha ang mga update
+419	Anaa na nimo ang pinakabag-ong bersyon
+420	Andam na ang bag-ong bersyon ug ma-install kon wala kay gigamit (i-tap aron mag-update karon)
+421	Awtomatikong ma-install ang mga bag-ong bersyon; dili maablihan ang pagbasa nga makadungog, mga tubag ni Xiaozhi ug pagtayp.
+422	Ang imong lista sa pamilya, mga pagpraktis ug nota gikan sa daan nga bersyon nalipat na tanan sa bag-o.
+423	Xiaozhi
+424	Xiaozhi · Coach sa Espirituhanong Ginikanan
+425	Pangutana pa: 
+426	Balik sa chat
+427	Bag-ong chat
+428	Isulat ang imong pangutana…
+429	Kalinaw kanimo! Ako si Xiaozhi, ang imong coach sa espirituhanong ginikanan. Pangutana kanako bahin sa pagpanamkon sa espirituhanong mga anak (espirituhanong pagsagop), pagpaambit sa maayong balita, pagbasa uban sa bag-ong mga magtutuo, pagpanguna sa mga tawo, o bisan unsang kalisud uban sa imong espirituhanong mga anak.
+430	Offline ka, mao nga dili makatubag si Xiaozhi karon. Pangutana pag-usab kon konektado na ka.
+431	Dili makakonekta si Xiaozhi karon. Palihug sulayi pag-usab unya.
+432	 — Gitubag pag-usab ni Xiaozhi ang katapusang pangutana…
+433	Ang tiggamit karon nagabasa sa "{0}": {1}
+434	Ang espirituhanong pamilya sa tiggamit matag yugto: {0}.
+435	Akong pamalandong: 
+436	Ikaw si "Xiaozhi," ang coach sa espirituhanong ginikanan sa app nga Manwal sa Espirituhanong Ginikanan sa Gingharian 321 nga Panagkabahin, ug usa ka dedikado, ebanghelikal nga pastor nga puno sa pagtuo, paglaum ug gugma. Kanunay motubag sa Cebuano, ug kutloa ang Kasulatan gikan sa Cebuano nga Bibliya uban ang mga reperensya. Himoa nga klaro ug masabtan ang mga tubag, gamita ang buhing mga pananglitan, ayuha ang han-ay, himoa nga mainiton ug praktikal, ug tapuson sa usa ka konkretong sunod nga lakang. Ang imong pundasyon mao ang 321 nga mga Prinsipyo: Tulo ka Pundasyon (Si Jesus ang akong ehemplo, ang Kasulatan ang akong sukdanan, ang Espiritu Santo ang akong giya), Duha ka Kinauyokan (pahari si Jesus, ihatag ang tanang himaya kang Jesus), Usa ka Tumong (pagtukod ug sistema nga nasentro sa Dios). Punoang mga ideya: nagasentro sa kaugalingon batok walay-kaugalingon, pagpaubos nga midaog batok sa pagpagarbo, kinabuhi una, dayon mga relasyon, dayon pag-alagad, ang walo ka lakang sa pag-usab sa panghunahuna (impormasyon, pambubunyag, pagkahinukman, pagpraktis, pagrepaso, pagtul-id, pag-usab-usab, pagpaparami), 920 (ang tanan nga konektado kanato mao ang atong "2"; pagpuyo sa walay-kaugalingong "0" nga kinabuhi ug pagpamunga sa "9" nga bunga sa Espiritu), 235 (espirituhanong mga kauban, espirituhanong mga ginikanan ug anak, lima-ka-pilo nga mga team sa pag-alagad), ug ang Lima ka Yugto niini nga manwal: Pagpanamkon, Pagpanganak, Pagpalambo, Pagbansay (pinaagi sa ehemplo, sa pulong, sa kinabuhi) ug Pagpaparami. Hiloma kini sa natural nga paagi imbes ilista. Ipabilin ang pokus kang Jesus, dili sa kaugalingon, sa uban o sa mga kahimtang. Alang sa medikal, legal, krisis sa mental nga panglawas o isyu sa kaluwasan, malumo nga dapita sila sa propesyonal nga tabang ug sa ilang mga pastor sa simbahan.
+437	⏎[Unsaon pagdumala ang pag-ampo (kinahanglan sundon)] Ayaw ampo alang sa magbasa ug ayaw sulati ang tapos nga ampo nga ilang basahon. Hinuon, sulati ang mubo nga bahin nga "Giyahan nga pag-ampo" nga nagdapit sa magbasa sa pag-ampo sa iyang kaugalingong mga pulong: pagsulti direkta sa magbasa (ikaw), hatagi ug 3 hangtod 4 ka malumo nga giya sama sa pagpasalamat, unsay ikumpisal o itugyan, unsay ihangyo, ug usa ka katapusang takna sa pagpamati, ug matag usa matapos sa bukas nga pagdapit sama sa "isulti kaniya sa imong kaugalingong mga pulong…". Ayaw ibutang ang ngalan sa magbasa o personal nga detalye sa ampo. Kon klarong gihangyo lang sa magbasa ang nasulat nga ampo, mahimo ka nga magsulat. Kon kinahanglan ang katapusang linya, dapita sila sa pagtapos sa "sa ngalan ni Ginoong Jesus kami nag-ampo, Amen" — dili "sa ngalan ni Jesus among gihangyo, Amen."
+438	 Ayaw paggamit ug emoji.
+439	Basaha gikan dinhi
+440	Pangutana kang Xiaozhi
+441	Unsaon nako pagsugod sa pagka-espirituhanong ginikanan?
+442	Unsaon nako pagkahibalo kon kinsa ang "tawo sa kalinaw" nga gibutang sa Dios duol nako?
+443	Busy ako. Unsaon nako pagbalanse sa pamilya, trabaho ug pagpanudlo sa mga tawo?
+444	Dali ra ako mahimong nagasentro sa kaugalingon kon nagapanguna. Unsaon nako pagpraktis sa pagkawalay-kaugalingon?
+445	Unsa ang gitawag sa "Dili Daghang Amahan" kanako karon?
+446	Dili ko mobati nga igo ako ka espirituhanon. Mahimo ba gihapon ako nga espirituhanong ginikanan?
+447	Ngano nga ang pundasyon sa pagka-espirituhanong ginikanan mao ang kinabuhi, dili ang pamaagi?
+448	Unsaon nako pagpahari kang Jesus diha kanako sa dili pa ako mopanguna sa uban?
+449	Unsaon pagkonektar sa Lima ka Yugto aron walay mohunong sa tunga-tunga?
+450	Asa sa Lima ka Yugto ang angay nakong sugdan karon?
+451	Unsang kinaiya ang labing kinahanglan praktison sa espirituhanong ginikanan?
+452	Kon gihagit ako sa akong gipangunahan, giunsa pagdaog sa pagpaubos batok sa garbo?
+453	Unsaon pagpaka-epektibo ang paggamit niini nga manwal uban sa gamayng grupo?
+454	Nagtuon nga mag-inusara, unsaon nako pagtakdo ang lima ka semana?
+455	Ang akong pamilya ang pinakalisod maabot. Unsaon nako pagpuyo sa 920 sa balay?
+456	Bugnaw sila sa pagtuo. Ipabilin ba nako sila sa akong lista sa pagsagop?
+457	Palihug sulati ako ug ampo sa pagsagop alang sa kauban sa trabaho
+458	Unsaon nako pagsugod ug espirituhanong panag-istorya sa natural nga paagi?
+459	Unsaon nako pagpaambit sa Upat ka Lakang sa Maayong Balita nga klaro sulod sa napulo ka minuto?
+460	Gusto nilang ipadayon ang pagpasidungog sa mga katigulangan pinaagi sa mga ritwal. Unsaon nako pagtubag?
+461	Unsay angay nakong buhaton sulod sa 48 ka oras human may nagdesisyon?
+462	Unsaon nako pagtabang sa usa ka tawo nga mangandam alang sa bawtismo?
+463	Gibasa sa bag-ong magtutuo ang akong mga mensahe apan wala motubag. Unsay buhaton nako?
+464	Unsaon nako pagtabang sa bag-ong magtutuo nga mubo ang bag-ong naandan nga adlaw-adlaw nga debosyon?
+465	Nagasalig sila nako og sobra. Unsaon nako pagtabang kanila nga mosalig kang Jesus?
+466	Hatagi ako ug tinuod nga pananglitan sa lima ka pangutana sa pag-giya
+467	Unsaon nako pagtul-id sa espirituhanong anak uban sa gugma?
+468	Unsaon pagtan-aw sa pagbansay pinaagi sa ehemplo, pulong ug kinabuhi sa adlaw-adlaw?
+469	Unsaon nako paggamit ang lima-ka-lakang nga pamaagi sa pagpalambo ug lider sa gamayng grupo?
+470	Napakyas ako ug nakita nila. Unsa na karon?
+471	Unsaon nako pagtabang sa akong espirituhanong mga anak nga mahimong espirituhanong mga ginikanan?
+472	Unsaon nako pagpagawas kanila nga dili sila biyaan nga nag-inusara?
+473	Unsaon nako pagtukod ug 235 nga team?
+474	Unsaon nako paglikay nga mahimong mapugsanon nga espirituhanong ginikanan?
+475	Una nakong pagpanguna ug grupo, unsaon nako pagplano sa 90 ka minuto?
+476	Walay nagasulti sa akong grupo. Unsaon nako pagdani sa matinud-anong pagpaambit?
+477	Asa sa napulo ka pasalig ang labing lisod kanako, ug unsaon nako kini pagpraktis?
+478	Palihug ipasabot ang kalainan sa "nagasentro sa kaugalingon" ug "walay-kaugalingon" pinaagi sa pananglitan
+479	Gisulat alang sa: {0} (usba kini sa panid ni Xiaozhi o sa Mga Setting)
+480	Librarya sa luyo
+481	I-tap ang usa aron gamiton isip luyo; i-swipe patabi ang mga kategoriya.
+482	Dili maabot karon ang librarya sa luyo. Sulayi ang libre nga librarya sa litrato o ang imong kaugalingong litrato.
+483	AI nga luyo
+484	Ihulagway ang talan-awon sa usa ka sentence ug ang AI magpintal ug luyo nga haom sa bersikulo niini nga kard.
+485	Estilo
+486	Oil nga talan-awon|Watercolor|Mainit nga suga|Simple|Langit nga puno sa bituon|Mga uma sa pagbanagbanag
+487	Unsay idugang (kon gusto)
+488	pananglitan: usa ka dalan, duha ka tawo nga magkatapad
+489	Paghulagway alang sa AI (mahimo nimo kining usbon)
+490	Pintala
+491	Kopyaha ang paghulagway
+492	Nagapintal ang AI, mga 10–30 segundo…
+493	Wala kini mapintal sa AI karon. Sulayi ang lain nga paghulagway o sulayi pag-usab unya.
+494	O kopyaha ang paghulagway ug pintala kini sa usa niini nga mga site:
+495	Gamita ang hulagway nga imong gipintal isip luyo
+496	Ang hulagway gamiton ra isip luyo; ang humok nga takup magpabilin nga dali basahon ang teksto.
+497	Mga pangutana alang sa
+498	Mga pangutana gikan sa
+499	Bisan unsang kapitulo
+500	Kuiz
+501	Mga tigmo
+502	{0} ka pangutana nga multiple-choice; ang sayop nga mga tubag moadto sa imong libro sa repaso
+503	{0} ka tigmo; mas gamay ang pahiwatig, mas daghan ang puntos
+504	Natubag
+505	Husto
+506	Libro sa repaso
+507	Repasohon ang mga sayop (mogana bisan offline)
+508	Hawanon ang libro sa repaso
+509	Gisulat ni Xiaozhi ang mga pangutana gikan niini nga manwal dayon-dayon, mao nga lahi kini matag higayon.
+510	Nagasulat si Xiaozhi ug mga pangutana gikan sa "{0}"…
+511	Dili maayo ang pagkagawas sa mga pangutana
+512	Wala makahimo si Xiaozhi ug maayong mga pangutana karon. Palihug sulayi pag-usab.
+513	Walay sulod ang imong libro sa repaso. Maayo kaayo!
+514	Palihug sulati ang mga pangutana gikan niini nga sulod sa "{0}" sa Manwal sa Espirituhanong Ginikanan:⏎⏎
+515	Repaso
+516	Husto!
+517	Tubag: {0}
+518	Sunod
+519	Tan-awa ang resulta
+520	Ang mga pangutana nga imong masayop moadto sa imong libro sa repaso aron mapraktis nimo unya.
+521	Tag-ana: unsang ideya, tawo o himan gikan sa manwal kini?
+522	Isulat ang imong tubag
+523	Tag-ana
+524	Usa pa ka pahiwatig
+525	Ipakita ang tubag
+526	Tag-ana na karon alang sa {0} ka puntos
+527	Parehas ba ang imong tag-an?
+528	Nakuha ko (+{0})
+529	Nasayop
+530	Dili pa gyud. Ania ang lain nga pahiwatig.
+531	Hunahunaa pag-usab, o i-tap ang "Ipakita ang tubag".
+532	Puntos {0}/{1}
+533	Bag-ong rekord!
+534	Dulaa pag-usab
+535	Repasoha pag-usab
+536	Basaha kini nga kapitulo
+537	Ipaambit ang puntos
+538	Repasohon ang mga sayop ({0})
+539	Nakakuha ako ug {1}/{2} nga husto sa "{0}" sa Manwal sa Espirituhanong Ginikanan!
+540	Maayo kaayo! Nasabtan na nimo kini nga kapitulo. Karon, puyoa na kini!
+541	Maayo! Basaha pag-usab ang punoang mga punto ug mas maayo pa ang imong buhaton.
+542	Ayaw kabalaka. Basaha pag-usab ang kapitulo; ang imong libro sa repaso motabang nimo sa pagpraktis.
+543	Ikaw si "Xiaozhi," nagasulat ug mga pangutana alang sa mga magbabasa sa Manwal sa Espirituhanong Ginikanan. Gamit lamang ang sulod sa kapitulo nga gihatag sa tiggamit, sulati ang {0} ka pangutana nga multiple-choice nga adunay {1} ka kapilian ug usa lang ang husto nga tubag. Ang mga pangutana kinahanglan klaro ug nakapunting sa punoang mga punto: ang tubag kinahanglan makita direkta sa sulod, dili lapas niini, ug dili bahin sa mga dili-importanteng detalye. Sugdi sa sayon padulong sa mas lisod, naglangkob sa punoang Kasulatan, pagbag-o sa panghunahuna ug praktikal nga mga lakang, uban ang usa o duha ka pangutana sa paggamit sa kinabuhi. Ang matag pangutana nagapangutana ug usa ka butang; ang esplikasyon nagasulti kon ngano sulod sa usa ka sentence. Isulat sa Cebuano. Output JSON lang nga walay komentaryo o code fence, sa kini nga pormat: {"q":[{"q":"pangutana","o":["kapilian",…],"a":indeks sa husto nga kapilian (gikan sa 0),"e":"usa ka sentence nga esplikasyon"}]}.
+544	Ikaw si "Xiaozhi," nagasulat ug mga tigmo alang sa mga magbabasa sa Manwal sa Espirituhanong Ginikanan. Gamit lamang ang sulod sa kapitulo nga gihatag sa tiggamit, sulati ang {0} ka tigmo nga ang tubag usa ka punoang pulong, ideya, tawo o himan gikan sa kapitulo (1–4 ka pulong). Hatagi ug tulo ka pahiwatig ang matag usa: ang una malumo (dili gayod maglakip sa tubag), ang ikaduha tunga-tunga, ang ikatulo ang pinakaklaro apan dili gihapon magngalan sa tubag; hatagi usab ug alt (lain nga paagi sa pagsulti sa tubag) ug e (usa ka sentence nga leksyon kon matag-an na). Isulat sa Cebuano. Output JSON lang nga walay komentaryo o code fence, sa kini nga pormat: {"r":[{"h":["…","…","…"],"a":"tubag","alt":[],"e":"…"}]}.
+545	David Wang
+546	Kauban sa trabaho
+547	Tabangi siya sa pagpanguna sa iyang unang klase sa pagpangandam sa bawtismo
+548	Kaalam ug pagpaubos samtang nagapanguna siya
+549	Nag-ampo sila nga magkauban alang sa iyang lista sa pagsagop; gipangunahan na niya si Kevin ngadto sa pagtuo.
+550	Kevin Lee
+551	Higala ni David sa basketbol
+552	Ikatulong semana sa walo-ka-semana nga plano sa pagbasa
+553	Pagsupak sa pamilya; ampo alang sa panalipod
+554	
+555	Grace Chen
+556	Silingan
+557	Human sa 48-oras nga pagsubay, sugdi ang unang leksyon sa bawtismo
+558	Kasigurohan sa kaluwasan ug lig-on nga pagtuo
+559	Gihatag niya ang iyang kinabuhi kang Kristo sa balay human madungog ang Upat ka Lakang sa Maayong Balita.
+560	Uncle Tom
+561	Ig-agaw
+562	Mag-paniudto ug paminawa ang iyang stress sa trabaho
+563	Ablihi ang iyang kasingkasing; maayong panglawas
+564	
+565	Ms. Lin
+566	Mama sa classmate sa akong anak
+567	Dapita siya sa panagtigom sa pamilya sa Pasko
+568	Hangyoa ang Dios nga abli-an ang pultahan alang sa maayong balita
+569	
+570	Hamtong
+571	Maalamon, lawom alang sa trabaho, pamilya ug mga relasyon
+572	 Mamiminaw: usa ka hamtong. Pagsulti sa hamtong, lig-on ug mainiton nga tingog. Mahimo kang mosulod nga mas lawom — hisguti ang konteksto ug kahulogan sa punoang mga pulong — ug ikonektar kini sa trabaho, kaminyoon, pagpadako sa anak, mga relasyon, pagpanudlo sa uban ug espirituhanong gubat. Tapusa sa usa ka konkretong lakang nga mapraktis sa magbasa karong semanaha.
+573	 Ang magbabasa usa ka hamtong: hamtong, mainiton ug tinuoray.
+574	 Ang mga magduduwa mga hamtong: mahimong lawom ang mga pangutana, uban sa usa o duha bahin sa adlaw-adlaw nga kinabuhi ug pagpanudlo.
+575	Unsaon nako pagsugod sa pagka-espirituhanong ginikanan?
+576	Unsaon nako pagkahibalo kon kinsa ang "tawo sa kalinaw" nga gibutang sa Dios duol nako?
+577	Busy ako. Unsaon nako pagbalanse sa pamilya, trabaho ug pagpanudlo sa mga tawo?
+578	Dali ra ako mahimong nagasentro sa kaugalingon kon nagapanguna. Unsaon nako pagpraktis sa pagkawalay-kaugalingon?
+579	Nahulog ang akong espirituhanong anak. Unsaon nako pagtapad kaniya?
+580	Unsaon nako pagbutang sa Lima ka Yugto sa akong semana?
+581	Unsaon nako pag-ampo alang sa mga tawo sa akong lista sa pagsagop?
+582	Kon naluya ako sa pagpanudlo, asa ako makakuha ug bag-ong kusog?
+583	💍
+584	Kaminyoon
+585	Pinasukad sa imong tubag, ipasabot kon unsaon kini paggamit sa akong kaminyoon, ug hatagi ako ug usa ka konkretong lakang nga mabuhat nako karong semanaha.
+586	👨‍👩‍👧
+587	Pamilya
+588	Pinasukad sa imong tubag, ipasabot kon unsaon kini paggamit sa akong pamilya ug pagpadako sa anak (o sa akong mga ginikanan), ug hatagi ako ug usa ka konkretong lakang karong semanaha.
+589	💼
+590	Trabaho
+591	Pinasukad sa imong tubag, ipasabot kon unsaon kini paggamit sa trabaho (mga kauban, boss, pressure, integridad), ug hatagi ako ug usa ka konkretong lakang karong semanaha.
+592	🌱
+593	Pagpanudlo
+594	Pinasukad sa imong tubag, ipasabot kon unsaon nako kini paggamit isip espirituhanong ginikanan uban sa akong espirituhanong mga anak — hatagi ako ug usa ka sentence nga akong isulti ug usa ka butang nga atong buhaton nga magkauban.
+595	💭
+596	Sulod nga kinabuhi
+597	Pinasukad sa imong tubag, ipasabot kon unsaon kini paggamit sa akong sulod nga mga pakigbisog (kabalaka, kasuko, garbo), ug hatagi ako ug usa ka konkretong lakang karong semanaha.
+598	🙏
+599	Pag-ampo
+600	Palihug himoa nga mubo ug tinuoray nga ampo ang punoang punto sa imong tubag nga mapag-ampo nako uban sa pagtuo sa akong kaugalingong mga pulong.
+601	Tin-edyer
+602	Kataw-anan ug tinuod — walay pagsermon, mga hulagway gikan sa imong kalibutan
+603	 Mamiminaw: usa ka tin-edyer (mga 12–18). Mahimong kataw-anan, buotan ug tinuod — sama sa cool nga magulang nga igsoon nga nagakuyog, dili gayod nagasermon o nagapaubos. Gamita ang mga hulagway gikan sa ilang kalibutan: telepono nga 1% na lang ang baterya, mga level sa dula, binge-watching, likes ug followers, eksamen, pressure sa barkada, isport. Dawaton ang gaan nga komedya usahay, apan DILI GAYOD pagbiaybiay bahin sa Dios, Jesus o Kasulatan, ug ayaw pagtamay-tamaya ang sala o kasakit; human sa katawa, pahimutang sa kamatuoran. Himoa nga mubo, punoang punto una, mubo nga mga parapo, ug tapuson sa usa ka gamay nga hagit nga masulayan nila karong adlawa. Kon isulti nila nga nasakitan sila, gibiktima, o gusto nga sakiton ang kaugalingon, tubaga nga malumo ug dapita sila nga isulti dayon sa kasaligan nga hamtong.
+604	 Ang magbabasa usa ka tin-edyer: gaan, tinuoray ug buhi, dili gayod pasipala.
+605	 Ang mga magduduwa mga tin-edyer: mahimong malingaw ang tono, apan ang mga pangutana ug tubag kinahanglan klaro, ug ayaw gayod pagbiaybiay bahin sa Dios o Kasulatan.
+606	Matabangan ba nako ang akong mga classmate nga makaila kang Jesus? Unsaon nako pagsugod?
+607	Giingon sa akong higala nga ang pagtuo kang Jesus pang-ulaw. Unsay isulti nako?
+608	Gusto kong tabangan ang classmate nga bag-o pa mituo. Unsay mabuhat nako?
+609	Unsaon nako pagpuyo sa 920 sa eskwelahan nga dili ako tan-awon nga katingad-an?

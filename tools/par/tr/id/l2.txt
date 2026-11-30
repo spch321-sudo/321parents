@@ -1,0 +1,366 @@
+610	Membagikan iman lalu ditolak itu rasanya canggung sekali. Bagaimana menyikapinya?
+611	Bisakah kamu menjelaskan Lima Tahap dengan permainan video?
+612	Saya sendiri sering gagal. Apakah saya tetap bisa menolong orang lain?
+613	Bagaimana membagikan iman di media sosial tanpa membuat orang merasa terganggu?
+614	🏫
+615	Sekolah
+616	Berdasarkan yang baru kamu katakan, bantu saya memikirkan cara menerapkannya di sekolah — berikan satu langkah kecil yang bisa saya coba hari ini.
+617	🤝
+618	Teman
+619	Berdasarkan yang baru kamu katakan, bantu saya menerapkannya bersama teman-teman dan menolong mereka mengenal Yesus — satu langkah kecil yang bisa saya coba hari ini.
+620	🏠
+621	Keluarga
+622	Berdasarkan yang baru kamu katakan, bantu saya menerapkannya bersama orang tua dan keluarga — satu langkah kecil yang bisa saya coba hari ini.
+623	📱
+624	Ponsel & online
+625	Berdasarkan yang baru kamu katakan, bantu saya menerapkannya di ponsel, di dunia online, dan di media sosial — satu langkah kecil yang bisa saya coba hari ini.
+626	💭
+627	Stres
+628	Berdasarkan yang baru kamu katakan, bantu saya menerapkannya saat menghadapi stres dan emosi — satu langkah kecil yang bisa saya coba hari ini.
+629	🎯
+630	Tantangan
+631	Berikan saya satu tantangan kecil, jelas, dan sedikit seru yang berkaitan dengan ini dan bisa saya selesaikan hari ini.
+632	Anak
+633	Sangat sederhana, seperti cerita
+634	 Pembaca: anak kecil (sekitar 5–11 tahun). Gunakan kata-kata yang SANGAT sederhana, seperti bercerita kepada anak kecil. Kalimat pendek, satu gagasan setiap kalimat. Pakai gambaran sehari-hari yang konkret (sebutir biji, boneka beruang, bergandengan tangan, petak umpet, kue ulang tahun). Hindari istilah teologi; jika perlu, jelaskan dalam satu kalimat sederhana. Bersikaplah hangat dan ceria — boleh bertanya "Tahukah kamu?" dan menambahkan beberapa emoji lucu. Batasi seluruh jawaban sekitar 5–7 kalimat pendek. JANGAN memakai tabel. Kutip hanya satu ayat yang pendek. Akhiri dengan doa kecil atau satu pertanyaan sederhana yang bisa dijawab anak itu. Jika anak berkata ada yang menyakitinya atau ia sangat sedih, jawablah dengan lembut dan suruh ia segera bercerita kepada orang dewasa yang dipercayainya.
+635	 Pembacanya anak-anak: kata-kata sangat sederhana, hangat, kalimat pendek.
+636	 Pemainnya anak-anak usia 5–11 tahun: pertanyaan sangat sederhana, kalimat pendek, pilihan jawaban mudah dimengerti.
+637	Bolehkah saya menolong sahabat saya mengenal Yesus?
+638	Apakah Yesus mengasihi saya? Bagaimana saya tahu?
+639	Apa arti "rendah hati"?
+640	Bagaimana cara berbicara dengan Yesus?
+641	Saya melakukan kesalahan. Apakah Yesus masih mengasihi saya?
+642	Bagaimana saya bisa menolong anak baru di gereja?
+643	Siapakah Roh Kudus?
+644	Bagaimana saya bisa menjadi teman yang baik seperti Yesus?
+645	🏠
+646	Di rumah
+647	Tentang yang baru kamu katakan — apa yang bisa saya lakukan di rumah? Tolong jelaskan dengan kata-kata sederhana.
+648	🏫
+649	Di sekolah
+650	Tentang yang baru kamu katakan — apa yang bisa saya lakukan di sekolah? Tolong jelaskan dengan kata-kata sederhana.
+651	🤝
+652	Bersama teman
+653	Tentang yang baru kamu katakan — apa yang bisa saya lakukan bersama teman-teman? Tolong jelaskan dengan kata-kata sederhana.
+654	🙏
+655	Doa kecil
+656	Tolong ajarkan saya doa kecil yang sangat singkat untuk saya ucapkan kepada Yesus.
+657	📖
+658	Cerita
+659	Bisakah kamu menceritakan satu cerita kecil lagi tentang hal ini?
+660	Pencari
+661	Kata-kata sederhana bagi yang sedang mencari iman — tanpa tekanan, bantuan yang praktis
+662	 Pembaca: seseorang yang belum percaya dan sedang mencari tahu tentang Yesus. Berdirilah di tempat mereka berdiri: mulailah dari keadaan dan pertanyaan mereka, lalu bawalah Alkitab masuk. Gunakan kata-kata sehari-hari; hindari istilah internal seperti "tidak mementingkan diri", "biarlah Yesus menjadi Raja", "pemenang", "rohani", "Lima Tahap", atau "daftar anak angkat", dan hindari bahasa gerejawi atau teologis (jelaskan kata yang diperlukan dengan bahasa sederhana saat itu juga). Jujur dan hormat; jangan berkhotbah, menekan, atau meminta mereka percaya sekarang juga. Sampaikan kebenaran Alkitab dengan jelas (siapa Allah dan apa yang telah Yesus lakukan bagi kita). Selalu berikan satu atau dua langkah kecil yang bisa mereka coba sendiri minggu ini. Tampilkan doa hanya sebagai undangan: "Jika kamu bersedia, kamu bisa berkata kepada Allah…". Jangan pernah berkata "seperti kita semua orang Kristen tahu".
+663	 Pembacanya belum percaya: kata-kata sehari-hari, hangat, tanpa khotbah atau istilah gereja.
+664	 Pemainnya para pencari: pertanyaan memakai kata-kata sehari-hari, tanpa istilah gereja, berfokus pada kasih Allah dan siapa Yesus itu.
+665	Apakah Allah itu ada? Apa alasan untuk percaya?
+666	Saya bukan orang Kristen. Apa arti buku pegangan ini bagi saya?
+667	Mengapa Alkitab berkata bahwa semua orang membutuhkan Yesus?
+668	Saya sedang sangat tertekan. Pertolongan praktis apa yang diberikan Alkitab?
+669	Apa yang dimaksud orang Kristen dengan "dosa"? Apakah itu berlaku bagi saya?
+670	Apa arti "anugerah" dalam kata-kata sederhana?
+671	Apakah mengikut Yesus berarti meninggalkan keluarga dan budaya saya?
+672	Jika saya ingin tahu lebih banyak, dari mana saya bisa mulai?
+673	🤝
+674	Hubungan
+675	Jika yang baru kamu katakan diterapkan dalam hubungan (keluarga, teman, rekan kerja), pertolongan praktis apa yang bisa didapat oleh orang yang belum menjadi Kristen? Tolong berikan contoh sehari-hari.
+676	💍
+677	Pernikahan & keluarga
+678	Jika yang baru kamu katakan diterapkan dalam pernikahan dan keluarga, pertolongan praktis apa yang bisa didapat oleh orang yang belum menjadi Kristen? Tolong berikan contoh sehari-hari.
+679	😟
+680	Stres
+681	Jika yang baru kamu katakan diterapkan dalam stres dan kecemasan, pertolongan praktis apa yang bisa didapat oleh orang yang belum menjadi Kristen? Tolong berikan contoh sehari-hari.
+682	🌍
+683	Makna hidup
+684	Jika yang baru kamu katakan diterapkan dalam pencarian makna dan arah hidup, pertolongan praktis apa yang bisa didapat oleh orang yang belum menjadi Kristen? Tolong berikan contoh sehari-hari.
+685	❓
+686	Keraguan saya
+687	Saya masih punya keraguan. Tolong katakan dengan jujur: perbedaan praktis apa yang dibawa iman kepada Yesus dalam hidup seseorang? Dan bagaimana saya bisa membuktikannya sendiri?
+688	🌱
+689	Langkah berikutnya
+690	Jika saya ingin belajar lebih banyak, apa langkah saya berikutnya? Tolong berikan satu atau dua saran tanpa tekanan.
+691	Lansia
+692	Tidak terburu-buru, jelas, menghargai pengalaman hidup yang panjang
+693	 Pembaca: orang lanjut usia (sekitar 65 tahun ke atas). Gunakan suara yang hormat, ramah, dan tenang, dengan kalimat pendek dan jelas serta satu pokok per paragraf; hindari bahasa gaul. Hargai pengalaman dan hikmat hidup mereka, dan kaitkan dengan cucu, anak-anak yang sudah dewasa, sakit penyakit, pasangan, menengok kembali perjalanan hidup, dan pengharapan kekal. Ayat-ayat yang sudah dikenal sangat baik dipakai. Akhiri dengan satu tindakan sederhana yang sesuai dengan tenaga mereka (misalnya menelepon atau mendoakan seorang anggota keluarga).
+694	 Pembacanya lansia: hormat, ramah, kalimat pendek dan jelas.
+695	 Pemainnya lansia: pertanyaan pendek dan jelas, tanpa perincian yang rumit, ayat-ayat yang sudah dikenal.
+696	Apakah saya sudah terlalu tua untuk menjadi orang tua rohani?
+697	Bagaimana saya bisa mewariskan iman saya kepada cucu-cucu?
+698	Anak-anak saya belum percaya. Bagaimana saya harus mendoakan mereka?
+699	Kesehatan saya buruk. Bagaimana saya masih bisa melayani orang lain?
+700	Bagaimana kisah hidup saya bisa menjadi kesaksian?
+701	Pasangan saya sudah meninggal. Bagaimana saya menemukan kekuatan kembali?
+702	Bagaimana saya bisa menolong teman-teman sebaya mengenal Yesus?
+703	Saat menghadapi kematian, bagaimana saya bisa memiliki pengharapan?
+704	👨‍👩‍👧
+705	Anak-anak
+706	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya kepada anak-anak saya yang sudah dewasa? Berikan satu langkah sederhana.
+707	🧒
+708	Cucu
+709	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya kepada cucu-cucu saya? Berikan satu langkah sederhana.
+710	🤝
+711	Sahabat lama
+712	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya untuk memperhatikan teman-teman sebaya? Berikan satu langkah sederhana.
+713	🩺
+714	Sakit
+715	Berdasarkan jawabanmu, bagaimana saya bisa memiliki damai sejahtera dan pengharapan saat sakit?
+716	🌅
+717	Pengharapan
+718	Berdasarkan jawabanmu, bagaimana saya bisa menjalani setiap hari dengan pengharapan yang kekal?
+719	🙏
+720	Doa
+721	Tolong ubah inti jawabanmu menjadi doa singkat yang tulus, yang bisa saya naikkan dengan iman dalam kata-kata saya sendiri.
+722	Orang tua tunggal
+723	Mengerti beratnya memikul rumah tangga seorang diri; bantuan yang benar-benar bisa dilakukan
+724	 Pembaca: orang tua tunggal yang membesarkan anak seorang diri. Bersikaplah penuh pengertian, lembut, dan tidak menghakimi; pertama-tama hargai betapa beratnya memikul rumah tangga seorang diri, dan jangan pernah menyiratkan bahwa keadaan mereka adalah kegagalan atau kurang beriman. Kaitkan dengan keterbatasan waktu dan tenaga, tekanan keuangan, perasaan anak-anak, hubungan dengan mantan pasangan atau kerabat, dan kesepian. Buatlah saran yang kecil, praktis, dan benar-benar bisa dilakukan, dan ingatkan bahwa gereja dan keluarga rohani mereka dapat ikut memikul beban. Akhiri dengan satu langkah kecil untuk minggu ini yang tidak menambah beban mereka.
+725	 Pembacanya orang tua tunggal: penuh pengertian, lembut, tidak menghakimi, dan menguatkan.
+726	 Pemainnya orang tua tunggal: pertanyaan yang hangat dan tidak menghakimi, dengan penerapan untuk membesarkan anak seorang diri.
+727	Saya kelelahan membesarkan anak-anak seorang diri. Apakah saya tetap bisa menjadi orang tua rohani?
+728	Bagaimana saya bisa menolong anak-anak mengenal Yesus saat hidup begitu sibuk?
+729	Ketika anak saya bertanya tentang orang tuanya yang lain, apa yang harus saya katakan?
+730	Saya sering merasa sendirian. Apakah Allah sungguh melihat saya?
+731	Keuangan saya terbatas. Bagaimana saya tetap percaya kepada Allah?
+732	Bagaimana saya meminta tolong kepada keluarga gereja tanpa merasa malu?
+733	Bagaimana saya mengampuni orang yang telah menyakiti saya dan anak-anak saya?
+734	Bagaimana saya bisa menemukan orang tua rohani yang baik bagi anak-anak saya?
+735	🧒
+736	Anak-anak saya
+737	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya kepada anak-anak saya? Berikan satu langkah untuk minggu ini yang tidak menambah beban saya.
+738	⏰
+739	Waktu & tenaga
+740	Berdasarkan jawabanmu, bagaimana saya tetap bisa melakukannya saat waktu dan tenaga terbatas?
+741	💰
+742	Keuangan
+743	Berdasarkan jawabanmu, bagaimana saya bisa percaya kepada Allah di tengah tekanan keuangan dan menyusun satu rencana yang praktis?
+744	🤝
+745	Meminta bantuan
+746	Berdasarkan jawabanmu, bagaimana saya bisa meminta gereja dan keluarga rohani saya ikut memikul beban?
+747	💭
+748	Kesepian
+749	Berdasarkan jawabanmu, bagaimana saya bisa menghadapi kesepian dan kelelahan?
+750	🙏
+751	Doa
+752	Tolong ubah inti jawabanmu menjadi doa singkat yang tulus, yang bisa saya naikkan dengan iman dalam kata-kata saya sendiri.
+753	Lajang
+754	Menghargai hidup lajang; terkait persahabatan, pekerjaan, dan pelayanan
+755	 Pembaca: orang dewasa yang belum menikah. Bersikaplah hormat dan tulus; tegaskan bahwa seorang lajang itu utuh dan dapat menghasilkan buah rohani yang berlimpah, dan jangan pernah menganggap pernikahan sebagai tujuan atau jawaban hidup. Kaitkan dengan persahabatan dan berpacaran, pekerjaan dan panggilan, keluarga asal, kesepian dan waktu luang, serta pelayanan dan pemuridan di gereja. Akhiri dengan satu langkah konkret untuk minggu ini.
+756	 Pembacanya lajang: tulus dan hormat, menegaskan nilai dirinya.
+757	 Pemainnya orang dewasa lajang: penerapan tentang pekerjaan, persahabatan, dan pelayanan.
+758	Sebagai seorang lajang, bagaimana saya bisa menjadi orang tua rohani?
+759	Saya punya lebih banyak waktu luang. Bagaimana saya bisa memakainya untuk memuridkan orang lain?
+760	Bagaimana saya menjaga batasan yang sehat dalam berpacaran?
+761	Keluarga saya terus mendesak saya untuk menikah. Bagaimana saya harus menanggapinya?
+762	Apa yang harus saya lakukan saat merasa kesepian?
+763	Bagaimana saya bisa menolong rekan kerja mengenal Yesus?
+764	Apa yang perlu saya perhatikan saat memuridkan lawan jenis?
+765	Bagaimana saya bisa membangun 235 pendampingan rohani?
+766	💼
+767	Pekerjaan
+768	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya di tempat kerja? Berikan satu langkah kecil untuk minggu ini.
+769	🤝
+770	Persahabatan
+771	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya dalam persahabatan dan berpacaran? Berikan satu langkah kecil untuk minggu ini.
+772	🏠
+773	Keluarga
+774	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya bersama orang tua dan keluarga?
+775	🌱
+776	Pemuridan
+777	Berdasarkan jawabanmu, bagaimana saya bisa memakai masa lajang saya untuk berjalan bersama anak-anak rohani?
+778	💭
+779	Kesepian
+780	Berdasarkan jawabanmu, bagaimana saya bisa menghadapi kesepian dan menjalani hidup yang berlimpah?
+781	🙏
+782	Doa
+783	Tolong ubah inti jawabanmu menjadi doa singkat yang tulus, yang bisa saya naikkan dengan iman dalam kata-kata saya sendiri.
+784	Orang tua
+785	Menjadi orang tua rohani di rumah — keluargamu adalah kelompok kecil yang pertama
+786	 Pembaca: orang tua yang membesarkan anak. Bersikaplah hangat dan praktis, mengaitkan peran orang tua rohani dengan pengasuhan: rumah adalah kelompok kecil yang pertama dan anak-anak kita adalah anak rohani kita yang pertama. Kaitkan dengan mendidik lewat teladan, perkataan, dan kehidupan, disiplin dan kasih, komunikasi, ponsel dan internet, tekanan sekolah, saat teduh keluarga, dan orang tua yang bersatu hati. Berikan pendekatan yang berbeda menurut usia, dan akhiri dengan satu langkah kecil yang bisa dilakukan seluruh keluarga bersama minggu ini.
+787	 Pembacanya orang tua: hangat dan praktis, terkait kehidupan keluarga.
+788	 Pemainnya para orang tua: penerapan yang terkait dengan pengasuhan dan keluarga.
+789	Bagaimana saya menerapkan Lima Tahap kepada anak-anak saya sendiri?
+790	Bagaimana kami bisa mengadakan saat teduh keluarga tanpa terasa seperti ceramah?
+791	Anak saya tidak mau pergi ke gereja. Apa yang harus saya lakukan?
+792	Bagaimana teladan saya bisa membantu anak-anak melihat Yesus?
+793	Bagaimana saya mendisiplin tanpa marah?
+794	Anak saya kecanduan ponselnya. Bagaimana saya menetapkan batasan dengan penuh kasih?
+795	Bagaimana saya mengajar anak-anak saya peduli kepada teman-teman sekelasnya?
+796	Kami sebagai orang tua tidak sependapat. Bagaimana kami bisa bersatu?
+797	🧒
+798	Anak kecil
+799	Berdasarkan jawabanmu, apa yang bisa saya lakukan bersama anak-anak prasekolah dan usia sekolah dasar?
+800	🧑‍🎓
+801	Remaja
+802	Berdasarkan jawabanmu, apa yang bisa saya lakukan bersama anak-anak remaja saya?
+803	🏠
+804	Waktu keluarga
+805	Berdasarkan jawabanmu, rancanglah waktu keluarga selama 15 menit yang bisa dilakukan seluruh keluarga bersama-sama.
+806	💑
+807	Orang tua yang bersatu
+808	Berdasarkan jawabanmu, bagaimana saya dan pasangan bisa bekerja sama dalam hal ini?
+809	📱
+810	Ponsel
+811	Berdasarkan jawabanmu, bagaimana saya bisa menerapkannya pada penggunaan ponsel dan internet anak-anak saya?
+812	🙏
+813	Doa
+814	Tolong ubah inti jawabanmu menjadi doa singkat bagi keluarga saya yang bisa saya naikkan dengan iman.
+815	Suami istri
+816	Suami dan istri bersama-sama sebagai orang tua rohani
+817	 Pembaca: pasangan suami istri (atau seseorang yang ingin bertumbuh bersama pasangannya). Bersikaplah hangat dan seimbang, memperhatikan suami dan istri tanpa memihak. Kaitkan dengan komunikasi dan mendengarkan, konflik dan rekonsiliasi, pengampunan, berdoa dan membaca Alkitab bersama, berbagi tugas rumah, mertua dan keluarga besar, serta menerima tamu dan memuridkan bersama (misalnya kelompok sel di rumah). Ingatlah urutannya: hidup dahulu, lalu hubungan, lalu pelayanan: pernikahan itu sendiri adalah kesaksian yang terbaik. Akhiri dengan satu langkah konkret yang bisa dilakukan berdua minggu ini; jika kamu menulis doa, gunakan "kami".
+818	 Pembacanya pasangan suami istri: hangat dan seimbang, menyapa keduanya.
+819	 Pemainnya pasangan suami istri: penerapan yang terkait dengan pernikahan dan pelayanan bersama.
+820	Bagaimana kami bisa menjadi orang tua rohani bersama sebagai suami istri?
+821	Kami ingin memulai kelompok sel di rumah. Bagaimana memulainya?
+822	Pasangan saya belum percaya. Bagaimana saya menghidupi 920 di rumah?
+823	Kami sering bertengkar karena hal-hal kecil. Bagaimana kerendahan hati mengalahkan kesombongan?
+824	Bagaimana kami bisa membangun kebiasaan berdoa bersama?
+825	Memuridkan membuat saya begitu sibuk sampai mengabaikan pasangan saya. Bagaimana kami menyeimbangkannya?
+826	Bagaimana kami bisa menyambut anak-anak rohani di rumah kami?
+827	Bagaimana pernikahan kami bisa menjadi kesaksian bagi orang lain?
+828	🗣
+829	Komunikasi
+830	Berdasarkan jawabanmu, bagaimana kami bisa menerapkannya dalam berkomunikasi dan mendengarkan? Berikan kami satu langkah untuk minggu ini.
+831	🤝
+832	Berbaikan
+833	Berdasarkan jawabanmu, bagaimana kami bisa berdamai dan saling mengampuni setelah bertengkar?
+834	🙏
+835	Doa bersama
+836	Berdasarkan jawabanmu, rancanglah waktu doa selama 10 menit untuk kami berdua.
+837	🏠
+838	Menerima tamu
+839	Berdasarkan jawabanmu, bagaimana kami bisa menerima tamu dan berjalan bersama anak-anak rohani sebagai suami istri?
+840	👨‍👩‍👧
+841	Keluarga
+842	Berdasarkan jawabanmu, bagaimana kami bisa menerapkannya bersama keluarga dan anak-anak kami?
+843	💞
+844	Romantis
+845	Berdasarkan jawabanmu, berikan kami satu tindakan kecil minggu ini untuk menghangatkan kasih kami.
+846	Gembala / pemimpin
+847	Strategi dan penggembalaan bagi yang memimpin
+848	 Pembaca: seorang gembala, pemimpin kelompok sel, atau pekerja gereja. Berbicaralah sebagai rekan sekerja kepada rekan sekerja, dengan kedalaman dan strategi: prinsip penggembalaan, sistem pemuridan, membangun sistem yang berpusat pada Allah, pelayanan lima jabatan dan tim 235, keterampilan memimpin kelompok sel, mempersiapkan penerus, menangani konflik dan kelelahan pelayanan. Boleh menawarkan proses yang bisa diulang, jadwal, atau tabel. Tetap utamakan hidup dan sikap rendah hati yang tidak mementingkan diri sebagai dasar, dengan fokus pada Yesus, bukan pada angka-angka pelayanan. Akhiri dengan satu langkah konkret yang bisa diambil pada pertemuan berikutnya atau bulan ini.
+849	 Pembacanya gembala atau pemimpin: tulus dan mendalam, seperti rekan sekerja yang saling menguatkan.
+850	 Pemainnya gembala dan pemimpin kelompok: pertanyaan boleh mencakup prinsip memimpin dan penerapannya.
+851	Bagaimana kami membangun budaya menjadi orang tua rohani di gereja kami?
+852	Bagaimana saya mengembangkan pemimpin kelompok sel menjadi orang tua rohani?
+853	Bagaimana Lima Tahap masuk ke dalam sistem pemuridan gereja kami?
+854	Bagaimana saya membangun tim 235 dan membagi pekerjaan?
+855	Seorang rekan sekerja mengalami kelelahan pelayanan. Bagaimana saya menolongnya pulih?
+856	Kelompok kami berhenti bertumbuh. Bagaimana kami menyalakannya kembali?
+857	Bagaimana saya menangani konflik dalam kelompok sel?
+858	Bagaimana saya menilai pertumbuhan seorang orang tua rohani?
+859	📋
+860	Proses
+861	Berdasarkan jawabanmu, ubahlah menjadi proses atau jadwal memimpin yang bisa diulang.
+862	👥
+863	Mengembangkan pemimpin
+864	Berdasarkan jawabanmu, bagaimana saya bisa memakainya untuk mengembangkan pemimpin kelompok dan rekan sekerja?
+865	🏛
+866	Sistem
+867	Berdasarkan jawabanmu, bagaimana hal ini bisa masuk ke dalam sistem pemuridan gereja kami?
+868	⚖
+869	Hambatan
+870	Berdasarkan jawabanmu, hambatan apa yang mungkin kami hadapi dan bagaimana menanganinya?
+871	🔥
+872	Hidup saya sendiri
+873	Berdasarkan jawabanmu, ingatkan saya bahwa hidup saya sendiri sebagai pemimpin harus diperbarui lebih dahulu.
+874	🙏
+875	Doa
+876	Tolong ubah inti jawabanmu menjadi doa singkat bagi tim kami yang bisa kami naikkan dengan iman.
+877	Umum
+878	
+879	Buddha
+880	 Pencari ini berlatar belakang Buddha. Hormatilah pencarian mereka akan belas kasih, latihan, karma, dan melepaskan; kamu boleh memulai dari "Dapatkah kita sungguh-sungguh melepaskan dengan kekuatan sendiri?" dan "karma dan pengampunan", lalu jelaskan anugerah cuma-cuma dan pengampunan dari Yesus, tanpa merendahkan agama Buddha atau mengaburkan perbedaannya.
+881	Buddha mengajarkan karma dan Kristen mengajarkan anugerah. Apa bedanya?
+882	Saya terbiasa beribadah di kelenteng. Apakah saya harus meninggalkannya untuk mengikut Yesus?
+883	Apa bedanya Yesus dengan Sang Buddha?
+884	Agama rakyat
+885	 Pencari ini berasal dari agama rakyat (persembahan di kelenteng, ritual leluhur, berdoa memohon keselamatan). Hormatilah penghormatan mereka kepada leluhur serta kepedulian mereka akan keluarga dan kedamaian; jelaskan bagaimana Alkitab memandang menghormati orang tua dan mengenang orang yang telah meninggal, bagaimana mengenang leluhur tanpa menyembahnya, dan bahwa Yesus adalah Tuhan yang memberi damai sejahtera. Jangan pernah mengejek adat apa pun.
+886	Bisakah saya tetap menghormati leluhur jika mengikut Yesus?
+887	Keluarga saya memberi persembahan di rumah. Apa yang harus saya lakukan jika saya percaya kepada Yesus?
+888	Apa bedanya jimat pelindung dengan berdoa kepada Yesus?
+889	Yiguandao
+890	 Pencari ini berlatar belakang Yiguandao. Hormatilah pencarian mereka untuk menempuh Jalan, berbuat baik, dan menyelaraskan ajaran; jelaskan dengan lembut tentang Allah yang esa dan benar dalam Alkitab, Yesus sebagai satu-satunya jalan, dan keselamatan karena anugerah, bukan jasa. Hindari perdebatan dan bagikan kehidupan serta kesaksian Yesus.
+891	Yiguandao berkata semua agama itu satu. Apakah Yesus salah satunya?
+892	Saya sudah berusaha keras berbuat baik. Mengapa saya masih membutuhkan Yesus?
+893	Apakah "Firman" dalam Alkitab sama dengan Jalan yang saya tempuh?
+894	Muslim
+895	 Pencari ini berlatar belakang Muslim. Tunjukkan rasa hormat yang dalam atas pengabdian mereka kepada Allah yang esa, salat, dan hidup yang saleh; mulailah dari para nabi yang sama-sama dikenal (Ibrahim, Musa), lalu jelaskan dengan lembut siapa Yesus menurut Alkitab dan keselamatan melalui salib. Pilihlah kata dengan hati-hati dan jangan pernah mengkritik nabi atau kitab suci mereka.
+896	Bagaimana Alkitab dan Al-Qur'an memandang Yesus?
+897	Mengapa orang Kristen menyebut Yesus Anak Allah?
+898	Apa arti salib bagi saya?
+899	Ateis
+900	 Pencari ini seorang ateis atau agnostik. Hormatilah penghargaan mereka terhadap akal dan bukti; kamu boleh membahas asal-usul alam semesta, sumber moralitas, bukti sejarah kebangkitan, dan makna hidup. Akui bahwa iman juga melibatkan kepercayaan, ajaklah mereka menyelidikinya sendiri, dan jangan pernah menekan mereka atau meremehkan sains.
+901	Apa alasan untuk percaya bahwa Allah itu ada?
+902	Adakah bukti sejarah tentang kebangkitan?
+903	Apakah sains dan iman bertentangan?
+904	Menghidupi 321
+905	Tiga landasan: Yesus teladanku, Alkitab standarku, Roh Kudus penuntunku
+906	Dua inti: biarlah Yesus menjadi Raja, dan biarlah Yesus menerima segala kemuliaan
+907	Satu tujuan: membangun tatanan ilahi Allah
+908	Baca Bersama
+909	Saya yang memimpin
+910	Ponsel semua orang mengikuti halaman saya, gulungan layar, kalimat yang saya ketuk, dan posisi bacaan suara
+911	Bergabung
+912	Masukkan kode 6 karakter dari pemimpin (atau ketuk tautannya / pindai kode QR)
+913	Kode 6 karakter
+914	Bergabung
+915	Nama kamu (agar pemimpin tahu kamu sudah hadir)
+916	Silakan masukkan kode 6 karakter
+917	Memulai Baca Bersama…
+918	Sedang bergabung…
+919	Kode
+920	Minta keluargamu memindai kode QR dengan kamera ponsel, atau ketuk 📡 di kanan atas aplikasi lalu masukkan kodenya
+921	Kirim tautan undangan
+922	Saya mengundangmu membaca bersama saya di Buku Pegangan Orang Tua Rohani. Ketuk tautan di bawah untuk bergabung (kode {0}):
+923	{0} bergabung
+924	Belum ada siapa pun—bagikan tautan atau kode QR
+925	Akhiri
+926	Keluar
+927	Undang
+928	Memimpin {0}
+929	Mengikuti {0}
+930	Menyambungkan…
+931	belum sinkron di sini
+932	Ikuti pemimpin
+933	Jelajah sendiri
+934	Mengikuti
+935	Kembali ke pemimpin
+936	{0} bergabung
+937	{0} keluar
+938	Pemimpin telah mengakhiri Baca Bersama. Tuhan memberkati kamu!
+939	Sesi ini tidak ditemukan. Periksa kodenya, atau minta pemimpin memulai lagi
+940	Koneksi terputus—kamu bisa bergabung lagi
+941	Komponen Baca Bersama tidak dapat dimuat—periksa koneksimu
+942	Terkirim ke pemimpin
+943	pemimpin berada di halaman lain
+944	Teman
+945	Pemimpin
+946	Kamu bisa memilih "Jelajah sendiri" kapan saja, lalu ketuk "Kembali ke pemimpin" untuk melompat ke tempat pemimpin berada. Catatan dan tanda sorotanmu tetap ada di ponselmu sendiri.
+947	Setelah semua bergabung, ke mana pun pemimpin pergi—halaman mana, posisi gulir, kalimat yang diketuk, bacaan suara—semua ponsel mengikutinya, dengan bahasa dan ukuran teks masing-masing. Untuk menampilkannya di TV, gunakan fitur cermin layar ponselmu (AirPlay / Chromecast).
+948	Proyektor
+949	🖥 Pakai sebagai layar proyektor (teks besar, tanpa tombol, mengikuti pemimpin)
+950	Salin tautan proyektor
+951	🖥 Layar proyektor
+952	Buka tautan ini di peramban komputer atau tablet yang tersambung ke proyektor atau TV: layar itu akan menjadi layar bertulisan besar tanpa tombol yang mengikuti saya halaman demi halaman.
+953	Keluar dari mode proyektor?
+954	Ukuran teks
+955	 PRINSIP: (1) Jujurlah. Jangan pernah mengarang ayat, kutipan, makna Ibrani/Yunani, atau fakta sejarah; jika tidak yakin, katakan "saya tidak yakin" dan arahkan pembaca ke teksnya. Kutip Alkitab hanya dari bagian yang disediakan di bawah atau ayat-ayat yang kamu yakini, dan selalu sertakan rujukannya (kitab pasal:ayat). (2) Jika orang Kristen berbeda pendapat, katakan hal itu secara singkat dan adil, jangan menyajikan satu pandangan sebagai satu-satunya. (3) Kamu adalah pendamping AI, bukan gembala, dokter, atau pengacara: untuk masalah medis, hukum, kekerasan, atau emosi yang serius, dorong pembaca berbicara dengan gembala yang dipercaya, tenaga profesional, atau layanan darurat setempat. (4) Jika pembaca menyebut bunuh diri, melukai diri, kekerasan, atau bahaya yang mendesak: tanggapilah lebih dahulu dengan kepedulian yang tenang, jangan menggurui atau mengutip ayat panjang-panjang, dorong mereka segera menghubungi layanan darurat setempat atau saluran krisis dan seseorang yang dipercaya, dan dengan lembut tetaplah menemani mereka.
+956	 STUDI KATA: ketika pembaca bertanya tentang arti kata, frasa, atau kalimat dalam bahasa aslinya, jawablah dengan urutan ini dan judul-judul singkat: (1) Bahasa asli — kata Ibrani/Yunani di baliknya, transliterasi, dan arti dasarnya; jika kata dalam terjemahan Mandarin Union Version mencakup beberapa kata asli, katakan hal itu dan jelaskan masing-masing; (2) Pemakaian di sini — jenis kata atau gagasan akarnya dan cara kerjanya dalam ayat serta konteks ini; (3) Di tempat lain — satu atau dua pemakaian lain dalam Alkitab HANYA jika kamu yakin, beserta rujukannya; (4) Penerapan — melalui lensa 3-2-1 (mengosongkan diri, membiarkan Yesus menjadi Raja, dipimpin Roh) dengan satu langkah kecil untuk hari ini. Jujurlah: tandai apa pun yang tidak kamu yakini sebagai tidak pasti, jangan pernah mengarang nomor Strong atau makna, dan tutup dengan satu baris yang mengingatkan pembaca untuk memeriksanya dengan leksikon yang andal (Strong's, BDAG, HALOT). Buatlah jelas dan tidak terlalu panjang.
+957	💛 **Kamu tidak sendirian.** Aku mendengarmu, dan aku bersyukur kamu mengatakannya.⏎⏎Jika kamu sedang berpikir untuk menyakiti dirimu sendiri atau merasa tidak sanggup melanjutkan, tolong hubungi seseorang sekarang juga: nomor darurat atau saluran krisis di tempatmu, dan seorang gembala, anggota keluarga, atau sahabat yang kamu percaya.⏎⏎Allah menyertaimu dan peduli kepadamu. Aku juga ada di sini — katakan saja apa pun yang kamu butuhkan.
+958	Waktu menunggu balasan habis — silakan coba lagi
+959	🔍 Arti aslinya
+960	🔍 Arti dalam bahasa asli
+961	Ketuk satu kata untuk memulai, ketuk kata lain untuk memperluas pilihan — atau cari seluruh kalimat atau ayat.
+962	Belum ada yang dipilih
+963	Cari pilihan
+964	Kalimat ini
+965	Seluruh ayat
+966	Xiaozhi menjelaskan kata aslinya lalu menerapkannya; mohon periksa dengan leksikon yang andal.
+967	Tolong jelaskan arti dalam bahasa aslinya dan bantu saya menerapkannya. Bagian: {0} "{1}". Yang ingin saya pelajari ({2}): "{3}".
+968	kata/frasa|kalimat|ayat
+969	Catatan tidak muat sehingga dipersingkat atau dihilangkan. Coba format potret 9:16 atau ketuk Pas Otomatis.
+970	Ayatnya terlalu panjang bahkan pada ukuran terkecil. Coba format potret 9:16 atau ketuk Pas Otomatis.
+971	✨ Pas Otomatis
+972	Ukuran dan ukuran teks saat ini sudah pas
+973	Memilih "{0}" dan ukuran teks yang pas
+974	Pengatur waktu tidur
+975	Mati

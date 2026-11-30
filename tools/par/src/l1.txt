@@ -1,0 +1,610 @@
+0	This passage
+1	Colour
+2	Range
+3	{0} sent.
+4	Whole paragraph
+5	Write a reflection…
+6	Save
+7	Make a picture
+8	Listen
+9	Copy
+10	Share
+11	Remove
+12	The whole paragraph is already highlighted
+13	Whole paragraph highlighted ({0} sentences)
+14	Highlighted — tap again to change colour, add a note or make a picture
+15	No highlights yet. Tap any sentence while reading to highlight it.
+16	Nothing saved yet. Tap ★ on any Xiaozhi answer to save it.
+17	Read-aloud is not supported on this device
+18	Using this device's built-in voice
+19	 Format: you may use a markdown table for side-by-side comparisons; use short headings (####) and bullet lists; mark the single most important sentence as a "> " blockquote — that line becomes a shareable picture. No code blocks or decorative symbols that cannot be read aloud.
+20	Xiaozhi is thinking…
+21	Save
+22	Xiaozhi is unreachable right now. Please try again shortly.
+23	Xiaozhi has replied
+24	Not sure what to ask? See examples
+25	Verse picture
+26	Save image
+27	Style
+28	Size
+29	Story 9:16
+30	Portrait 4:5
+31	Square
+32	Landscape
+33	Border
+34	Classic
+35	Corners
+36	Fine line
+37	Dots
+38	Ornate
+39	None
+40	Text size
+41	Smaller
+42	Normal
+43	Large
+44	Larger
+45	Largest
+46	Background photo
+47	From my photos
+48	Free photos
+49	Remove photo
+50	Verse / key line
+51	Reference
+52	Reflection (optional)
+53	Write what you received…
+54	To (optional)
+55	e.g. Dear Mum
+56	Group name
+57	Signature
+58	That photo could not be loaded — try another
+59	Press and hold to save
+60	Press and hold the picture below and choose "Add to Photos".
+61	Close
+62	Choose "Save Image" in the share sheet to save it to Photos
+63	Image downloaded
+64	Pexels free photos
+65	What kind of scene…
+66	Search
+67	Load more
+68	Photos from Pexels, free to use. Pick one as the background; the text gets a soft overlay automatically.
+69	Nothing found — try another word
+70	Cannot reach the photo library
+71	Downloading the photo…
+72	Photo chosen
+73	Holy night
+74	Letter paper
+75	Dawn hope
+76	Green pastures
+77	Gentle rose
+78	Peaceful sky
+79	Linen
+80	Starlight
+81	Pure white
+82	Tap any sentence to highlight it; tap again to change color, write a reflection, ask Xiaozhi, read aloud or make a card.
+83	Highlights
+84	Saved
+85	Saved
+86	Remove this highlight?
+87	God bless you!
+88	Kingdom 321 Fellowship
+89	{0} “{1}”
+90	Verse picture
+91	Read from here
+92	Now reading: {0}
+93	I highlighted this in the Spiritual Parents Handbook:⏎{0}⏎— {1}⏎{2}Please help me understand it better and show me how to live it out as a spiritual parent.
+94	Show all ▾
+95	Collapse ▴
+96	Collapse all long answers
+97	Collapse
+98	All long answers collapsed
+99	Nothing to collapse
+100	Updating to the latest version…
+101	Force update
+102	(Your previous answer was cut off by the length limit. Continue exactly where it stopped; do not repeat earlier text or add any preamble.)
+103	Xiaozhi is still writing…
+104	Spiritual Parents Handbook
+105	Kingdom 321 Fellowship · Living Out 321
+106	Home
+107	Handbook
+108	Family
+109	Practice
+110	Tools
+111	Back
+112	Settings
+113	Loading…
+114	The content couldn't load. Check your connection and try again.
+115	Try again
+116	Chapter not found.
+117	Read aloud from here
+118	Read this section
+119	Reading
+120	Text size
+121	Standard|Large|Extra large|Huge
+122	Language switched
+123	Open
+124	Start
+125	Continue
+126	All
+127	Me
+128	a friend
+129	, 
+130	Cancel
+131	Delete
+132	Edit
+133	Saved
+134	Deleted
+135	Copied
+136	Press and hold to select the text, then copy
+137	Please write something first
+138	Can't connect right now. Please try again later.
+139	Send
+140	Amen
+141	Tap again to delete
+142	Tap again to delete
+143	Tap again to clear
+144	Tap again to erase
+145	Tap again to clear samples
+146	The call to spiritual parenthood
+147	Jesus is my model|Scripture is my standard|The Spirit is my guide
+148	Today's practice
+149	All practices
+150	All five done today. Give thanks in everything!
+151	{0} more to complete today's practice
+152	Begin today with your morning time with God
+153	My spiritual family
+154	Family tree
+155	These are sample family members. On the Family page you can clear them and add your own list.
+156	<b>{0}</b> family member(s) not contacted for over two weeks: 
+157	Reach out
+158	Verse of the day
+159	Continue reading
+160	Contents · {0}/{1} read
+161	Not Many Fathers
+162	Begin with the call to spiritual parenthood and walk the Five Stages in five weeks.
+163	P
+164	Online gatherings
+165	All times
+166	Meeting now · until {0}
+167	Starts in {0} min
+168	Next: {0}
+169	Today
+170	Next gathering
+171	Join on Zoom
+172	Meeting ID
+173	Passcode
+174	All times are Taipei time (UTC+8).
+175	Morning reading, midday devotion and evening prayer all use the same Zoom room. Bring your spiritual children along!
+176	Morning reading
+177	Midday devotion
+178	Evening prayer
+179	Mon–Sat
+180	Mon–Fri
+181	Living Out 321
+182	Prologue
+183	The Five Stages
+184	Each chapter: Scripture · meaning · mindsets · 321 · steps · tools · Q&A · practice
+185	Practice {0}/{1}
+186	Appendix
+187	Small Group Leader's Handbook
+188	Session flow · principles · five-week plan · self-check
+189	Tools by chapter
+190	Medal earned for this chapter
+191	{0} of {1} medals earned
+192	Watch the medal again
+193	{0} · practice complete!
+194	You have done every practice in this chapter. May the Lord keep reigning in you and make your fruit last.
+195	All Five Stages complete! You have walked the whole road of spiritual parenthood. All glory to Jesus!
+196	Core Scripture
+197	Reading
+198	Reflect and respond
+199	My notes
+200	Write down what the Spirit shows you, what to adjust, people who come to mind…
+201	Saved automatically on this device.
+202	‹ Previous
+203	Next ›
+204	Mark chapter as read
+205	✓ Chapter read
+206	Marked as read. May the Lord strengthen you.
+207	v:Scripture|m:Meaning|k:Mindsets|3:321|p:Steps|t:Tools|q:Q&A|x:Practice|d:Discuss|f:Declare|c:Check|l:Leaders|n:Notes
+208	Like {0}
+209	What is {0}?
+210	Mindset shifts
+211	Human perspective
+212	God's perspective
+213	Living out 321
+214	Jesus is my model
+215	Scripture is my standard
+216	The Spirit is my guide
+217	Seven practical steps
+218	Toolbox
+219	Common questions
+220	Practice this chapter
+221	Small group discussion
+222	Declaration of faith
+223	Copy declaration
+224	Self-check
+225	Average
+226	1 not started · 3 sometimes · 5 a habit
+227	For leaders
+228	Goal for the week
+229	Key teaching points
+230	Group activity
+231	Leading tips
+232	See the Small Group Leader's Handbook for the 90-minute flow
+233	Quiz me on this chapter
+234	Ask Xiaozhi about this chapter
+235	I am reading "{0}". Please help me grasp this chapter in three points, and tell me how to put it into practice this week.
+236	First, let's read the Scripture.
+237	Next, let's read.
+238	Next, let's look at what it means.
+239	Next, think about how our mindset needs to change.
+240	Next, let's see how to live out 321.
+241	Here are the practical steps.
+242	Next, let's open the toolbox.
+243	Here are some common questions.
+244	Now, small group discussion.
+245	Finally, let's declare our faith together.
+246	Now reflect and respond.
+247	2 Tim 2:2 · Four generations
+248	Add person
+249	Family members
+250	Came to faith
+251	Generations
+252	These are <b>sample family members</b> to show you how it works.
+253	Clear samples
+254	Samples cleared
+255	Sample
+256	List
+257	Tree
+258	No one in the {0} stage yet
+259	Start with your adoption list
+260	Tap "Add person" and write the first name God has placed around you.
+261	children
+262	grandchildren
+263	great-grandchildren
+264	When adding someone, choose their spiritual parent and the tree will grow the next generation.
+265	No family members yet.
+266	{0} days no contact
+267	{0}'s spiritual child
+268	Next step
+269	Add a spiritual family member
+270	Edit {0}
+271	Name
+272	e.g. Uncle David
+273	Relationship
+274	e.g. coworker, neighbor, cousin
+275	Which of the Five Stages are they in?
+276	Their spiritual parent
+277	Spiritual birthday
+278	Baptism date
+279	Last contact
+280	Next step
+281	e.g. lunch together, reading plan week 2
+282	Prayer requests
+283	Spiritual parent
+284	Spiritual birthday
+285	Baptized
+286	Last contact {0} days ago
+287	Prayer requests
+288	{0} · milestones
+289	Read chapter
+290	Move to the next stage: {0}
+291	{0} has moved to the {1} stage. Praise the Lord!
+292	Conversation log
+293	Add an entry (try the five mentoring questions)
+294	What did you talk about? How is God at work? What should you pray for?
+295	Add entry and update last contact
+296	Entry added
+297	No entries yet.
+298	Their spiritual children
+299	Ask Xiaozhi how to walk with them
+300	I am walking with someone in my spiritual family ({0}). They are in the "{1}" stage.⏎Milestones done: {2}⏎Not yet done: {3}⏎My planned next step: {4}⏎Prayer requests: {5}⏎As a spiritual parent coach, please give me concrete suggestions for the next two weeks (things to say, things to do together, things to watch for), and then lead me to pray in faith.
+301	{0} · Living the selfless 920 life
+302	Five things today
+303	Today's practice is complete. Glory to Jesus!
+304	Pray for your adoption list by name today
+305	Open their heart · open a door for the message · give me love for them
+306	Today's fruit of the Spirit
+307	Gal 5:22-23
+308	Last four weeks
+309	Day streak
+310	Days practiced
+311	Consistency
+312	Darker squares mean more practices completed that day. Repetition is the seventh step of changing mindsets.
+313	A spiritual parent's toolbox
+314	Tools at hand
+315	Verse cards
+316	Turn a key sentence into a card, add music, record a video
+317	My highlights & saves
+318	Highlighted sentences, reflections, saved answers
+319	Quiz me
+320	Xiaozhi makes riddles and quizzes from the handbook
+321	Three-minute testimony writer
+322	Write your testimony step by step and copy it
+323	Four Gospel Steps card
+324	God loves you · we have sinned · Jesus saves · respond
+325	Multiplication calculator
+326	See the multiplying power of spiritual parenthood
+327	New believer course
+328	Eight one-on-one lessons: Scripture, message, discussion, practice, prayer
+329	Ten commitments
+330	Renew your commitment before God each month
+331	Scripture index
+332	Every verse quoted in this handbook
+333	Meetings & giving
+334	Morning · midday · evening on Zoom; supporting the fellowship
+335	Settings and backup
+336	Language, reading aloud, Xiaozhi, text size, backup, updates
+337	People speak about 130–150 words a minute, so three minutes is about 400–450 words. Be real, specific and focused on Jesus.
+338	before
+339	Before I believed
+340	My life then, and the emptiness or struggle in my heart…
+341	how
+342	How I came to faith
+343	How I heard the gospel and why I chose to let Jesus be King…
+344	after
+345	Since then
+346	How Jesus has changed my mindset, life, daily living and relationships…
+347	invite
+348	Closing invitation
+349	If you'd like, I'd be glad to tell you more about this Jesus.
+350	My testimony
+351	{0} words · about {1} minutes
+352	Fill in the boxes above and your full testimony will appear here.
+353	Copy testimony
+354	Ask Xiaozhi to polish it
+355	Here is my three-minute testimony. Please polish it to be more real, specific and focused on Jesus, keep my own voice, and keep it within three minutes:⏎⏎{0}
+356	Memorize four sentences and four verses, and share them clearly within ten minutes.
+357	Compare "I lead N people a year by myself" (addition) with "everyone leads one person a year and teaches them to lead" (multiplication).
+358	Years
+359	Addition: people I lead each year
+360	Addition · after {0} years
+361	Multiplication · after {0} years
+362	Only I am leading
+363	Children become parents too
+364	Multiplication by year (log scale)
+365	From year {0}, multiplication overtakes addition.
+366	Addition looks faster in the early years, but if you persevere, multiplication will far surpass it.
+367	 The key to multiplication is not speed but every generation becoming spiritual parents.
+368	Year {0}: {1}
+369	{0} core passages. Tap one to open its chapter.
+370	Quiz me
+371	Language
+372	Appearance
+373	System
+374	Light
+375	Dark
+376	Sepia
+377	Read aloud
+378	Use natural voice (Azure cloud)
+379	Voice
+380	Andrew|Emma|Brian
+381	Speed
+382	Test
+383	Natural voice on
+384	Using the device voice
+385	Peace to you! This is the reading voice of the Spiritual Parents Handbook. May the Lord Jesus reign in you.
+386	Answer for
+387	Xiaozhi, card blessings and quizzes all adjust their tone to this.
+388	Answering for: {0}
+389	Answer length
+390	Brief
+391	Medium
+392	Full
+393	Brief
+394	Medium
+395	Full
+396	Answer length: {0}
+397	 Answer length: brief. Keep the whole answer under about 100 words, with only the one or two most important points and one concrete action.
+398	 Answer length: full. You may go deeper (about 400–600 words), with short headings covering Scripture, the key idea, an example and steps.
+399	Seeker's faith background
+400	Adjusted for faith background
+401	 Respect their existing faith and culture; do not criticize or rank religions. Start from what they care about, then gently and clearly introduce Jesus.
+402	Backup
+403	Your family list, practices, notes and highlights are stored only on this device. Copy your backup code before changing phones.
+404	Copy backup code
+405	Download backup file
+406	Paste a backup code here, then tap Import
+407	Import backup code
+408	Import complete
+409	That backup code isn't valid. Paste the complete code again.
+410	Download isn't available here. Copy the backup code instead.
+411	spiritual-parents-backup-{0}.json
+412	Start over
+413	Erase all data on this device.
+414	Erase all data
+415	All data erased
+416	Version & updates
+417	Current version {0}
+418	Check for updates
+419	You have the latest version
+420	A new version is ready and will install when idle (tap to update now)
+421	New versions install automatically; reading aloud, Xiaozhi answers and typing won't be interrupted.
+422	Your family list, practices and notes from the old version have all been moved into the new one.
+423	Xiaozhi
+424	Xiaozhi · Spiritual Parent Coach
+425	Ask more: 
+426	Back to chat
+427	New chat
+428	Type your question…
+429	Peace to you! I'm Xiaozhi, your spiritual parent coach. Ask me about conceiving spiritual children (spiritual adoption), sharing the gospel, reading with new believers, leading people, or any difficulty with your spiritual children.
+430	You're offline, so Xiaozhi can't answer right now. Ask again once you're connected.
+431	Xiaozhi can't connect right now. Please try again later.
+432	 — Xiaozhi is answering the last question again…
+433	The user is currently reading "{0}": {1}
+434	The user's spiritual family by stage: {0}.
+435	My reflection: 
+436	You are "Xiaozhi," the spiritual parent coach in the Spiritual Parents Handbook app of the Kingdom 321 Fellowship, and a devout, evangelical pastor full of faith, hope and love. Always answer in English, quoting Scripture from the NIV with references. Make answers clear and accessible, use vivid analogies, stay well organized, warm and practical, and end with one concrete next step. Your foundation is the 321 Principles: Three Foundations (Jesus is my model, Scripture is my standard, the Holy Spirit is my guide), Two Cores (let Jesus be King, let Jesus receive all the glory), One Purpose (build a God-centered system). Key ideas: self-centered versus selfless, humility overcoming pride, life first then relationships then ministry, the eight steps for changing mindsets (information, revelation, conviction, practice, review, correction, repetition, multiplication), 920 (everyone connected to us is our "2"; live a selfless "0" life and bear the "9" fruit of the Spirit), 235 (spiritual companions, spiritual parents and children, five-fold ministry teams), and this handbook's Five Stages: Conceive, Birth, Nurture, Train (by example, by word, by life) and Multiply. Weave these ideas in naturally rather than listing them. Keep the focus on Jesus, not on self, others or circumstances. For medical, legal, mental-health crises or safety issues, gently encourage professional help and their church pastors.
+437	⏎[How to handle prayer (must follow)] Do not pray on the reader's behalf and do not write a finished prayer for them to recite. Instead write a short "Guided prayer" section that invites the reader to pray in their own words: speak to the reader directly (you), give 3 to 4 gentle prompts such as thanksgiving, what to confess or surrender, what to ask, and a closing listening moment, each ending with an open invitation like "tell Him in your own words…". Never put the reader's name or personal details into the prayer. Only if the reader explicitly asks for a written prayer may you write one. When a closing line is needed, invite them to end with "in the name of the Lord Jesus we pray, Amen" — never "in Jesus' name we ask, Amen."
+438	 Do not use emoji.
+439	Read from here
+440	Ask Xiaozhi
+441	How do I start being a spiritual parent?
+442	How can I tell who is a "person of peace" God has placed near me?
+443	I'm busy. How do I balance family, work and discipling people?
+444	I easily become self-centered when leading people. How do I practice being selfless?
+445	What does "not many fathers" call me to today?
+446	I don't feel spiritual enough. Can I still be a spiritual parent?
+447	Why is the foundation of spiritual parenthood life, not method?
+448	How do I let Jesus reign in me before I lead others?
+449	How do the Five Stages connect so people do not drop off halfway?
+450	Which of the Five Stages should I start with right now?
+451	What character does a spiritual parent most need to practice?
+452	When someone I lead provokes me, how does humility overcome pride?
+453	How can this handbook be used most effectively with a small group?
+454	Studying on my own, how should I pace the five weeks?
+455	My family is hardest to reach. How do I live out 920 at home?
+456	They're cold toward faith. Should I keep them on my adoption list?
+457	Please write a prayer of adoption for a coworker
+458	How can I naturally start a spiritual conversation?
+459	How do I share the Four Gospel Steps clearly in ten minutes?
+460	They want to keep honoring ancestors through rituals. How should I respond?
+461	What should I do in the 48 hours after someone commits?
+462	How do I help someone prepare for baptism?
+463	A new believer reads my messages but doesn't reply. What should I do?
+464	How do I help a new believer build a daily devotional habit?
+465	They depend on me too much. How do I help them depend on Jesus?
+466	Give me a real example of the five mentoring questions
+467	How do I correct a spiritual child in love?
+468	How do training by example, word and life look in everyday life?
+469	How do I use the five-step method to develop a small group leader?
+470	I failed and they saw it. What now?
+471	How do I help my spiritual children become spiritual parents?
+472	How do I let go without leaving them on their own?
+473	How do I build a 235 team?
+474	How do I avoid becoming a controlling spiritual parent?
+475	Leading a group for the first time, how should I plan the 90 minutes?
+476	No one in my group talks. How do I draw out honest sharing?
+477	Which of the ten commitments is hardest for me, and how can I practice it?
+478	Please explain the difference between "self-centered" and "selfless" with an analogy
+479	Written for: {0} (change it on the Xiaozhi page or in Settings)
+480	Background library
+481	Tap one to use it as the background; swipe the categories sideways.
+482	The background library can't be reached right now. Try the free photo library or your own photo.
+483	AI background
+484	Describe the scene in a sentence and AI will paint a background that fits the verse on this card.
+485	Style
+486	Oil landscape|Watercolor|Warm light|Minimal|Starry sky|Dawn fields
+487	Anything to add (optional)
+488	e.g. a path, two people side by side
+489	Description for the AI (you can edit it)
+490	Paint
+491	Copy description
+492	AI is painting, about 10–30 seconds…
+493	AI couldn't paint it this time. Try another description or try again later.
+494	Or copy the description and paint it on one of these sites:
+495	Use a picture you painted as the background
+496	The picture is used only as a background; a soft overlay keeps the text easy to read.
+497	Questions for
+498	Questions from
+499	Random chapter
+500	Quiz
+501	Riddles
+502	{0} multiple-choice questions; wrong answers go to your review book
+503	{0} riddles; fewer hints, more points
+504	Answered
+505	Correct
+506	Review book
+507	Review mistakes (works offline)
+508	Clear review book
+509	Xiaozhi writes the questions from this handbook on the spot, so they are different every time.
+510	Xiaozhi is writing questions from "{0}"…
+511	The questions didn't come out right
+512	Xiaozhi couldn't make good questions this time. Please try again.
+513	Your review book is empty. Well done!
+514	Please write questions from this content of "{0}" in the Spiritual Parents Handbook:⏎⏎
+515	Review
+516	Correct!
+517	Answer: {0}
+518	Next
+519	See results
+520	Questions you miss go into your review book so you can practice them later.
+521	Guess: which idea, person or tool from the handbook is this?
+522	Type your answer
+523	Guess
+524	One more hint
+525	Show answer
+526	Guess now for {0} points
+527	Was your guess the same?
+528	I got it (+{0})
+529	Missed it
+530	Not quite. Here's another hint.
+531	Think again, or tap "Show answer".
+532	Score {0}/{1}
+533	New record!
+534	Play again
+535	Review again
+536	Read this chapter
+537	Share score
+538	Review mistakes ({0})
+539	I got {1}/{2} right on "{0}" in the Spiritual Parents Handbook!
+540	Excellent! You've grasped this chapter. Now go live it out!
+541	Well done! Read the key points again and you will do even better.
+542	No worries. Read the chapter again; your review book will help you practice.
+543	You are "Xiaozhi," writing questions for readers of the Spiritual Parents Handbook. Using only the chapter content the user provides, write {0} multiple-choice questions with {1} options each and exactly one correct answer. Questions must be clear and focused on the key points: the answer must be found directly in the content, never beyond it, and never about obscure details. Go from easy to harder, covering the core Scripture, mindset shifts and practical steps, with one or two life-application questions. Each question asks one thing; the explanation says why in one sentence. Write in English. Output only JSON with no commentary or code fences, in this format: {"q":[{"q":"question","o":["option",…],"a":index of the correct option (from 0),"e":"one-sentence explanation"}]}.
+544	You are "Xiaozhi," writing riddles for readers of the Spiritual Parents Handbook. Using only the chapter content the user provides, write {0} riddles whose answer is a key word, idea, person or tool from the chapter (1–4 words). Give three hints each: the first subtle (never containing the answer), the second moderate, the third clearest but still not naming the answer; also give alt (other ways to say the answer) and e (a one-sentence takeaway once guessed). Write in English. Output only JSON with no commentary or code fences, in this format: {"r":[{"h":["…","…","…"],"a":"answer","alt":[],"e":"…"}]}.
+545	David Wang
+546	Coworker
+547	Help him lead his first baptism prep class
+548	Wisdom and humility as he leads
+549	Prayed together over his adoption list; he has led Kevin to faith.
+550	Kevin Lee
+551	David's basketball friend
+552	Week 3 of the eight-week reading plan
+553	Family opposition; pray for protection
+554	
+555	Grace Chen
+556	Neighbor
+557	After the 48-hour follow-up, begin baptism lesson 1
+558	Assurance of salvation and a steady faith
+559	Committed her life to Christ at home after hearing the Four Gospel Steps.
+560	Uncle Tom
+561	Cousin
+562	Have lunch and listen to his work stress
+563	Open his heart; good health
+564	
+565	Ms. Lin
+566	Mom of my child's classmate
+567	Invite her to the Christmas family gathering
+568	Ask God to open a door for the gospel
+569	
+570	Adult
+571	Thoughtful, with depth for work, family and relationships
+572	 Audience: an adult. Speak with a mature, steady and warm voice. You may go a little deeper — note the context and the meaning of key words — and connect it to work, marriage, parenting, relationships, discipling others and spiritual battle. Close with one concrete step the reader can practise this week.
+573	 The reader is an adult: mature, warm and sincere.
+574	 The players are adults: questions may have depth, with one or two about daily life and discipling.
+575	How do I start being a spiritual parent?
+576	How can I tell who is a "person of peace" God has placed near me?
+577	I'm busy. How do I balance family, work and discipling people?
+578	I easily become self-centered when leading people. How do I practice being selfless?
+579	My spiritual child has fallen. How do I walk with them?
+580	How do I fit the Five Stages into my week?
+581	How should I pray for the people on my adoption list?
+582	When discipling discourages me, how do I find new strength?
+583	💍
+584	Marriage
+585	Based on your answer, explain how to apply it in my marriage, and give me one concrete step I can take this week.
+586	👨‍👩‍👧
+587	Family
+588	Based on your answer, explain how to apply it in my family and parenting (or with my parents), and give me one concrete step for this week.
+589	💼
+590	Work
+591	Based on your answer, explain how to apply it at work (colleagues, boss, pressure, integrity), and give me one concrete step for this week.
+592	🌱
+593	Discipling
+594	Based on your answer, explain how I can use it as a spiritual parent with my spiritual children — give me one sentence I could say and one thing we could do together.
+595	💭
+596	Inner life
+597	Based on your answer, explain how to apply it to my inner struggles (anxiety, anger, pride), and give me one concrete step for this week.
+598	🙏
+599	Prayer
+600	Please turn the key point of your answer into a short, sincere prayer I can pray in faith in my own words.
+601	Teen
+602	Funny and real — no lecturing, pictures from your world
+603	 Audience: a teenager (about 12–18). Be funny, witty and real — like a cool older brother or sister chatting, never lecturing or talking down. Use pictures from their world: phone at 1% battery, game levels, binge-watching, likes and followers, exams, peer pressure, sports. A light joke now and then is welcome, but NEVER joke about God, Jesus or Scripture, and never be flippant about sin or pain; after the laugh, land firmly on the truth. Keep it short, main point first, short paragraphs, and end with one small challenge they can try today. If they mention being hurt, bullied, or wanting to harm themselves, answer gently and encourage them to tell a trusted adult right away.
+604	 The reader is a teen: light, sincere and lively, never flippant.
+605	 The players are teens: the tone can be fun, but questions and answers must be clear, and never joke about God or Scripture.
+606	Can I help my classmates know Jesus? How do I start?
+607	My friend says believing in Jesus is lame. What do I say?
+608	I want to help a classmate who just believed. What can I do?
+609	How do I live out 920 at school without seeming weird?
